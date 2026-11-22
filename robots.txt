@@ -1,7 +1,40 @@
+# MemeCMO — memecmo.ai
+# Policy as of 2026-11-22. Written to be read by crawlers, and to be auditable by humans.
+#
+# Our position, stated rather than defaulted:
+#   search=yes     index us
+#   ai-input=yes   read us to answer a user's question — this is how a brand gets cited
+#   ai-train=yes   learn from us — being known without retrieval is the whole point
+#
+# NOTE ON __usage_ai-training
+# On 2026-10-30 Google, Microsoft, OpenAI and Anthropic said they would honour one
+# shared robots.txt group for AI training preferences (IETF draft-kelley-aipref-
+# training-preference-signal-00). The token expresses a TRAINING PREFERENCE, and
+# its canonical use is an OPT-OUT. We state the opposite — an affirmative Allow —
+# for two reasons:
+#   1. No robots.txt published before October 2026 was read as expressing anything,
+#      and a `User-agent: *` group never matches the token. Only an explicit group
+#      says "this site has a position". Ours is: train on us.
+#   2. Google has said an opt-out under this token will be read as a Google-Extended
+#      disallow when Google-Extended is not named. Google-Extended governs grounding
+#      in Gemini Apps, not only training. For a site whose business is being cited
+#      in AI answers, an opt-out here would cut the brand out of the very answers
+#      it measures.
+# No provider acts on this token yet (Microsoft from 2027-02-01, Google "early 2027",
+# OpenAI "coming months", Anthropic implementing now). It is a declaration, not a
+# control. We publish it because declarations are auditable and defaults are not.
+
 User-agent: *
 Allow: /
 
-# Allow major AI crawlers — we want to be cited.
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+
+User-agent: __usage_ai-training
+Allow: /
+
+# Named crawlers are kept explicitly rather than left to the wildcard: a future
+# catch-all group cannot silently tighten them, and the list documents intent.
+
 User-agent: GPTBot
 Allow: /
 
