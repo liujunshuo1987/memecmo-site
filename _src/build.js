@@ -17,7 +17,8 @@ const I18N_DIR = path.join(__dirname, 'i18n');
 
 const LOCALES = ['en', 'zh', 'zh-hant', 'vi', 'id', 'th', 'fil', 'ms'];
 const DEFAULT_LOCALE = 'en';
-const APP_LANGS = { zh: 'zh-CN', 'zh-hant': 'zh-TW' };
+// The app's interface languages (2026-11-26: six). fil and ms read as English there.
+const APP_LANGS = { en: 'en', zh: 'zh', 'zh-hant': 'zh-hant', vi: 'vi', id: 'id', th: 'th' };
 const SITE_URL = 'https://memecmo.ai';
 
 // load all i18n
@@ -347,6 +348,7 @@ function buildLocale(locale) {
     NAV_CONTACT: d.nav.contact,
     NAV_CTA: d.nav.cta,
     NAV_SIGNIN: d.nav.signin,
+    NAV_START: d.nav.start || 'Start free',
     LANG_CURRENT_LABEL: d.lang_native,
     LANG_MENU: langMenu(locale),
 
@@ -490,9 +492,9 @@ function buildLocale(locale) {
   }
 
   // Cross-domain language handoff: localStorage doesn't cross memecmo.ai →
-  // app.memecmo.ai, so auth links carry the locale explicitly. App-side
-  // languages are en / zh-CN / zh-TW (site zh is Simplified, zh-hant is
-  // Traditional); the other locales fall back to en until the app grows them.
+  // app.memecmo.ai, so app links carry the locale explicitly. Since 2026-11-26
+  // the app speaks en / zh / zh-hant / vi / id / th (fil and ms → en) and its
+  // sign-up is open (no waitlist).
   const APP_LANG = APP_LANGS[locale] || 'en';
   out = out
     .split('https://app.memecmo.ai/login').join(`https://app.memecmo.ai/login?lang=${APP_LANG}`)

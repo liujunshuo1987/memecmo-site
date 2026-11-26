@@ -384,7 +384,7 @@ button:not(:disabled):active,.btn-primary:active,.btn-ghost:active,.nav-cta:acti
 .lang-menu .code{color:var(--faint);font-size:var(--t-xs)}
 .nav-signin{font-size:13.5px;color:var(--dim)}
 .nav-signin:hover{color:var(--ink)}
-.nav-cta{background:var(--brand);color:#fff;font-size:13.5px;font-weight:600;padding:9px 16px;border-radius:var(--r-sm)}
+.nav-cta{background:var(--brand);color:#fff;font-size:13.5px;font-weight:600;padding:9px 16px;border-radius:var(--r-sm);white-space:nowrap}
 .nav-cta:hover{background:var(--brand-press)}
 .nav-hamburger{display:none;background:none;border:0;cursor:pointer;padding:6px}
 .nav-hamburger span{display:block;width:20px;height:2px;background:var(--ink);margin:4px 0;border-radius:2px}
@@ -614,7 +614,8 @@ footer{border-top:1px solid var(--edge);padding:var(--s-8) 0 var(--s-10);margin-
       <li><a href="/ms/" lang="ms" hreflang="ms">Bahasa Melayu</a></li>
       </ul>
     </div>
-    <a class="nav-signin" href="https://app.memecmo.ai/login?lang=en">Masuk</a>
+    <a class="nav-signin" href="https://app.memecmo.ai/login?lang=id">Masuk</a>
+    <a class="nav-cta" href="https://app.memecmo.ai/signup?lang=id">Mulai gratis</a>
     <button class="nav-hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
   </div>
 </nav>
@@ -663,7 +664,7 @@ footer{border-top:1px solid var(--edge);padding:var(--s-8) 0 var(--s-10);margin-
       <div class="hero-scan-box">
         <svg width="20" height="20" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"><path fill="#2A2024" d="M3 0h6v1h-6zM2 1h1v1h-1zM9 1h1v1h-1zM1 2h1v1h-1zM10 2h1v1h-1zM0 3h1v5h-1zM11 3h1v5h-1zM1 8h1v1h-1zM10 8h1v1h-1zM2 9h1v1h-1zM9 9h3v1h-3zM3 10h6v1h-6zM10 10h3v2h-3z"/><path fill="#C76B7A" d="M11 12h3v1h-3zM12 13h3v1h-3zM13 14h2v1h-2z"/></svg>
         <input type="text" id="heroUrl" name="url" required placeholder="merekanda.co.id" autocomplete="url" inputmode="url"/>
-        <input type="hidden" name="lang" value="en"/>
+        <input type="hidden" name="lang" value="id"/>
         <input type="hidden" name="market" value="Indonesia"/>
         <button type="submit" class="mc-bloom">Lihat cara AI melihat Anda →</button>
       </div>

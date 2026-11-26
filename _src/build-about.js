@@ -156,6 +156,9 @@ for (const [lc, dict] of Object.entries(T)) {
     if (k === '_lang') continue;
     html = html.split(k).join(v);
   }
+  // The app's interface language for this locale (six since 2026-11-26).
+  const appLang = { zh: 'zh', 'zh-hant': 'zh-hant', vi: 'vi', id: 'id', th: 'th' }[lc] || 'en';
+  html = html.split('https://app.memecmo.ai/login?lang=en').join(`https://app.memecmo.ai/login?lang=${appLang}`);
   const dir = path.join(ROOT, LOCS[lc], 'about');
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, 'index.html'), html, 'utf8');
