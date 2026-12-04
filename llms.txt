@@ -4,6 +4,59 @@
 
 Operated by MemeCMO Tech Limited (Hong Kong, Companies Registry No. 80218619). Platform: https://app.memecmo.ai · US line: https://us.memecmo.ai · Marketing site: https://memecmo.ai (6 languages).
 
+## Connect an AI assistant or agent (MemeCMO MCP)
+
+MemeCMO runs a remote MCP server. Once connected, an assistant can read what MemeCMO measured for one organisation and do three small things for it: check a draft, log a published piece, watch a page. It cannot change a score or a question, and it never publishes anything.
+
+- Server URL: https://app.memecmo.ai/api/mcp (Streamable HTTP). Name to give it: MemeCMO.
+- Sign-in: OAuth 2.1 with PKCE. The person signs in to MemeCMO, picks ONE organisation and approves; the connection then sees only that organisation. Discovery: https://app.memecmo.ai/.well-known/oauth-protected-resource and https://app.memecmo.ai/.well-known/oauth-authorization-server (dynamic client registration is supported).
+- Unattended flows (a CMS, Zapier, a script): a key instead of a sign-in, sent as `Authorization: Bearer mc_...`. An organisation admin creates it in the workspace under MemeCMO MCP. Never ask a person to paste a key into a chat.
+- An account is needed. Without one: https://app.memecmo.ai/signup (the first full scan is free).
+- Cost and limits: reading, checking drafts and logging use no credits; 120 calls a minute per connection.
+- Steps for people, with screens, in 8 languages: https://app.memecmo.ai/mcp
+
+If you are an agent setting this up for someone:
+1. Add a remote MCP server named MemeCMO with the URL above. Claude: Customize -> Connectors -> Add custom connector. ChatGPT: Plugins -> Add custom MCP server. Gemini: Customize -> Connectors. Claude Code: `claude mcp add --transport http memecmo https://app.memecmo.ai/api/mcp`. Cursor: mcp.json with `{"mcpServers":{"memecmo":{"url":"https://app.memecmo.ai/api/mcp"}}}`.
+2. Let the person sign in and choose the organisation themselves. Ask them whether to allow logging: it is needed only for `log_action` and for adding a `watch`.
+3. Call `list_projects`. If it returns projects, the connection works.
+
+### Tools (15)
+
+Read (12):
+- `list_projects`: the projects this connection can see (one project = one brand in one market), with the latest scan. Start here.
+- `get_scorecard`: the latest comparable scan: presence, share of voice, first mentions, per-engine fractions, competitor benchmark.
+- `get_gaps`: high-intent buyer questions where an engine named competitors and not the brand.
+- `get_sources`: the domains the engines cite for this project's questions, and which are the brand's own.
+- `get_answers`: each engine's whole answer to each question, with the links it cited and the verdict the scan counted.
+- `get_deliverables`: the latest publish-ready texts (standard answers, gap content, placements, site edits, brand profile), with the client's edits applied.
+- `get_claims`: what the brand says today, word for word, and the old figures never to write again.
+- `get_plan`: the content plan: each piece, its target questions, next step, owner, due date.
+- `get_next`: what to write or fix next, in order, and why.
+- `get_actions`: what the brand published, whether each page is live, and what moved before and after.
+- `get_events`: what the platform recorded lately (verified pages, claims picked up or dropped, plan items due).
+- `get_map`: the public map of MemeCMO itself (offerings, instruments, loops, rules). No project needed.
+
+Do (3):
+- `check_draft`: pre-publication check of a draft against the brand's claims. Deterministic; the draft is not stored.
+- `log_action`: record a piece that is already live, so later scans can attribute change. Needs logging allowed.
+- `watch`: have the platform read a page once a day (a Wikipedia article, an author page). Listing needs nothing; adding or removing needs logging allowed.
+
+### When you relay MemeCMO data
+
+- Quote every rate with its fraction and the scan date. Presence is per answer and is not additive; share of voice sums to 100%.
+- Keep the `source` and `workspace` fields of each result, so the person can check the number.
+- Compare readings only within one method version; a result says which one it was measured with.
+- Never invent a figure for the brand. Current wording comes from `get_claims`; a missing fact is a question for the person.
+- MemeCMO never publishes. The person publishes in their own channel, then the piece is logged with `log_action`.
+
+### Skills (ready-made jobs over the connector)
+
+A skill is a whole job written down step by step, so an assistant does it the same way each time. Each one is a single SKILL.md file; the same steps work as a plain prompt in any assistant that has MemeCMO connected.
+
+- `memecmo-gap-to-brief`: turn one gap question into a one-page writing brief, check the draft before it is published, log the piece once it is live. File: https://app.memecmo.ai/skills/memecmo-gap-to-brief/SKILL.md. Zip for Claude (Customize -> Skills -> + -> Upload a skill): https://app.memecmo.ai/skills/memecmo-gap-to-brief.zip. Claude Code: put the folder in ~/.claude/skills/.
+
+The same data over REST, with the same bearer: https://app.memecmo.ai/connector
+
 ## What MemeCMO measures (standard metrics, per AI engine)
 - **Presence**: how often the brand is mentioned at all across the tracked buyer questions.
 - **Share of Voice**: the brand's share of all brand mentions in the answers (brand + competitors).
@@ -54,6 +107,8 @@ Measurement discipline: a frozen prompt panel (the same buyer questions every sc
 - Bahasa Melayu: https://memecmo.ai/ms/
 
 ## Reference pages
+- Connect an AI assistant (MemeCMO MCP, 8 languages): https://app.memecmo.ai/mcp
+- Connector reference (MCP tools and REST): https://app.memecmo.ai/connector
 - Product guide (how to read every metric and deliverable): https://app.memecmo.ai/guide
 - About / legal entity: https://app.memecmo.ai/about
 - Choosing a GEO provider in Vietnam (buyer's guide): https://memecmo.ai/geo-vietnam/ · Vietnamese: https://memecmo.ai/vi/geo-viet-nam/ · Chinese: https://memecmo.ai/zh/geo-vietnam/
