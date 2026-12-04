@@ -20,11 +20,12 @@ If you are an agent setting this up for someone:
 2. Let the person sign in and choose the organisation themselves. Ask them whether to allow logging: it is needed only for `log_action` and for adding a `watch`.
 3. Call `list_projects`. If it returns projects, the connection works.
 
-### Tools (15)
+### Tools (16)
 
-Read (12):
+Read (13):
 - `list_projects`: the projects this connection can see (one project = one brand in one market), with the latest scan. Start here.
 - `get_scorecard`: the latest comparable scan: presence, share of voice, first mentions, per-engine fractions, competitor benchmark.
+- `get_changes`: the latest scheduled scan against the one before, counted by the platform: whether the two compare, fractions overall and per engine, the questions that moved. Use it for "what changed" instead of counting answers.
 - `get_gaps`: high-intent buyer questions where an engine named competitors and not the brand.
 - `get_sources`: the domains the engines cite for this project's questions, and which are the brand's own.
 - `get_answers`: each engine's whole answer to each question, with the links it cited and the verdict the scan counted.
@@ -54,6 +55,7 @@ Do (3):
 A skill is a whole job written down step by step, so an assistant does it the same way each time. Each one is a single SKILL.md file; the same steps work as a plain prompt in any assistant that has MemeCMO connected.
 
 - `memecmo-gap-to-brief`: turn one gap question into a one-page writing brief, check the draft before it is published, log the piece once it is live. File: https://app.memecmo.ai/skills/memecmo-gap-to-brief/SKILL.md. Zip for Claude (Customize -> Skills -> + -> Upload a skill): https://app.memecmo.ai/skills/memecmo-gap-to-brief.zip. Claude Code: put the folder in ~/.claude/skills/.
+- `memecmo-weekly-review`: a one-page weekly review: the latest scan against the one before, counted the same way, which questions moved, what was published and what was measured after it, the three things to do next. File: https://app.memecmo.ai/skills/memecmo-weekly-review/SKILL.md. Zip: https://app.memecmo.ai/skills/memecmo-weekly-review.zip.
 
 The same data over REST, with the same bearer: https://app.memecmo.ai/connector
 
