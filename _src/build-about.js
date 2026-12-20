@@ -156,6 +156,9 @@ for (const [lc, dict] of Object.entries(T)) {
     if (k === '_lang') continue;
     html = html.split(k).join(v);
   }
+  // Articles column link, in the locale's language (labels as in build.js).
+  const ART = { zh: '文章', 'zh-hant': '文章', vi: 'Bài viết', id: 'Artikel', th: 'บทความ', fil: 'Mga Artikulo', ms: 'Artikel' };
+  html = html.split('<a class="lnk" href="/articles/">Articles</a>').join(`<a class="lnk" href="/${LOCS[lc]}articles/">${ART[lc] || 'Articles'}</a>`);
   // The app's interface language for this locale (six since 2026-11-26).
   const appLang = { zh: 'zh', 'zh-hant': 'zh-hant', vi: 'vi', id: 'id', th: 'th' }[lc] || 'en';
   html = html.split('https://app.memecmo.ai/login?lang=en').join(`https://app.memecmo.ai/login?lang=${appLang}`);

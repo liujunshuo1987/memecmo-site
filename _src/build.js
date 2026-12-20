@@ -20,6 +20,9 @@ const DEFAULT_LOCALE = 'en';
 // The app's interface languages (2026-11-26: six). fil and ms read as English there.
 const APP_LANGS = { en: 'en', zh: 'zh', 'zh-hant': 'zh-hant', vi: 'vi', id: 'id', th: 'th' };
 const SITE_URL = 'https://memecmo.ai';
+// The Articles column (built by _src/build_articles.py, which also writes the registry read below).
+const ARTICLES_LABEL = { en: 'Articles', zh: '文章', 'zh-hant': '文章', vi: 'Bài viết', id: 'Artikel', th: 'บทความ', fil: 'Mga Artikulo', ms: 'Artikel' };
+const ARTICLES_REG = (() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, 'articles', 'registry.json'), 'utf8')); } catch (e) { return null; } })();
 
 // load all i18n
 const dicts = {};
@@ -362,6 +365,8 @@ function buildLocale(locale) {
     PAUSE_LABEL_PAUSED_JSON: JSON.stringify(d.hero.pause_label_paused),
 
     NAV_ABOUT: (d.nav && d.nav.about) || 'About',
+    NAV_ARTICLES: ARTICLES_LABEL[locale] || 'Articles',
+    ARTICLES_URL: locale === DEFAULT_LOCALE ? '/articles/' : `/${locale}/articles/`,
     GEO_VN_URL: locale === 'vi' ? '/vi/geo-viet-nam/' : locale.startsWith('zh') ? '/zh/geo-vietnam/' : '/geo-vietnam/',
     GEO_VN_LABEL: locale === 'vi' ? 'GEO tại Việt Nam' : locale === 'zh' ? '越南 GEO' : locale === 'zh-hant' ? '越南 GEO' : 'GEO in Vietnam',
     NAV_GUIDE: (d.nav && d.nav.guide) || 'Guide',
@@ -507,6 +512,21 @@ function buildLocale(locale) {
   console.log('  wrote', path.relative(ROOT, outPath), `(${out.length} bytes)`);
 }
 
+// sitemap entries for the Articles column: each index and each article version, with its language alternates
+function articlesSitemap() {
+  if (!ARTICLES_REG) return '';
+  const block = (pairs, priority) => pairs.map(([, u]) => `  <url>
+    <loc>${SITE_URL}${u}</loc>
+    <changefreq>monthly</changefreq>
+    <priority>${priority}</priority>
+${pairs.map(([lc, v]) => `    <xhtml:link rel="alternate" hreflang="${ARTICLES_REG.hreflang[lc]}" href="${SITE_URL}${v}"/>`).join('\n')}
+  </url>`).join('\n');
+  const idx = block(Object.entries(ARTICLES_REG.indexes), '0.7');
+  // geo-vietnam is already listed above; add only the rest
+  const arts = ARTICLES_REG.articles.filter(a => a.id !== 'geo-vietnam').map(a => block(Object.entries(a.urls), '0.8')).join('\n');
+  return [idx, arts].filter(Boolean).join('\n') + '\n';
+}
+
 // sitemap
 function buildSitemap() {
   const today = new Date().toISOString().slice(0, 10);
@@ -536,7 +556,7 @@ ${urls}
   <url><loc>${SITE_URL}/zh/geo-vietnam/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>${SITE_URL}/vi/doi-tac-truyen-thong/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
 ${LOCALES.filter(l => l !== 'en').map(l => `  <url><loc>${SITE_URL}/${l}/about/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>`).join('\n')}
-</urlset>
+${articlesSitemap()}</urlset>
 `;
   fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), xml, 'utf8');
   console.log('  wrote sitemap.xml');

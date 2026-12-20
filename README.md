@@ -58,6 +58,24 @@ To regenerate `og.png`: `python3 _src/make_og.py` (requires Pillow: `pip install
 - **sitemap.xml**: every URL declares its hreflang siblings.
 - **HSTS / X-Frame-Options / Referrer-Policy / Permissions-Policy**: set in `vercel.json`.
 
+## Articles column
+
+The nav's **Articles** link opens `/articles/` (and `/<locale>/articles/` in every site language), an index of
+articles that are published from time to time. Build it, then the rest, in this order:
+
+```
+python3 _src/build_articles.py     # article pages, the 8 index pages, _src/articles/registry.json
+node _src/build.js                 # home pages + sitemap (reads the registry)
+node _src/build-about.js
+python3 _src/build_geo_vietnam.py
+python3 _src/build_media_partner_vi.py
+```
+
+An article is a copy file in `_src/articles/` (one block per language) plus its data in `_src/articles/data/`;
+numbers are filled from the data, never typed into the copy. To add one, follow `sea_ai_sources_2026_11.py`
+and add it to `entries()` in `_src/build_articles.py`. An index shows each article in the locale's language
+when that version exists, else the nearest (zh-hant → zh, then English).
+
 ## Deployment
 
 Vercel deploys automatically on `main` push. No build command, no install command — the repo is the deployment.

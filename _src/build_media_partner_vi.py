@@ -140,7 +140,7 @@ def page():
 </head>
 <body>
 <div class="wrap">
-<header class="site"><a class="logo" href="/vi/">%(logo)s MemeCMO</a><nav><a href="/vi/about/">About</a><a href="/compare/">Compare</a><a href="https://app.memecmo.ai/demo">Demo</a></nav></header>
+<header class="site"><a class="logo" href="/vi/">%(logo)s MemeCMO</a><nav><a href="/vi/articles/">Bài viết</a><a href="/vi/about/">About</a><a href="/compare/">Compare</a><a href="https://app.memecmo.ai/demo">Demo</a></nav></header>
 <div class="kicker">Việt Nam · Dành cho tòa soạn</div>
 <h1>Đề xuất hợp tác cho báo chí: cùng xây GEO tại Việt Nam</h1>
 <p class="lead">%(lead)s</p>

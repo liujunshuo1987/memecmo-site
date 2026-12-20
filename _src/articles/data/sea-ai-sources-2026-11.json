@@ -1,0 +1,687 @@
+{
+ "snapshot": "2026-11",
+ "measured": [
+  "2026-11-28",
+  "2026-11-29"
+ ],
+ "questions": 360,
+ "answers": 3240,
+ "source_answers": 1080,
+ "engines": [
+  "GPT-4o",
+  "Gemini 3.1 Pro",
+  "Perplexity Sonar",
+  "Claude Sonnet 4.5",
+  "Google AI Overview"
+ ],
+ "groups": [
+  "retail",
+  "news",
+  "social",
+  "brand",
+  "review",
+  "health",
+  "other"
+ ],
+ "named_by_stage": {
+  "discovery": [
+   196,
+   1215
+  ],
+  "consideration": [
+   1129,
+   1215
+  ],
+  "comparison": [
+   130,
+   810
+  ]
+ },
+ "named_consideration_by_category": {
+  "appliances": [
+   392,
+   405
+  ],
+  "cosmetics": [
+   358,
+   405
+  ],
+  "e2w": [
+   379,
+   405
+  ]
+ },
+ "brands_per_named_answer": 3.8,
+ "mix_country": {
+  "VN": {
+   "citations": 1576,
+   "counts": {
+    "retail": 576,
+    "news": 200,
+    "social": 125,
+    "brand": 248,
+    "review": 37,
+    "health": 150,
+    "other": 240
+   },
+   "ci95": {
+    "retail": [
+     32.5,
+     40.8
+    ],
+    "news": [
+     10.0,
+     15.7
+    ],
+    "social": [
+     6.8,
+     9.2
+    ],
+    "brand": [
+     13.1,
+     18.4
+    ]
+   }
+  },
+  "TH": {
+   "citations": 1462,
+   "counts": {
+    "retail": 211,
+    "news": 136,
+    "social": 289,
+    "brand": 278,
+    "review": 79,
+    "health": 71,
+    "other": 398
+   },
+   "ci95": {
+    "retail": [
+     11.9,
+     17.0
+    ],
+    "news": [
+     7.2,
+     11.3
+    ],
+    "social": [
+     17.6,
+     22.1
+    ],
+    "brand": [
+     15.7,
+     22.3
+    ]
+   }
+  },
+  "ID": {
+   "citations": 1498,
+   "counts": {
+    "retail": 165,
+    "news": 381,
+    "social": 235,
+    "brand": 217,
+    "review": 51,
+    "health": 130,
+    "other": 319
+   },
+   "ci95": {
+    "retail": [
+     8.8,
+     13.4
+    ],
+    "news": [
+     22.3,
+     28.6
+    ],
+    "social": [
+     13.9,
+     17.5
+    ],
+    "brand": [
+     12.1,
+     17.0
+    ]
+   }
+  }
+ },
+ "mix_cell": {
+  "VN-appliances": {
+   "citations": 527,
+   "counts": {
+    "retail": 284,
+    "news": 24,
+    "social": 41,
+    "brand": 83,
+    "review": 15,
+    "health": 12,
+    "other": 68
+   },
+   "first": "retail",
+   "second": "brand",
+   "clear_lead": true
+  },
+  "VN-cosmetics": {
+   "citations": 524,
+   "counts": {
+    "retail": 130,
+    "news": 64,
+    "social": 48,
+    "brand": 53,
+    "review": 18,
+    "health": 109,
+    "other": 102
+   },
+   "first": "retail",
+   "second": "health",
+   "clear_lead": false
+  },
+  "VN-e2w": {
+   "citations": 525,
+   "counts": {
+    "retail": 162,
+    "news": 112,
+    "social": 36,
+    "brand": 112,
+    "review": 4,
+    "health": 29,
+    "other": 70
+   },
+   "first": "retail",
+   "second": "news",
+   "clear_lead": false
+  },
+  "TH-appliances": {
+   "citations": 482,
+   "counts": {
+    "retail": 104,
+    "news": 27,
+    "social": 86,
+    "brand": 130,
+    "review": 23,
+    "health": 6,
+    "other": 106
+   },
+   "first": "brand",
+   "second": "retail",
+   "clear_lead": false
+  },
+  "TH-cosmetics": {
+   "citations": 525,
+   "counts": {
+    "retail": 60,
+    "news": 60,
+    "social": 129,
+    "brand": 67,
+    "review": 29,
+    "health": 55,
+    "other": 125
+   },
+   "first": "social",
+   "second": "brand",
+   "clear_lead": true
+  },
+  "TH-e2w": {
+   "citations": 455,
+   "counts": {
+    "retail": 47,
+    "news": 49,
+    "social": 74,
+    "brand": 81,
+    "review": 27,
+    "health": 10,
+    "other": 167
+   },
+   "first": "brand",
+   "second": "social",
+   "clear_lead": false
+  },
+  "ID-appliances": {
+   "citations": 471,
+   "counts": {
+    "retail": 92,
+    "news": 92,
+    "social": 65,
+    "brand": 96,
+    "review": 16,
+    "health": 5,
+    "other": 105
+   },
+   "first": "brand",
+   "second": "retail",
+   "clear_lead": false
+  },
+  "ID-cosmetics": {
+   "citations": 532,
+   "counts": {
+    "retail": 41,
+    "news": 112,
+    "social": 87,
+    "brand": 65,
+    "review": 23,
+    "health": 118,
+    "other": 86
+   },
+   "first": "health",
+   "second": "news",
+   "clear_lead": false
+  },
+  "ID-e2w": {
+   "citations": 495,
+   "counts": {
+    "retail": 32,
+    "news": 177,
+    "social": 83,
+    "brand": 56,
+    "review": 12,
+    "health": 7,
+    "other": 128
+   },
+   "first": "news",
+   "second": "social",
+   "clear_lead": true
+  }
+ },
+ "top_sites": {
+  "VN-appliances": {
+   "answers": 120,
+   "sites": [
+    {
+     "domain": "dienmayxanh.com",
+     "answers": 49,
+     "kind": "retail"
+    },
+    {
+     "domain": "facebook.com",
+     "answers": 26,
+     "kind": "social"
+    },
+    {
+     "domain": "hc.com.vn",
+     "answers": 25,
+     "kind": "retail"
+    },
+    {
+     "domain": "viettelstore.vn",
+     "answers": 19,
+     "kind": "retail"
+    },
+    {
+     "domain": "fptshop.com.vn",
+     "answers": 18,
+     "kind": "retail"
+    }
+   ]
+  },
+  "VN-cosmetics": {
+   "answers": 120,
+   "sites": [
+    {
+     "domain": "nhathuoclongchau.com.vn",
+     "answers": 26,
+     "kind": "health"
+    },
+    {
+     "domain": "facebook.com",
+     "answers": 21,
+     "kind": "social"
+    },
+    {
+     "domain": "hasaki.vn",
+     "answers": 18,
+     "kind": "retail"
+    },
+    {
+     "domain": "elle.vn",
+     "answers": 15,
+     "kind": "news"
+    },
+    {
+     "domain": "watsons.vn",
+     "answers": 14,
+     "kind": "retail"
+    }
+   ]
+  },
+  "VN-e2w": {
+   "answers": 120,
+   "sites": [
+    {
+     "domain": "facebook.com",
+     "answers": 25,
+     "kind": "social"
+    },
+    {
+     "domain": "xedienxanhsaigon.com",
+     "answers": 17,
+     "kind": "retail"
+    },
+    {
+     "domain": "dantri.com.vn",
+     "answers": 13,
+     "kind": "news"
+    },
+    {
+     "domain": "thegioixedien.com.vn",
+     "answers": 10,
+     "kind": "retail"
+    },
+    {
+     "domain": "vnexpress.net",
+     "answers": 10,
+     "kind": "news"
+    },
+    {
+     "domain": "xedienvietthanh.com",
+     "answers": 10,
+     "kind": "retail"
+    }
+   ]
+  },
+  "TH-appliances": {
+   "answers": 120,
+   "sites": [
+    {
+     "domain": "facebook.com",
+     "answers": 36,
+     "kind": "social"
+    },
+    {
+     "domain": "pantip.com",
+     "answers": 22,
+     "kind": "forum"
+    },
+    {
+     "domain": "th.my-best.com",
+     "answers": 14,
+     "kind": "review"
+    },
+    {
+     "domain": "scair.co.th",
+     "answers": 12,
+     "kind": "retail"
+    },
+    {
+     "domain": "sanook.com",
+     "answers": 11,
+     "kind": "news"
+    }
+   ]
+  },
+  "TH-cosmetics": {
+   "answers": 120,
+   "sites": [
+    {
+     "domain": "lemon8-app.com",
+     "answers": 30,
+     "kind": "social"
+    },
+    {
+     "domain": "facebook.com",
+     "answers": 28,
+     "kind": "social"
+    },
+    {
+     "domain": "th.my-best.com",
+     "answers": 27,
+     "kind": "review"
+    },
+    {
+     "domain": "cosmenet.in.th",
+     "answers": 20,
+     "kind": "forum"
+    },
+    {
+     "domain": "watsons.co.th",
+     "answers": 15,
+     "kind": "retail"
+    }
+   ]
+  },
+  "TH-e2w": {
+   "answers": 120,
+   "sites": [
+    {
+     "domain": "facebook.com",
+     "answers": 35,
+     "kind": "social"
+    },
+    {
+     "domain": "youtube.com",
+     "answers": 15,
+     "kind": "social"
+    },
+    {
+     "domain": "krungsrimarket.cjdataservice.com",
+     "answers": 12,
+     "kind": "other"
+    },
+    {
+     "domain": "grab.com",
+     "answers": 11,
+     "kind": "other"
+    },
+    {
+     "domain": "autospinn.com",
+     "answers": 8,
+     "kind": "news"
+    },
+    {
+     "domain": "pantip.com",
+     "answers": 8,
+     "kind": "forum"
+    }
+   ]
+  },
+  "ID-appliances": {
+   "answers": 120,
+   "sites": [
+    {
+     "domain": "suara.com",
+     "answers": 19,
+     "kind": "news"
+    },
+    {
+     "domain": "youtube.com",
+     "answers": 17,
+     "kind": "social"
+    },
+    {
+     "domain": "instagram.com",
+     "answers": 16,
+     "kind": "social"
+    },
+    {
+     "domain": "facebook.com",
+     "answers": 11,
+     "kind": "social"
+    },
+    {
+     "domain": "kompas.com",
+     "answers": 11,
+     "kind": "news"
+    }
+   ]
+  },
+  "ID-cosmetics": {
+   "answers": 120,
+   "sites": [
+    {
+     "domain": "suara.com",
+     "answers": 31,
+     "kind": "news"
+    },
+    {
+     "domain": "halodoc.com",
+     "answers": 24,
+     "kind": "health"
+    },
+    {
+     "domain": "alodokter.com",
+     "answers": 21,
+     "kind": "health"
+    },
+    {
+     "domain": "instagram.com",
+     "answers": 20,
+     "kind": "social"
+    },
+    {
+     "domain": "hellosehat.com",
+     "answers": 19,
+     "kind": "health"
+    },
+    {
+     "domain": "id.my-best.com",
+     "answers": 19,
+     "kind": "review"
+    }
+   ]
+  },
+  "ID-e2w": {
+   "answers": 120,
+   "sites": [
+    {
+     "domain": "otomotif.kompas.com",
+     "answers": 30,
+     "kind": "news"
+    },
+    {
+     "domain": "instagram.com",
+     "answers": 26,
+     "kind": "social"
+    },
+    {
+     "domain": "suara.com",
+     "answers": 25,
+     "kind": "news"
+    },
+    {
+     "domain": "youtube.com",
+     "answers": 23,
+     "kind": "social"
+    },
+    {
+     "domain": "facebook.com",
+     "answers": 21,
+     "kind": "social"
+    }
+   ]
+  }
+ },
+ "no_shared_source": {
+  "Perplexity-Sonar|google_aio": [
+   207,
+   349
+  ],
+  "Perplexity-Sonar|Claude-Sonnet-4.5": [
+   317,
+   360
+  ],
+  "google_aio|Claude-Sonnet-4.5": [
+   293,
+   349
+  ]
+ },
+ "local_domain_share": {
+  "Perplexity-Sonar|VN": [
+   675,
+   807
+  ],
+  "Perplexity-Sonar|TH": [
+   269,
+   771
+  ],
+  "Perplexity-Sonar|ID": [
+   509,
+   782
+  ],
+  "google_aio|VN": [
+   584,
+   769
+  ],
+  "google_aio|TH": [
+   323,
+   691
+  ],
+  "google_aio|ID": [
+   396,
+   716
+  ],
+  "Claude-Sonnet-4.5|VN": [
+   435,
+   2442
+  ],
+  "Claude-Sonnet-4.5|TH": [
+   139,
+   3112
+  ],
+  "Claude-Sonnet-4.5|ID": [
+   553,
+   2568
+  ]
+ },
+ "brand_site_reach": {
+  "VN": [
+   171,
+   360
+  ],
+  "TH": [
+   165,
+   360
+  ],
+  "ID": [
+   144,
+   360
+  ]
+ },
+ "top5_shared_pairwise_range": [
+  2.74,
+  2.93
+ ],
+ "top5_shared_all_five_range": [
+  1.33,
+  1.78
+ ],
+ "repeat_ask_changed": [
+  305,
+  512
+ ],
+ "top3_concentration": {
+  "VN-appliances": [
+   244,
+   538
+  ],
+  "VN-cosmetics": [
+   84,
+   426
+  ],
+  "VN-e2w": [
+   248,
+   436
+  ],
+  "TH-appliances": [
+   199,
+   522
+  ],
+  "TH-cosmetics": [
+   104,
+   412
+  ],
+  "TH-e2w": [
+   157,
+   394
+  ],
+  "ID-appliances": [
+   240,
+   545
+  ],
+  "ID-cosmetics": [
+   145,
+   478
+  ],
+  "ID-e2w": [
+   199,
+   582
+  ]
+ }
+}

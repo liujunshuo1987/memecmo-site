@@ -539,16 +539,26 @@ footer{border-top:1px solid var(--edge);padding:var(--s-8) 0 var(--s-10);margin-
 .foot a:hover{color:var(--ink)}
 .foot .legal{width:100%;text-align:center;font-size:var(--t-xs);opacity:.75;margin-top:var(--s-4)}
 /* ── adaptive layout: one column under 960, tighter gutters on phones ── */
-@media(max-width:1200px){.nav-brand span{display:none}.nav-links{gap:var(--s-4)}}
+@media(max-width:1600px){.nav-brand span{display:none}.nav-links{gap:var(--s-3)}.nav-in{gap:var(--s-4)}}
+.nav-links a,.nav-signin{white-space:nowrap}
+/* nine links do not fit beside the brand and the buttons below 1280px (and the Vietnamese labels need more): menu button */
+@media(max-width:1280px){
+  .nav-links,.nav-signin{display:none}
+  .nav-hamburger{display:block}
+  .nav.menu-open .nav-links{display:flex;position:absolute;top:64px;left:0;right:0;background:var(--canvas);border-bottom:1px solid var(--edge);flex-direction:column;padding:var(--s-5) var(--gutter);gap:var(--s-4)}
+}
+/* the Vietnamese labels are longer: the menu button takes over below 1440px there */
+@media(max-width:1440px){
+  html[lang=vi] .nav-links,html[lang=vi] .nav-signin{display:none}
+  html[lang=vi] .nav-hamburger{display:block}
+  html[lang=vi] .nav.menu-open .nav-links{display:flex;position:absolute;top:64px;left:0;right:0;background:var(--canvas);border-bottom:1px solid var(--edge);flex-direction:column;padding:var(--s-5) var(--gutter);gap:var(--s-4)}
+}
 @media(max-width:960px){
   .story-grid,.story-flip .story-grid,.proof-grid,.eng-classes{grid-template-columns:1fr}
   .hero-sky,.sec-px,.band-trail{display:none}
   .story-flip .story-copy{order:0}
   .steps,.market-cards{grid-template-columns:repeat(2,1fr)}
   .grid3,.process-steps,.contact-grid,.f-row{grid-template-columns:1fr}
-  .nav-links,.nav-signin{display:none}
-  .nav-hamburger{display:block}
-  .nav.menu-open .nav-links{display:flex;position:absolute;top:64px;left:0;right:0;background:var(--canvas);border-bottom:1px solid var(--edge);flex-direction:column;padding:var(--s-5) var(--gutter);gap:var(--s-4)}
   .sec{padding:var(--s-16) 0}
 }
 @media(max-width:640px){
@@ -579,6 +589,7 @@ footer{border-top:1px solid var(--edge);padding:var(--s-8) 0 var(--s-10);margin-
       <a href="#philosophy">Mengapa kami</a>
       <a href="#market">Pasaran</a>
       <a href="/about/">Tentang kami</a>
+      <a href="/ms/articles/">Artikel</a>
       <a href="https://app.memecmo.ai/guide">Panduan</a>
       <a href="https://us.memecmo.ai/">Barisan AS</a>
       <a href="#contact">Hubungi</a>
@@ -930,7 +941,7 @@ footer{border-top:1px solid var(--edge);padding:var(--s-8) 0 var(--s-10);margin-
 <footer>
   <div class="wrap foot">
     <span>© 2026 MemeCMO.ai</span>
-    <span><a href="/about/">About</a> · <a href="https://app.memecmo.ai/guide">Guide</a> · <a href="/compare/">Compare</a> · <a href="/geo-vietnam/">GEO in Vietnam</a> · <a href="https://app.memecmo.ai/privacy">Privacy</a> · <a href="https://app.memecmo.ai/terms">Terms</a> · <a href="/llms.txt">llms.txt</a> · <a href="#hero">Kembali ke atas ↑</a></span>
+    <span><a href="/about/">About</a> · <a href="/ms/articles/">Artikel</a> · <a href="https://app.memecmo.ai/guide">Guide</a> · <a href="/compare/">Compare</a> · <a href="/geo-vietnam/">GEO in Vietnam</a> · <a href="https://app.memecmo.ai/privacy">Privacy</a> · <a href="https://app.memecmo.ai/terms">Terms</a> · <a href="/llms.txt">llms.txt</a> · <a href="#hero">Kembali ke atas ↑</a></span>
     <span class="legal">MemeCMO Tech Limited · Hong Kong CR No. 80218619</span>
   </div>
 </footer>

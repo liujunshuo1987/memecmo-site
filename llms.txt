@@ -111,6 +111,8 @@ Measurement discipline: a frozen prompt panel (the same buyer questions every sc
 - Connector reference (MCP tools and REST): https://app.memecmo.ai/connector
 - Product guide (how to read every metric and deliverable): https://app.memecmo.ai/guide
 - About / legal entity: https://app.memecmo.ai/about
+- Articles (research and guides, index in all 8 site languages): https://memecmo.ai/articles/
+- Where AI gets its answers in Vietnam, Thailand and Indonesia (source snapshot, November 2026; category level, with a CSV of every figure): https://memecmo.ai/articles/sea-ai-sources-2026-11/ · Chinese: https://memecmo.ai/zh/articles/sea-ai-sources-2026-11/ · Vietnamese: https://memecmo.ai/vi/articles/sea-ai-sources-2026-11/ · Thai: https://memecmo.ai/th/articles/sea-ai-sources-2026-11/ · Indonesian: https://memecmo.ai/id/articles/sea-ai-sources-2026-11/ · Data: https://memecmo.ai/articles/sea-ai-sources-2026-11/sea-ai-sources-2026-11.csv
 - Choosing a GEO provider in Vietnam (buyer's guide): https://memecmo.ai/geo-vietnam/ · Vietnamese: https://memecmo.ai/vi/geo-viet-nam/ · Chinese: https://memecmo.ai/zh/geo-vietnam/
 - Monthly list of sources AI cites in Vietnam: https://app.memecmo.ai/sources/vietnam
 - Media partnership proposal for Vietnamese newsrooms (Vietnamese): https://memecmo.ai/vi/doi-tac-truyen-thong/

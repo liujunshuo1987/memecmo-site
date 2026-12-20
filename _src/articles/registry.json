@@ -1,0 +1,44 @@
+{
+ "indexes": {
+  "en": "/articles/",
+  "zh": "/zh/articles/",
+  "zh-hant": "/zh-hant/articles/",
+  "vi": "/vi/articles/",
+  "id": "/id/articles/",
+  "th": "/th/articles/",
+  "fil": "/fil/articles/",
+  "ms": "/ms/articles/"
+ },
+ "hreflang": {
+  "en": "en",
+  "zh": "zh-Hans",
+  "zh-hant": "zh-Hant",
+  "vi": "vi",
+  "id": "id",
+  "th": "th",
+  "fil": "fil",
+  "ms": "ms"
+ },
+ "articles": [
+  {
+   "id": "sea-ai-sources-2026-11",
+   "date": "2026-12-19",
+   "urls": {
+    "en": "/articles/sea-ai-sources-2026-11/",
+    "zh": "/zh/articles/sea-ai-sources-2026-11/",
+    "vi": "/vi/articles/sea-ai-sources-2026-11/",
+    "th": "/th/articles/sea-ai-sources-2026-11/",
+    "id": "/id/articles/sea-ai-sources-2026-11/"
+   }
+  },
+  {
+   "id": "geo-vietnam",
+   "date": "2026-10-21",
+   "urls": {
+    "en": "/geo-vietnam/",
+    "vi": "/vi/geo-viet-nam/",
+    "zh": "/zh/geo-vietnam/"
+   }
+  }
+ ]
+}

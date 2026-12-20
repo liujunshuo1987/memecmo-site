@@ -161,7 +161,7 @@ ul.plain{padding-left:20px}ul.plain li{margin-bottom:6px}
 ul.links{list-style:none;padding:0;margin:18px 0 0}ul.links li{margin-bottom:6px}ul.links a{color:var(--press)}
 footer{margin-top:52px;font-size:12px;color:var(--faint);border-top:1px solid var(--edge);padding-top:18px}
 footer a{color:var(--faint)}
-@media(max-width:640px){.pair{grid-template-columns:1fr}h1{font-size:28px}}
+@media(max-width:640px){.pair{grid-template-columns:1fr}h1{font-size:28px}header.site{flex-wrap:wrap;gap:8px}nav a{margin-left:0;margin-right:14px}}
 """
 
 LOGO = '<svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true"><path d="M12 8 h40 a8 8 0 0 1 8 8 v24 a8 8 0 0 1 -8 8 H30 l-10 10 v-10 h-8 a8 8 0 0 1 -8 -8 V16 a8 8 0 0 1 8 -8 z" fill="#C76B7A"/><path d="M22 40 V22 l10 11 10 -11 v18" stroke="#FFF" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>'
@@ -252,7 +252,7 @@ def page(k):
 </head>
 <body>
 <div class="wrap">
-<header class="site"><a class="logo" href="%(home)s">%(logo)s MemeCMO</a><nav><a href="%(about)s">About</a><a href="/compare/">Compare</a><a href="https://app.memecmo.ai/demo">Demo</a></nav></header>
+<header class="site"><a class="logo" href="%(home)s">%(logo)s MemeCMO</a><nav><a href="%(articles)s">%(articles_l)s</a><a href="%(about)s">About</a><a href="/compare/">Compare</a><a href="https://app.memecmo.ai/demo">Demo</a></nav></header>
 <div class="kicker">%(kicker)s</div>
 <h1>%(h1)s</h1>
 <p class="lead">%(lead)s</p>
@@ -276,6 +276,7 @@ def page(k):
 ''' % {
         'lang': c['lang'], 'title': e(c['title']), 'desc': e(c['desc']), 'url': URLS[k], 'alt': alt,
         'ld': '\n'.join('<script type="application/ld+json">\n%s\n</script>' % json.dumps(x, ensure_ascii=False, indent=2) for x in ld),
+        'articles': {'en': '/articles/', 'vi': '/vi/articles/', 'zh': '/zh/articles/'}[k], 'articles_l': {'en': 'Articles', 'vi': 'Bài viết', 'zh': '文章'}[k],
         'css': CSS, 'home': c['home'], 'about': c['about'], 'logo': LOGO, 'kicker': e(c['kicker']), 'h1': e(c['h1']),
         'lead': e(c['lead']), 'stat_h': e(c['stat_h']), 'stat_p': c['stat_p'],
         'sh0': e(c['stage_head'][0]), 'sh1': e(c['stage_head'][1]), 'sh2': e(c['stage_head'][2]), 'rows': rows,

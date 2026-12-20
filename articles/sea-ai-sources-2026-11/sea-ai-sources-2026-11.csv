@@ -1,0 +1,164 @@
+table,country,category,item,numerator,denominator,percent
+"answers naming a brand, by question type",ALL,ALL,discovery,196,1215,16.1
+"answers naming a brand, by question type",ALL,ALL,consideration,1129,1215,92.9
+"answers naming a brand, by question type",ALL,ALL,comparison,130,810,16.0
+"answers naming a brand, buying questions",ALL,appliances,consideration,392,405,96.8
+"answers naming a brand, buying questions",ALL,cosmetics,consideration,358,405,88.4
+"answers naming a brand, buying questions",ALL,e2w,consideration,379,405,93.6
+citations by source type,VN,ALL,retail,576,1576,36.5
+citations by source type,VN,ALL,news,200,1576,12.7
+citations by source type,VN,ALL,social,125,1576,7.9
+citations by source type,VN,ALL,brand,248,1576,15.7
+citations by source type,VN,ALL,review,37,1576,2.3
+citations by source type,VN,ALL,health,150,1576,9.5
+citations by source type,VN,ALL,other,240,1576,15.2
+citations by source type,TH,ALL,retail,211,1462,14.4
+citations by source type,TH,ALL,news,136,1462,9.3
+citations by source type,TH,ALL,social,289,1462,19.8
+citations by source type,TH,ALL,brand,278,1462,19.0
+citations by source type,TH,ALL,review,79,1462,5.4
+citations by source type,TH,ALL,health,71,1462,4.9
+citations by source type,TH,ALL,other,398,1462,27.2
+citations by source type,ID,ALL,retail,165,1498,11.0
+citations by source type,ID,ALL,news,381,1498,25.4
+citations by source type,ID,ALL,social,235,1498,15.7
+citations by source type,ID,ALL,brand,217,1498,14.5
+citations by source type,ID,ALL,review,51,1498,3.4
+citations by source type,ID,ALL,health,130,1498,8.7
+citations by source type,ID,ALL,other,319,1498,21.3
+citations by source type,VN,appliances,retail,284,527,53.9
+citations by source type,VN,appliances,news,24,527,4.6
+citations by source type,VN,appliances,social,41,527,7.8
+citations by source type,VN,appliances,brand,83,527,15.7
+citations by source type,VN,appliances,review,15,527,2.8
+citations by source type,VN,appliances,health,12,527,2.3
+citations by source type,VN,appliances,other,68,527,12.9
+citations by source type,VN,cosmetics,retail,130,524,24.8
+citations by source type,VN,cosmetics,news,64,524,12.2
+citations by source type,VN,cosmetics,social,48,524,9.2
+citations by source type,VN,cosmetics,brand,53,524,10.1
+citations by source type,VN,cosmetics,review,18,524,3.4
+citations by source type,VN,cosmetics,health,109,524,20.8
+citations by source type,VN,cosmetics,other,102,524,19.5
+citations by source type,VN,e2w,retail,162,525,30.9
+citations by source type,VN,e2w,news,112,525,21.3
+citations by source type,VN,e2w,social,36,525,6.9
+citations by source type,VN,e2w,brand,112,525,21.3
+citations by source type,VN,e2w,review,4,525,0.8
+citations by source type,VN,e2w,health,29,525,5.5
+citations by source type,VN,e2w,other,70,525,13.3
+citations by source type,TH,appliances,retail,104,482,21.6
+citations by source type,TH,appliances,news,27,482,5.6
+citations by source type,TH,appliances,social,86,482,17.8
+citations by source type,TH,appliances,brand,130,482,27.0
+citations by source type,TH,appliances,review,23,482,4.8
+citations by source type,TH,appliances,health,6,482,1.2
+citations by source type,TH,appliances,other,106,482,22.0
+citations by source type,TH,cosmetics,retail,60,525,11.4
+citations by source type,TH,cosmetics,news,60,525,11.4
+citations by source type,TH,cosmetics,social,129,525,24.6
+citations by source type,TH,cosmetics,brand,67,525,12.8
+citations by source type,TH,cosmetics,review,29,525,5.5
+citations by source type,TH,cosmetics,health,55,525,10.5
+citations by source type,TH,cosmetics,other,125,525,23.8
+citations by source type,TH,e2w,retail,47,455,10.3
+citations by source type,TH,e2w,news,49,455,10.8
+citations by source type,TH,e2w,social,74,455,16.3
+citations by source type,TH,e2w,brand,81,455,17.8
+citations by source type,TH,e2w,review,27,455,5.9
+citations by source type,TH,e2w,health,10,455,2.2
+citations by source type,TH,e2w,other,167,455,36.7
+citations by source type,ID,appliances,retail,92,471,19.5
+citations by source type,ID,appliances,news,92,471,19.5
+citations by source type,ID,appliances,social,65,471,13.8
+citations by source type,ID,appliances,brand,96,471,20.4
+citations by source type,ID,appliances,review,16,471,3.4
+citations by source type,ID,appliances,health,5,471,1.1
+citations by source type,ID,appliances,other,105,471,22.3
+citations by source type,ID,cosmetics,retail,41,532,7.7
+citations by source type,ID,cosmetics,news,112,532,21.1
+citations by source type,ID,cosmetics,social,87,532,16.4
+citations by source type,ID,cosmetics,brand,65,532,12.2
+citations by source type,ID,cosmetics,review,23,532,4.3
+citations by source type,ID,cosmetics,health,118,532,22.2
+citations by source type,ID,cosmetics,other,86,532,16.2
+citations by source type,ID,e2w,retail,32,495,6.5
+citations by source type,ID,e2w,news,177,495,35.8
+citations by source type,ID,e2w,social,83,495,16.8
+citations by source type,ID,e2w,brand,56,495,11.3
+citations by source type,ID,e2w,review,12,495,2.4
+citations by source type,ID,e2w,health,7,495,1.4
+citations by source type,ID,e2w,other,128,495,25.9
+answers citing the site,VN,appliances,dienmayxanh.com (retail),49,120,40.8
+answers citing the site,VN,appliances,facebook.com (social),26,120,21.7
+answers citing the site,VN,appliances,hc.com.vn (retail),25,120,20.8
+answers citing the site,VN,appliances,viettelstore.vn (retail),19,120,15.8
+answers citing the site,VN,appliances,fptshop.com.vn (retail),18,120,15.0
+answers citing the site,VN,cosmetics,nhathuoclongchau.com.vn (health),26,120,21.7
+answers citing the site,VN,cosmetics,facebook.com (social),21,120,17.5
+answers citing the site,VN,cosmetics,hasaki.vn (retail),18,120,15.0
+answers citing the site,VN,cosmetics,elle.vn (news),15,120,12.5
+answers citing the site,VN,cosmetics,watsons.vn (retail),14,120,11.7
+answers citing the site,VN,e2w,facebook.com (social),25,120,20.8
+answers citing the site,VN,e2w,xedienxanhsaigon.com (retail),17,120,14.2
+answers citing the site,VN,e2w,dantri.com.vn (news),13,120,10.8
+answers citing the site,VN,e2w,thegioixedien.com.vn (retail),10,120,8.3
+answers citing the site,VN,e2w,vnexpress.net (news),10,120,8.3
+answers citing the site,VN,e2w,xedienvietthanh.com (retail),10,120,8.3
+answers citing the site,TH,appliances,facebook.com (social),36,120,30.0
+answers citing the site,TH,appliances,pantip.com (forum),22,120,18.3
+answers citing the site,TH,appliances,th.my-best.com (review),14,120,11.7
+answers citing the site,TH,appliances,scair.co.th (retail),12,120,10.0
+answers citing the site,TH,appliances,sanook.com (news),11,120,9.2
+answers citing the site,TH,cosmetics,lemon8-app.com (social),30,120,25.0
+answers citing the site,TH,cosmetics,facebook.com (social),28,120,23.3
+answers citing the site,TH,cosmetics,th.my-best.com (review),27,120,22.5
+answers citing the site,TH,cosmetics,cosmenet.in.th (forum),20,120,16.7
+answers citing the site,TH,cosmetics,watsons.co.th (retail),15,120,12.5
+answers citing the site,TH,e2w,facebook.com (social),35,120,29.2
+answers citing the site,TH,e2w,youtube.com (social),15,120,12.5
+answers citing the site,TH,e2w,krungsrimarket.cjdataservice.com (other),12,120,10.0
+answers citing the site,TH,e2w,grab.com (other),11,120,9.2
+answers citing the site,TH,e2w,autospinn.com (news),8,120,6.7
+answers citing the site,TH,e2w,pantip.com (forum),8,120,6.7
+answers citing the site,ID,appliances,suara.com (news),19,120,15.8
+answers citing the site,ID,appliances,youtube.com (social),17,120,14.2
+answers citing the site,ID,appliances,instagram.com (social),16,120,13.3
+answers citing the site,ID,appliances,facebook.com (social),11,120,9.2
+answers citing the site,ID,appliances,kompas.com (news),11,120,9.2
+answers citing the site,ID,cosmetics,suara.com (news),31,120,25.8
+answers citing the site,ID,cosmetics,halodoc.com (health),24,120,20.0
+answers citing the site,ID,cosmetics,alodokter.com (health),21,120,17.5
+answers citing the site,ID,cosmetics,instagram.com (social),20,120,16.7
+answers citing the site,ID,cosmetics,hellosehat.com (health),19,120,15.8
+answers citing the site,ID,cosmetics,id.my-best.com (review),19,120,15.8
+answers citing the site,ID,e2w,otomotif.kompas.com (news),30,120,25.0
+answers citing the site,ID,e2w,instagram.com (social),26,120,21.7
+answers citing the site,ID,e2w,suara.com (news),25,120,20.8
+answers citing the site,ID,e2w,youtube.com (social),23,120,19.2
+answers citing the site,ID,e2w,facebook.com (social),21,120,17.5
+questions where two engines share no source,ALL,ALL,Perplexity-Sonar|google_aio,207,349,59.3
+questions where two engines share no source,ALL,ALL,Perplexity-Sonar|Claude-Sonnet-4.5,317,360,88.1
+questions where two engines share no source,ALL,ALL,google_aio|Claude-Sonnet-4.5,293,349,84.0
+citations on a domain of the country,VN,ALL,Perplexity-Sonar,675,807,83.6
+citations on a domain of the country,TH,ALL,Perplexity-Sonar,269,771,34.9
+citations on a domain of the country,ID,ALL,Perplexity-Sonar,509,782,65.1
+citations on a domain of the country,VN,ALL,google_aio,584,769,75.9
+citations on a domain of the country,TH,ALL,google_aio,323,691,46.7
+citations on a domain of the country,ID,ALL,google_aio,396,716,55.3
+citations on a domain of the country,VN,ALL,Claude-Sonnet-4.5,435,2442,17.8
+citations on a domain of the country,TH,ALL,Claude-Sonnet-4.5,139,3112,4.5
+citations on a domain of the country,ID,ALL,Claude-Sonnet-4.5,553,2568,21.5
+answers citing at least one brand website,VN,ALL,brand site,171,360,47.5
+answers citing at least one brand website,TH,ALL,brand site,165,360,45.8
+answers citing at least one brand website,ID,ALL,brand site,144,360,40.0
+buying questions asked twice: brand list changed,ALL,ALL,four engines,305,512,59.6
+brand mentions taken by the top three brands,VN,appliances,consideration,244,538,45.4
+brand mentions taken by the top three brands,VN,cosmetics,consideration,84,426,19.7
+brand mentions taken by the top three brands,VN,e2w,consideration,248,436,56.9
+brand mentions taken by the top three brands,TH,appliances,consideration,199,522,38.1
+brand mentions taken by the top three brands,TH,cosmetics,consideration,104,412,25.2
+brand mentions taken by the top three brands,TH,e2w,consideration,157,394,39.8
+brand mentions taken by the top three brands,ID,appliances,consideration,240,545,44.0
+brand mentions taken by the top three brands,ID,cosmetics,consideration,145,478,30.3
+brand mentions taken by the top three brands,ID,e2w,consideration,199,582,34.2
