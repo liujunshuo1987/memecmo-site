@@ -64,13 +64,12 @@ One definition for every page: `_src/nav.json` (labels in the eight site languag
 goes). `build.js`, `build-about.js` and the Python builders (through `_src/sitenav.py`) read it; no page
 keeps a nav of its own, and the hand-kept `compare/index.html` is patched by `build_articles.py`.
 
-The items, in the order of a visitor's questions: **Product** (what is it) · **Pricing** (what does it
-cost) · **MCP** (how does it plug into my AI and my systems) · **Articles** (what do you know) ·
-**About** (who are you). **API** is defined in `nav.json` but not shown yet: it joins after MCP, and the
-footer, once the app has an API page in its six languages (add `"api"` to `items`). Home sections
-(methods, platform, promises, markets, contact) are read by scrolling and are not nav items. Guide,
-Demo, Compare, the US site, Contact, Privacy, Terms and llms.txt are in the footer; the US site is also
-the last entry of the language menu.
+Six items, in the order of a visitor's questions: **Product** (what is it) · **Pricing** (what does it
+cost) · **MCP** · **API** (how does it plug into my AI and my systems) · **Articles** (what do you know) ·
+**About** (who are you). API opens the app's API reference (`app.memecmo.ai/api-reference`). Home
+sections (methods, platform, promises, markets, contact) are read by scrolling and are not nav items.
+Guide, Demo, Compare, the US site, Contact, Privacy, Terms and llms.txt are in the footer; the US site
+is also the last entry of the language menu.
 
 Rule for changes: six items at most; a seventh goes in only when one comes out. Panels (Product /
 Developers / Resources / Company) are for a site with more than about twenty destinations; this one has

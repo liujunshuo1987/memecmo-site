@@ -304,7 +304,7 @@ footer{border-top:1px solid var(--edge);padding:var(--s-8) 0 var(--s-10);margin-
 /* ── adaptive layout: one column under 960, tighter gutters on phones ── */
 @media(max-width:1600px){.nav-brand span{display:none}.nav-links{gap:var(--s-3)}.nav-in{gap:var(--s-4)}}
 .nav-links a,.nav-signin{white-space:nowrap}
-/* the links (_src/nav.json; measured with all six, API included) need at most 938px beside the brand and the buttons (2026-12-19: Filipino 938, Vietnamese 917, Malay 910, English 776): below 1000px, the menu button */
+/* the six links (_src/nav.json) need at most 938px beside the brand and the buttons (2026-12-19: Filipino 938, Vietnamese 917, Malay 910, English 776): below 1000px, the menu button */
 @media(max-width:1000px){
   .nav-links{display:none}
   .nav-hamburger{display:block}
@@ -555,7 +555,7 @@ footer{border-top:1px solid var(--edge);padding:var(--s-8) 0 var(--s-10);margin-
 <footer>
   <div class="wrap foot">
     <span>© {{YEAR}} MemeCMO.ai</span>
-    <span><a href="{{ABOUT_URL}}">{{NAV_ABOUT}}</a> · <a href="{{ARTICLES_URL}}">{{NAV_ARTICLES}}</a> · <a href="{{PRICING_URL}}">{{NAV_PRICING}}</a> · <a href="{{MCP_URL}}">MCP</a> · <a href="https://app.memecmo.ai/guide">{{NAV_GUIDE}}</a> · <a href="https://app.memecmo.ai/demo">Demo</a> · <a href="/compare/">Compare</a> · <a href="{{GEO_VN_URL}}">{{GEO_VN_LABEL}}</a> · <a href="https://us.memecmo.ai/">{{NAV_US}}</a> · <a href="#contact">{{NAV_CONTACT}}</a> · <a href="https://app.memecmo.ai/privacy">Privacy</a> · <a href="https://app.memecmo.ai/terms">Terms</a> · <a href="/llms.txt">llms.txt</a> · <a href="#hero">{{FOOTER_BACK_TOP}} ↑</a></span>
+    <span><a href="{{ABOUT_URL}}">{{NAV_ABOUT}}</a> · <a href="{{ARTICLES_URL}}">{{NAV_ARTICLES}}</a> · <a href="{{PRICING_URL}}">{{NAV_PRICING}}</a> · <a href="{{MCP_URL}}">MCP</a> · <a href="{{API_URL}}">API</a> · <a href="https://app.memecmo.ai/guide">{{NAV_GUIDE}}</a> · <a href="https://app.memecmo.ai/demo">Demo</a> · <a href="/compare/">Compare</a> · <a href="{{GEO_VN_URL}}">{{GEO_VN_LABEL}}</a> · <a href="https://us.memecmo.ai/">{{NAV_US}}</a> · <a href="#contact">{{NAV_CONTACT}}</a> · <a href="https://app.memecmo.ai/privacy">Privacy</a> · <a href="https://app.memecmo.ai/terms">Terms</a> · <a href="/llms.txt">llms.txt</a> · <a href="#hero">{{FOOTER_BACK_TOP}} ↑</a></span>
     <span class="legal">{{FOOTER_LICENSE}}</span>
   </div>
 </footer>

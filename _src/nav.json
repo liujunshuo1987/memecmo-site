@@ -1,17 +1,17 @@
 {
   "_doc": [
     "The one navigation of memecmo.ai (2026-12-19). Every page builder reads this file; no page keeps a nav of its own.",
-    "The items, in the order of a visitor's questions: what is it (Product), what does it cost (Pricing), how does it plug into my AI and my systems (MCP, then API), what do you know (Articles), who are you (About).",
-    "API is defined below but not in `items` yet (2026-12-19): its page in the app is Chinese-first. It goes back between MCP and Articles, and into the footer, when the app has an API page in its six languages.",
+    "Six items, in the order of a visitor's questions: what is it (Product), what does it cost (Pricing), how does it plug into my AI and my systems (MCP, API), what do you know (Articles), who are you (About).",
+    "API opens the app's API reference (app.memecmo.ai/api-reference, six languages); it joined the nav once that page existed.",
     "Home sections (methods, platform, promises, markets, contact) are read by scrolling; they are not nav items. Guide, Compare, the US site, Contact, Privacy, Terms and llms.txt live in the footer; the US site is also in the language menu.",
     "Rule for changes: six items at most; a seventh goes in only when one comes out. Group the items into panels (Product / Developers / Resources / Company) only when the site has more than about twenty destinations; today it has fourteen."
   ],
-  "items": ["product", "pricing", "mcp", "articles", "about"],
+  "items": ["product", "pricing", "mcp", "api", "articles", "about"],
   "href": {
     "product": "{home}#measure",
     "pricing": "https://app.memecmo.ai/pricing?lang={app}",
     "mcp": "https://app.memecmo.ai/mcp?lang={app}",
-    "api": "https://app.memecmo.ai/connector?lang={app}",
+    "api": "https://app.memecmo.ai/api-reference?lang={app}",
     "articles": "{home}articles/",
     "about": "{home}about/"
   },
