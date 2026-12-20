@@ -559,17 +559,18 @@ footer{border-top:1px solid var(--edge);padding:var(--s-8) 0 var(--s-10);margin-
 .nav-links a,.nav-signin{white-space:nowrap}
 /* nine links do not fit beside the brand and the buttons below 1280px (and the Vietnamese labels need more): menu button */
 @media(max-width:1280px){
-  .nav-links,.nav-signin{display:none}
+  .nav-links{display:none}
   .nav-hamburger{display:block}
   .nav.menu-open .nav-links{display:flex;position:absolute;top:64px;left:0;right:0;background:var(--canvas);border-bottom:1px solid var(--edge);flex-direction:column;padding:var(--s-5) var(--gutter);gap:var(--s-4)}
 }
 /* the Vietnamese labels are longer: the menu button takes over below 1440px there */
 @media(max-width:1440px){
-  html[lang=vi] .nav-links,html[lang=vi] .nav-signin{display:none}
+  html[lang=vi] .nav-links{display:none}
   html[lang=vi] .nav-hamburger{display:block}
   html[lang=vi] .nav.menu-open .nav-links{display:flex;position:absolute;top:64px;left:0;right:0;background:var(--canvas);border-bottom:1px solid var(--edge);flex-direction:column;padding:var(--s-5) var(--gutter);gap:var(--s-4)}
 }
 @media(max-width:960px){
+  .nav-signin{display:none}
   .story-grid,.story-flip .story-grid,.proof-grid,.eng-classes{grid-template-columns:1fr}
   .hero-sky,.sec-px,.band-trail{display:none}
   .story-flip .story-copy{order:0}
