@@ -57,7 +57,7 @@ A skill is a whole job written down step by step, so an assistant does it the sa
 - `memecmo-gap-to-brief`: turn one gap question into a one-page writing brief, check the draft before it is published, log the piece once it is live. File: https://app.memecmo.ai/skills/memecmo-gap-to-brief/SKILL.md. Zip for Claude (Customize -> Skills -> + -> Upload a skill): https://app.memecmo.ai/skills/memecmo-gap-to-brief.zip. Claude Code: put the folder in ~/.claude/skills/.
 - `memecmo-weekly-review`: a one-page weekly review: the latest scan against the one before, counted the same way, which questions moved, what was published and what was measured after it, the three things to do next. File: https://app.memecmo.ai/skills/memecmo-weekly-review/SKILL.md. Zip: https://app.memecmo.ai/skills/memecmo-weekly-review.zip.
 
-The same data over REST, with the same bearer: https://app.memecmo.ai/connector
+The same data over REST, with the same bearer: https://app.memecmo.ai/api-reference
 
 ## What MemeCMO measures (standard metrics, per AI engine)
 - **Presence**: how often the brand is mentioned at all across the tracked buyer questions.
@@ -110,6 +110,7 @@ Measurement discipline: a frozen prompt panel (the same buyer questions every sc
 
 ## Reference pages
 - Connect an AI assistant (MemeCMO MCP, 8 languages): https://app.memecmo.ai/mcp
+- API reference (REST endpoints, webhooks, six languages): https://app.memecmo.ai/api-reference
 - Connector reference (MCP tools and REST): https://app.memecmo.ai/connector
 - Product guide (how to read every metric and deliverable): https://app.memecmo.ai/guide
 - About / legal entity: https://app.memecmo.ai/about
