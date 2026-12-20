@@ -18,6 +18,8 @@ import json
 import os
 import re
 
+import sitenav
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://memecmo.ai'
 URLS = {'en': SITE + '/geo-vietnam/', 'vi': SITE + '/vi/geo-viet-nam/', 'zh': SITE + '/zh/geo-vietnam/'}
@@ -161,6 +163,7 @@ ul.plain{padding-left:20px}ul.plain li{margin-bottom:6px}
 ul.links{list-style:none;padding:0;margin:18px 0 0}ul.links li{margin-bottom:6px}ul.links a{color:var(--press)}
 footer{margin-top:52px;font-size:12px;color:var(--faint);border-top:1px solid var(--edge);padding-top:18px}
 footer a{color:var(--faint)}
+@media(max-width:900px){header.site{flex-wrap:wrap;gap:8px}header.site nav a{margin-left:0;margin-right:16px}}
 @media(max-width:640px){.pair{grid-template-columns:1fr}h1{font-size:28px}header.site{flex-wrap:wrap;gap:8px}nav a{margin-left:0;margin-right:14px}}
 """
 
@@ -252,7 +255,7 @@ def page(k):
 </head>
 <body>
 <div class="wrap">
-<header class="site"><a class="logo" href="%(home)s">%(logo)s MemeCMO</a><nav><a href="%(articles)s">%(articles_l)s</a><a href="%(about)s">About</a><a href="/compare/">Compare</a><a href="https://app.memecmo.ai/demo">Demo</a></nav></header>
+<header class="site"><a class="logo" href="%(home)s">%(logo)s MemeCMO</a><nav>%(nav)s</nav></header>
 <div class="kicker">%(kicker)s</div>
 <h1>%(h1)s</h1>
 <p class="lead">%(lead)s</p>
@@ -276,7 +279,7 @@ def page(k):
 ''' % {
         'lang': c['lang'], 'title': e(c['title']), 'desc': e(c['desc']), 'url': URLS[k], 'alt': alt,
         'ld': '\n'.join('<script type="application/ld+json">\n%s\n</script>' % json.dumps(x, ensure_ascii=False, indent=2) for x in ld),
-        'articles': {'en': '/articles/', 'vi': '/vi/articles/', 'zh': '/zh/articles/'}[k], 'articles_l': {'en': 'Articles', 'vi': 'Bài viết', 'zh': '文章'}[k],
+        'nav': sitenav.anchors(k),  # the six site-wide items (_src/nav.json)
         'css': CSS, 'home': c['home'], 'about': c['about'], 'logo': LOGO, 'kicker': e(c['kicker']), 'h1': e(c['h1']),
         'lead': e(c['lead']), 'stat_h': e(c['stat_h']), 'stat_p': c['stat_p'],
         'sh0': e(c['stage_head'][0]), 'sh1': e(c['stage_head'][1]), 'sh2': e(c['stage_head'][2]), 'rows': rows,

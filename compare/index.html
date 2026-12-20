@@ -62,6 +62,7 @@
   .logo { display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--ink); font-weight:700; font-size:17px; }
   nav a { color:var(--dim); text-decoration:none; font-size:13.5px; margin-left:18px; }
   nav a:hover { color:var(--ink); }
+  @media (max-width:900px) { header.site { flex-wrap:wrap; gap:8px; } header.site nav a { margin-left:0; margin-right:16px; } }
   h1 { font-size: 30px; line-height:1.25; margin: 0 0 10px; letter-spacing:-.3px; }
   .sub { color:var(--dim); font-size:15px; margin-bottom: 28px; }
   .note { background:var(--raised); border-radius:10px; padding:12px 16px; font-size:13px; color:var(--dim); margin-bottom:28px; }
@@ -92,10 +93,12 @@
       MemeCMO
     </a>
     <nav>
+      <a href="/#measure">Product</a>
+      <a href="https://app.memecmo.ai/pricing?lang=en">Pricing</a>
+      <a href="https://app.memecmo.ai/mcp?lang=en">MCP</a>
+      <a href="https://app.memecmo.ai/connector?lang=en">API</a>
       <a href="/articles/">Articles</a>
       <a href="/about/">About</a>
-      <a href="https://app.memecmo.ai/demo">Live demo</a>
-      <a href="https://app.memecmo.ai/guide">Guide</a>
     </nav>
   </header>
 

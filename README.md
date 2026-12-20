@@ -58,6 +58,21 @@ To regenerate `og.png`: `python3 _src/make_og.py` (requires Pillow: `pip install
 - **sitemap.xml**: every URL declares its hreflang siblings.
 - **HSTS / X-Frame-Options / Referrer-Policy / Permissions-Policy**: set in `vercel.json`.
 
+## Navigation
+
+One definition for every page: `_src/nav.json` (labels in the eight site languages, where each item
+goes). `build.js`, `build-about.js` and the Python builders (through `_src/sitenav.py`) read it; no page
+keeps a nav of its own, and the hand-kept `compare/index.html` is patched by `build_articles.py`.
+
+Six items, in the order of a visitor's questions: **Product** (what is it) · **Pricing** (what does it
+cost) · **MCP** · **API** (how does it plug into my AI and my systems) · **Articles** (what do you know) ·
+**About** (who are you). Home sections (methods, platform, promises, markets, contact) are read by
+scrolling and are not nav items. Guide, Demo, Compare, the US site, Contact, Privacy, Terms and llms.txt
+are in the footer; the US site is also the last entry of the language menu.
+
+Rule for changes: a seventh item goes in only when one comes out. Panels (Product / Developers /
+Resources / Company) are for a site with more than about twenty destinations; this one has fourteen.
+
 ## Articles column
 
 The nav's **Articles** link opens `/articles/` (and `/<locale>/articles/` in every site language), an index of

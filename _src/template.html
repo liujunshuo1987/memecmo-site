@@ -128,6 +128,7 @@ button:not(:disabled):active,.btn-primary:active,.btn-ghost:active,.nav-cta:acti
 .lang-menu a{display:flex;justify-content:space-between;gap:12px;padding:8px 10px;border-radius:var(--r-xs);font-size:13px;color:var(--dim)}
 .lang-menu a:hover{background:var(--soft);color:var(--ink)}
 .lang-menu .code{color:var(--faint);font-size:var(--t-xs)}
+.lang-menu .region{border-top:1px solid var(--edge);margin-top:4px;padding-top:4px}
 .nav-signin{font-size:13.5px;color:var(--dim)}
 .nav-signin:hover{color:var(--ink)}
 .nav-cta{background:var(--brand);color:#fff;font-size:13.5px;font-weight:600;padding:9px 16px;border-radius:var(--r-sm);white-space:nowrap}
@@ -303,17 +304,11 @@ footer{border-top:1px solid var(--edge);padding:var(--s-8) 0 var(--s-10);margin-
 /* ── adaptive layout: one column under 960, tighter gutters on phones ── */
 @media(max-width:1600px){.nav-brand span{display:none}.nav-links{gap:var(--s-3)}.nav-in{gap:var(--s-4)}}
 .nav-links a,.nav-signin{white-space:nowrap}
-/* nine links do not fit beside the brand and the buttons below 1280px (and the Vietnamese labels need more): menu button */
-@media(max-width:1280px){
+/* six links (_src/nav.json) need at most 938px beside the brand and the buttons (measured 2026-12-19: Filipino 938, Vietnamese 917, Malay 910, English 776): below 1000px, the menu button */
+@media(max-width:1000px){
   .nav-links{display:none}
   .nav-hamburger{display:block}
   .nav.menu-open .nav-links{display:flex;position:absolute;top:64px;left:0;right:0;background:var(--canvas);border-bottom:1px solid var(--edge);flex-direction:column;padding:var(--s-5) var(--gutter);gap:var(--s-4)}
-}
-/* the Vietnamese labels are longer: the menu button takes over below 1440px there */
-@media(max-width:1440px){
-  html[lang=vi] .nav-links{display:none}
-  html[lang=vi] .nav-hamburger{display:block}
-  html[lang=vi] .nav.menu-open .nav-links{display:flex;position:absolute;top:64px;left:0;right:0;background:var(--canvas);border-bottom:1px solid var(--edge);flex-direction:column;padding:var(--s-5) var(--gutter);gap:var(--s-4)}
 }
 @media(max-width:960px){
   .nav-signin{display:none}
@@ -346,16 +341,9 @@ footer{border-top:1px solid var(--edge);padding:var(--s-8) 0 var(--s-10);margin-
 <nav class="nav" id="nav">
   <div class="nav-in">
     <a class="nav-brand" href="{{CANONICAL}}"><img src="/favicon.svg?v=2" alt="MemeCMO"><b>MEMECMO.AI</b><span>The answer in AI</span></a>
+    <!-- Six items, the same on every page: _src/nav.json -->
     <div class="nav-links" id="navLinks">
-      <a href="#methods">{{NAV_METHODS}}</a>
-      <a href="#geo-tech">{{NAV_TECH}}</a>
-      <a href="#philosophy">{{NAV_PHILOSOPHY}}</a>
-      <a href="#market">{{NAV_MARKET}}</a>
-      <a href="/about/">{{NAV_ABOUT}}</a>
-      <a href="{{ARTICLES_URL}}">{{NAV_ARTICLES}}</a>
-      <a href="https://app.memecmo.ai/guide">{{NAV_GUIDE}}</a>
-      <a href="https://us.memecmo.ai/">{{NAV_US}}</a>
-      <a href="#contact">{{NAV_CONTACT}}</a>
+{{NAV_LINKS}}
     </div>
     <div class="lang-switch" id="langSwitch">
       <button class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">
@@ -363,6 +351,7 @@ footer{border-top:1px solid var(--edge);padding:var(--s-8) 0 var(--s-10);margin-
       </button>
       <ul class="lang-menu" role="menu">
 {{LANG_MENU}}
+        <li class="region"><a href="https://us.memecmo.ai/">{{NAV_US}}<span class="code">US ↗</span></a></li>
       </ul>
     </div>
     <a class="nav-signin" href="https://app.memecmo.ai/login">{{NAV_SIGNIN}}</a>
@@ -566,7 +555,7 @@ footer{border-top:1px solid var(--edge);padding:var(--s-8) 0 var(--s-10);margin-
 <footer>
   <div class="wrap foot">
     <span>© {{YEAR}} MemeCMO.ai</span>
-    <span><a href="/about/">About</a> · <a href="{{ARTICLES_URL}}">{{NAV_ARTICLES}}</a> · <a href="https://app.memecmo.ai/guide">Guide</a> · <a href="/compare/">Compare</a> · <a href="{{GEO_VN_URL}}">{{GEO_VN_LABEL}}</a> · <a href="https://app.memecmo.ai/privacy">Privacy</a> · <a href="https://app.memecmo.ai/terms">Terms</a> · <a href="/llms.txt">llms.txt</a> · <a href="#hero">{{FOOTER_BACK_TOP}} ↑</a></span>
+    <span><a href="{{ABOUT_URL}}">{{NAV_ABOUT}}</a> · <a href="{{ARTICLES_URL}}">{{NAV_ARTICLES}}</a> · <a href="{{PRICING_URL}}">{{NAV_PRICING}}</a> · <a href="{{MCP_URL}}">MCP</a> · <a href="{{API_URL}}">API</a> · <a href="https://app.memecmo.ai/guide">{{NAV_GUIDE}}</a> · <a href="https://app.memecmo.ai/demo">Demo</a> · <a href="/compare/">Compare</a> · <a href="{{GEO_VN_URL}}">{{GEO_VN_LABEL}}</a> · <a href="https://us.memecmo.ai/">{{NAV_US}}</a> · <a href="#contact">{{NAV_CONTACT}}</a> · <a href="https://app.memecmo.ai/privacy">Privacy</a> · <a href="https://app.memecmo.ai/terms">Terms</a> · <a href="/llms.txt">llms.txt</a> · <a href="#hero">{{FOOTER_BACK_TOP}} ↑</a></span>
     <span class="legal">{{FOOTER_LICENSE}}</span>
   </div>
 </footer>

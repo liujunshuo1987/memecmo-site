@@ -12,6 +12,19 @@ const EN = fs.readFileSync(path.join(ROOT, 'about', 'index.html'), 'utf8')
   .replace(/<link rel="canonical" href="[^"]*about\/">/, '<link rel="canonical" href="https://memecmo.ai/about/">');
 
 const SITE = 'https://memecmo.ai';
+
+// The site navigation: one definition for every page builder (_src/nav.json).
+const NAV = JSON.parse(fs.readFileSync(path.join(__dirname, 'nav.json'), 'utf8'));
+function navBlock(lc) {
+  const home = lc === 'en' ? '/' : `/${lc}/`;
+  const labels = NAV.labels[lc] || NAV.labels.en;
+  const links = NAV.items.map((k) => {
+    const href = NAV.href[k].split('{home}').join(home).split('{app}').join(NAV.app_lang[lc] || 'en');
+    return `  <a class="lnk${k === 'about' ? ' on' : ''}" href="${href}">${labels[k]}</a>`;
+  }).join('\n');
+  return `<!--nav:start-->\n${links}\n  <!--nav:end-->`;
+}
+const withNav = (html, lc) => html.replace(/<!--nav:start-->[\s\S]*?<!--nav:end-->/, navBlock(lc));
 const LOCS = { en: '', zh: 'zh/', 'zh-hant': 'zh-hant/', vi: 'vi/', id: 'id/', th: 'th/', fil: 'fil/', ms: 'ms/' };
 const HREF = { 'zh-hant': 'zh-Hant' };
 const HREFLANG = Object.entries(LOCS).map(([lc, p]) =>
@@ -145,20 +158,17 @@ function withHreflang(html, canonicalPath) {
     `<link rel="canonical" href="${SITE}/${canonicalPath}about/">\n${HREFLANG}`);
 }
 
-let en = withHreflang(EN, '');
+let en = withNav(withHreflang(EN, ''), 'en');
 fs.writeFileSync(path.join(ROOT, 'about', 'index.html'), en, 'utf8');
 console.log('  about/ (en) hreflang ✓');
 
 for (const [lc, dict] of Object.entries(T)) {
-  let html = withHreflang(EN, LOCS[lc]);
+  let html = withNav(withHreflang(EN, LOCS[lc]), lc);
   html = html.replace('<html lang="en">', `<html lang="${dict._lang}">`);
   for (const [k, v] of Object.entries(dict)) {
     if (k === '_lang') continue;
     html = html.split(k).join(v);
   }
-  // Articles column link, in the locale's language (labels as in build.js).
-  const ART = { zh: '文章', 'zh-hant': '文章', vi: 'Bài viết', id: 'Artikel', th: 'บทความ', fil: 'Mga Artikulo', ms: 'Artikel' };
-  html = html.split('<a class="lnk" href="/articles/">Articles</a>').join(`<a class="lnk" href="/${LOCS[lc]}articles/">${ART[lc] || 'Articles'}</a>`);
   // The app's interface language for this locale (six since 2026-11-26).
   const appLang = { zh: 'zh', 'zh-hant': 'zh-hant', vi: 'vi', id: 'id', th: 'th' }[lc] || 'en';
   html = html.split('https://app.memecmo.ai/login?lang=en').join(`https://app.memecmo.ai/login?lang=${appLang}`);

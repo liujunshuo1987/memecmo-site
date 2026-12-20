@@ -24,6 +24,7 @@ sys.path.insert(0, os.path.join(SRC, 'articles'))
 sys.path.insert(0, SRC)
 import sea_ai_sources_2026_11 as SNAP  # noqa: E402
 import build_geo_vietnam as GEO  # noqa: E402
+import sitenav  # noqa: E402
 
 SITE = 'https://memecmo.ai'
 e = html.escape
@@ -31,16 +32,6 @@ LOCALES = ['en', 'zh', 'zh-hant', 'vi', 'id', 'th', 'fil', 'ms']
 HREFLANG = {'en': 'en', 'zh': 'zh-Hans', 'zh-hant': 'zh-Hant', 'vi': 'vi', 'id': 'id', 'th': 'th', 'fil': 'fil', 'ms': 'ms'}
 NATIVE = {'en': 'English', 'zh': '中文', 'zh-hant': '繁體中文', 'vi': 'Tiếng Việt', 'id': 'Bahasa Indonesia', 'th': 'ภาษาไทย', 'fil': 'Filipino', 'ms': 'Bahasa Melayu'}
 FALLBACK = {'en': ['en'], 'zh': ['zh', 'en'], 'zh-hant': ['zh', 'en'], 'vi': ['vi', 'en'], 'id': ['id', 'en'], 'th': ['th', 'en'], 'fil': ['en'], 'ms': ['en']}
-NAV = {
-    'en': ('Articles', 'About', 'Compare', 'Demo'),
-    'zh': ('文章', '关于我们', '平台对比', '演示'),
-    'zh-hant': ('文章', '關於我們', '平台對比', '演示'),
-    'vi': ('Bài viết', 'Về chúng tôi', 'So sánh', 'Demo'),
-    'id': ('Artikel', 'Tentang', 'Perbandingan', 'Demo'),
-    'th': ('บทความ', 'เกี่ยวกับเรา', 'เปรียบเทียบ', 'เดโม'),
-    'fil': ('Mga Artikulo', 'Tungkol', 'Paghahambing', 'Demo'),
-    'ms': ('Artikel', 'Tentang kami', 'Perbandingan', 'Demo'),
-}
 INDEX = {
     'en': ('Articles', 'Research and guides from MemeCMO on how AI engines answer buyers in Southeast Asia. Published from time to time.', 'Also in'),
     'zh': ('文章', 'MemeCMO 关于东南亚 AI 如何回答买家问题的研究与指南，不定期更新。', '其他语言'),
@@ -86,6 +77,7 @@ def fmt_date(iso, lc):
 CSS = GEO.CSS + """
 html[lang=th] body{font-family:-apple-system,"Segoe UI","Noto Sans Thai","Thonburi","Leelawadee UI",Roboto,Arial,sans-serif}
 header.site nav a.on{color:var(--ink);font-weight:600}
+@media(max-width:900px){header.site{flex-wrap:wrap;gap:8px}header.site nav a{margin-left:0;margin-right:16px}}
 .langs{font-size:12.5px;color:var(--faint);margin:-6px 0 22px}.langs a{color:var(--dim);margin-right:12px}.langs b{color:var(--ink);font-weight:600;margin-right:12px}
 .meta{font-size:13px;color:var(--faint);margin:-18px 0 26px}.mt{font-size:13px;color:var(--faint);margin:-4px 0 18px}
 .toc{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px;margin:0 0 8px}nav.toc a{color:var(--press);text-decoration:none;margin-left:0}
@@ -115,11 +107,9 @@ ul.idx p{margin:0 0 8px;font-size:14.5px;color:var(--dim)}.when{font-size:12.5px
 
 
 def header(lc, here_index=False):
-    a, ab, cmp, demo = NAV[lc]
-    about = '/' + prefix(lc) + 'about/'
-    return ('<header class="site"><a class="logo" href="%s">%s MemeCMO</a><nav><a%s href="%s">%s</a><a href="%s">%s</a>'
-            '<a href="/compare/">%s</a><a href="https://app.memecmo.ai/demo">%s</a></nav></header>') % (
-        home_url(lc), GEO.LOGO, ' class="on"' if here_index else '', index_url(lc), e(a), about, e(ab), e(cmp), e(demo))
+    # The six site-wide nav items (_src/nav.json); Articles is marked on its own index.
+    return '<header class="site"><a class="logo" href="%s">%s MemeCMO</a><nav>%s</nav></header>' % (
+        home_url(lc), GEO.LOGO, sitenav.anchors(lc, 'articles' if here_index else None))
 
 
 def doc(lc, title, desc, url, alternates, ld, body, og_type='article'):
@@ -393,3 +383,6 @@ if __name__ == '__main__':
     with open(os.path.join(SRC, 'articles', 'registry.json'), 'w', encoding='utf-8') as f:
         json.dump(reg, f, ensure_ascii=False, indent=1)
     print('wrote _src/articles/registry.json')
+    # The hand-kept comparison page carries the same six nav items (_src/nav.json).
+    if sitenav.patch_static(os.path.join(ROOT, 'compare', 'index.html'), 'en'):
+        print('updated the nav of compare/index.html')

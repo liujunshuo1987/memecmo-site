@@ -21,6 +21,12 @@ const DEFAULT_LOCALE = 'en';
 const APP_LANGS = { en: 'en', zh: 'zh', 'zh-hant': 'zh-hant', vi: 'vi', id: 'id', th: 'th' };
 const SITE_URL = 'https://memecmo.ai';
 // The Articles column (built by _src/build_articles.py, which also writes the registry read below).
+// The site navigation: one definition for every page builder (_src/nav.json).
+const NAV = JSON.parse(fs.readFileSync(path.join(__dirname, 'nav.json'), 'utf8'));
+const navHome = (lc) => (lc === 'en' ? '/' : `/${lc}/`);
+const navLabel = (lc, key) => (NAV.labels[lc] || NAV.labels.en)[key];
+const navHref = (lc, key) => NAV.href[key].split('{home}').join(navHome(lc)).split('{app}').join(NAV.app_lang[lc] || 'en');
+const navLinks = (lc) => NAV.items.map((k) => [k, navLabel(lc, k), navHref(lc, k)]);
 const ARTICLES_LABEL = { en: 'Articles', zh: '文章', 'zh-hant': '文章', vi: 'Bài viết', id: 'Artikel', th: 'บทความ', fil: 'Mga Artikulo', ms: 'Artikel' };
 const ARTICLES_REG = (() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, 'articles', 'registry.json'), 'utf8')); } catch (e) { return null; } })();
 
@@ -366,6 +372,13 @@ function buildLocale(locale) {
 
     NAV_ABOUT: (d.nav && d.nav.about) || 'About',
     NAV_ARTICLES: ARTICLES_LABEL[locale] || 'Articles',
+    // The six nav items, the same on every page (_src/nav.json).
+    NAV_LINKS: navLinks(locale).map(([, label, href]) => `      <a href="${href}">${label}</a>`).join('\n'),
+    NAV_PRICING: navLabel(locale, 'pricing'),
+    PRICING_URL: navHref(locale, 'pricing'),
+    MCP_URL: navHref(locale, 'mcp'),
+    API_URL: navHref(locale, 'api'),
+    ABOUT_URL: navHref(locale, 'about'),
     ARTICLES_URL: locale === DEFAULT_LOCALE ? '/articles/' : `/${locale}/articles/`,
     GEO_VN_URL: locale === 'vi' ? '/vi/geo-viet-nam/' : locale.startsWith('zh') ? '/zh/geo-vietnam/' : '/geo-vietnam/',
     GEO_VN_LABEL: locale === 'vi' ? 'GEO tại Việt Nam' : locale === 'zh' ? '越南 GEO' : locale === 'zh-hant' ? '越南 GEO' : 'GEO in Vietnam',

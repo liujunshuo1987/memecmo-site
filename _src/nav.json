@@ -1,0 +1,28 @@
+{
+  "_doc": [
+    "The one navigation of memecmo.ai (2026-12-19). Every page builder reads this file; no page keeps a nav of its own.",
+    "Six items, in the order of a visitor's questions: what is it (Product), what does it cost (Pricing), how does it plug into my AI and my systems (MCP, API), what do you know (Articles), who are you (About).",
+    "Home sections (methods, platform, promises, markets, contact) are read by scrolling; they are not nav items. Guide, Compare, the US site, Contact, Privacy, Terms and llms.txt live in the footer; the US site is also in the language menu.",
+    "Rule for changes: a seventh item goes in only when one comes out. Group the items into panels (Product / Developers / Resources / Company) only when the site has more than about twenty destinations; today it has fourteen."
+  ],
+  "items": ["product", "pricing", "mcp", "api", "articles", "about"],
+  "href": {
+    "product": "{home}#measure",
+    "pricing": "https://app.memecmo.ai/pricing?lang={app}",
+    "mcp": "https://app.memecmo.ai/mcp?lang={app}",
+    "api": "https://app.memecmo.ai/connector?lang={app}",
+    "articles": "{home}articles/",
+    "about": "{home}about/"
+  },
+  "app_lang": { "en": "en", "zh": "zh", "zh-hant": "zh-hant", "vi": "vi", "id": "id", "th": "th", "fil": "en", "ms": "en" },
+  "labels": {
+    "en":      { "product": "Product",      "pricing": "Pricing",   "mcp": "MCP", "api": "API", "articles": "Articles",     "about": "About" },
+    "zh":      { "product": "产品",          "pricing": "定价",       "mcp": "MCP", "api": "API", "articles": "文章",          "about": "关于我们" },
+    "zh-hant": { "product": "產品",          "pricing": "定價",       "mcp": "MCP", "api": "API", "articles": "文章",          "about": "關於我們" },
+    "vi":      { "product": "Sản phẩm",     "pricing": "Bảng giá",  "mcp": "MCP", "api": "API", "articles": "Bài viết",     "about": "Về chúng tôi" },
+    "id":      { "product": "Produk",       "pricing": "Harga",     "mcp": "MCP", "api": "API", "articles": "Artikel",      "about": "Tentang" },
+    "th":      { "product": "ผลิตภัณฑ์",      "pricing": "ราคา",       "mcp": "MCP", "api": "API", "articles": "บทความ",        "about": "เกี่ยวกับเรา" },
+    "fil":     { "product": "Produkto",     "pricing": "Presyo",    "mcp": "MCP", "api": "API", "articles": "Mga Artikulo", "about": "Tungkol" },
+    "ms":      { "product": "Produk",       "pricing": "Harga",     "mcp": "MCP", "api": "API", "articles": "Artikel",      "about": "Tentang kami" }
+  }
+}

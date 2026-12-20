@@ -15,6 +15,7 @@ import os
 from urllib.parse import quote
 
 from build_geo_vietnam import C as GUIDE, CSS, LOGO, ROOT, SITE, SOURCES, STAGES, e, pct
+import sitenav
 
 URL = SITE + '/vi/doi-tac-truyen-thong/'
 PATH = 'vi/doi-tac-truyen-thong'
@@ -140,7 +141,7 @@ def page():
 </head>
 <body>
 <div class="wrap">
-<header class="site"><a class="logo" href="/vi/">%(logo)s MemeCMO</a><nav><a href="/vi/articles/">Bài viết</a><a href="/vi/about/">About</a><a href="/compare/">Compare</a><a href="https://app.memecmo.ai/demo">Demo</a></nav></header>
+<header class="site"><a class="logo" href="/vi/">%(logo)s MemeCMO</a><nav>%(nav)s</nav></header>
 <div class="kicker">Việt Nam · Dành cho tòa soạn</div>
 <h1>Đề xuất hợp tác cho báo chí: cùng xây GEO tại Việt Nam</h1>
 <p class="lead">%(lead)s</p>
@@ -171,6 +172,7 @@ def page():
 ''' % {
         'title': e(TITLE), 'desc': e(DESC), 'url': URL,
         'ld': '\n'.join('<script type="application/ld+json">\n%s\n</script>' % json.dumps(x, ensure_ascii=False, indent=2) for x in ld),
+        'nav': sitenav.anchors('vi'),  # the six site-wide items (_src/nav.json)
         'css': CSS + EXTRA_CSS, 'logo': LOGO, 'lead': e(LEAD), 'outlets': outlets, 'reads': reads,
         'disc': pct(DISC[2], 'vi'), 'sh0': e(g['stage_head'][0]), 'sh2': e(g['stage_head'][2]), 'stages': stages,
         'partner': cards(PARTNER_GETS), 'we': cards(WE_GET), 'rules': rules, 'steps': steps,

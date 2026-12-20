@@ -84,6 +84,8 @@ a{color:inherit;text-decoration:none}
 .nav-brand b{font-size:15px;letter-spacing:.06em}
 .nav a.lnk{font-size:13.5px;color:var(--dim)}
 .nav a.lnk:hover{color:var(--ink)}
+.nav a.lnk.on{color:var(--ink);font-weight:600}
+@media(max-width:860px){.nav-in{flex-wrap:wrap;height:auto;min-height:64px;padding-top:10px;padding-bottom:10px;gap:10px 16px}.nav-brand{margin-right:auto}.nav-cta{order:2}.nav a.lnk{order:3}main{padding-top:40px}}
 .nav-cta{background:var(--brand);color:#fff;font-size:13.5px;font-weight:600;padding:9px 16px;border-radius:10px}
 .nav-cta:hover{background:var(--brand-press)}
 .wrap{max-width:880px;margin:0 auto;padding:130px 24px 80px}
@@ -115,10 +117,14 @@ footer{border-top:1px solid var(--edge);padding:26px 24px;text-align:center;font
 <body>
 <nav class="nav"><div class="nav-in">
   <a class="nav-brand" href="/"><img src="/favicon.svg?v=2" alt="MemeCMO"><b>MEMECMO.AI</b></a>
-  <a class="lnk" href="/">Home</a>
+  <!--nav:start-->
+  <a class="lnk" href="/fil/#measure">Produkto</a>
+  <a class="lnk" href="https://app.memecmo.ai/pricing?lang=en">Presyo</a>
+  <a class="lnk" href="https://app.memecmo.ai/mcp?lang=en">MCP</a>
+  <a class="lnk" href="https://app.memecmo.ai/connector?lang=en">API</a>
   <a class="lnk" href="/fil/articles/">Mga Artikulo</a>
-  <a class="lnk" href="https://app.memecmo.ai/guide">Gabay</a>
-  <a class="lnk" href="https://us.memecmo.ai/">US line</a>
+  <a class="lnk on" href="/fil/about/">Tungkol</a>
+  <!--nav:end-->
   <a class="nav-cta" href="https://app.memecmo.ai/login?lang=en">Mag-sign in →</a>
 </div></nav>
 

@@ -382,6 +382,7 @@ button:not(:disabled):active,.btn-primary:active,.btn-ghost:active,.nav-cta:acti
 .lang-menu a{display:flex;justify-content:space-between;gap:12px;padding:8px 10px;border-radius:var(--r-xs);font-size:13px;color:var(--dim)}
 .lang-menu a:hover{background:var(--soft);color:var(--ink)}
 .lang-menu .code{color:var(--faint);font-size:var(--t-xs)}
+.lang-menu .region{border-top:1px solid var(--edge);margin-top:4px;padding-top:4px}
 .nav-signin{font-size:13.5px;color:var(--dim)}
 .nav-signin:hover{color:var(--ink)}
 .nav-cta{background:var(--brand);color:#fff;font-size:13.5px;font-weight:600;padding:9px 16px;border-radius:var(--r-sm);white-space:nowrap}
@@ -557,17 +558,11 @@ footer{border-top:1px solid var(--edge);padding:var(--s-8) 0 var(--s-10);margin-
 /* ── adaptive layout: one column under 960, tighter gutters on phones ── */
 @media(max-width:1600px){.nav-brand span{display:none}.nav-links{gap:var(--s-3)}.nav-in{gap:var(--s-4)}}
 .nav-links a,.nav-signin{white-space:nowrap}
-/* nine links do not fit beside the brand and the buttons below 1280px (and the Vietnamese labels need more): menu button */
-@media(max-width:1280px){
+/* six links (_src/nav.json) need at most 938px beside the brand and the buttons (measured 2026-12-19: Filipino 938, Vietnamese 917, Malay 910, English 776): below 1000px, the menu button */
+@media(max-width:1000px){
   .nav-links{display:none}
   .nav-hamburger{display:block}
   .nav.menu-open .nav-links{display:flex;position:absolute;top:64px;left:0;right:0;background:var(--canvas);border-bottom:1px solid var(--edge);flex-direction:column;padding:var(--s-5) var(--gutter);gap:var(--s-4)}
-}
-/* the Vietnamese labels are longer: the menu button takes over below 1440px there */
-@media(max-width:1440px){
-  html[lang=vi] .nav-links{display:none}
-  html[lang=vi] .nav-hamburger{display:block}
-  html[lang=vi] .nav.menu-open .nav-links{display:flex;position:absolute;top:64px;left:0;right:0;background:var(--canvas);border-bottom:1px solid var(--edge);flex-direction:column;padding:var(--s-5) var(--gutter);gap:var(--s-4)}
 }
 @media(max-width:960px){
   .nav-signin{display:none}
@@ -600,16 +595,14 @@ footer{border-top:1px solid var(--edge);padding:var(--s-8) 0 var(--s-10);margin-
 <nav class="nav" id="nav">
   <div class="nav-in">
     <a class="nav-brand" href="https://memecmo.ai/id/"><img src="/favicon.svg?v=2" alt="MemeCMO"><b>MEMECMO.AI</b><span>The answer in AI</span></a>
+    <!-- Six items, the same on every page: _src/nav.json -->
     <div class="nav-links" id="navLinks">
-      <a href="#methods">Metode</a>
-      <a href="#geo-tech">Platform</a>
-      <a href="#philosophy">Mengapa kami</a>
-      <a href="#market">Pasar</a>
-      <a href="/about/">Tentang</a>
+      <a href="/id/#measure">Produk</a>
+      <a href="https://app.memecmo.ai/pricing?lang=id">Harga</a>
+      <a href="https://app.memecmo.ai/mcp?lang=id">MCP</a>
+      <a href="https://app.memecmo.ai/connector?lang=id">API</a>
       <a href="/id/articles/">Artikel</a>
-      <a href="https://app.memecmo.ai/guide">Panduan</a>
-      <a href="https://us.memecmo.ai/">Lini AS</a>
-      <a href="#contact">Kontak</a>
+      <a href="/id/about/">Tentang</a>
     </div>
     <div class="lang-switch" id="langSwitch">
       <button class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">
@@ -624,6 +617,7 @@ footer{border-top:1px solid var(--edge);padding:var(--s-8) 0 var(--s-10);margin-
       <li><a href="/th/" lang="th" hreflang="th">ภาษาไทย</a></li>
       <li><a href="/fil/" lang="fil" hreflang="fil">Filipino</a></li>
       <li><a href="/ms/" lang="ms" hreflang="ms">Bahasa Melayu</a></li>
+        <li class="region"><a href="https://us.memecmo.ai/">Lini AS<span class="code">US ↗</span></a></li>
       </ul>
     </div>
     <a class="nav-signin" href="https://app.memecmo.ai/login?lang=id">Masuk</a>
@@ -960,7 +954,7 @@ footer{border-top:1px solid var(--edge);padding:var(--s-8) 0 var(--s-10);margin-
 <footer>
   <div class="wrap foot">
     <span>© 2026 MemeCMO.ai</span>
-    <span><a href="/about/">About</a> · <a href="/id/articles/">Artikel</a> · <a href="https://app.memecmo.ai/guide">Guide</a> · <a href="/compare/">Compare</a> · <a href="/geo-vietnam/">GEO in Vietnam</a> · <a href="https://app.memecmo.ai/privacy">Privacy</a> · <a href="https://app.memecmo.ai/terms">Terms</a> · <a href="/llms.txt">llms.txt</a> · <a href="#hero">Kembali ke atas ↑</a></span>
+    <span><a href="/id/about/">Tentang</a> · <a href="/id/articles/">Artikel</a> · <a href="https://app.memecmo.ai/pricing?lang=id">Harga</a> · <a href="https://app.memecmo.ai/mcp?lang=id">MCP</a> · <a href="https://app.memecmo.ai/connector?lang=id">API</a> · <a href="https://app.memecmo.ai/guide">Panduan</a> · <a href="https://app.memecmo.ai/demo">Demo</a> · <a href="/compare/">Compare</a> · <a href="/geo-vietnam/">GEO in Vietnam</a> · <a href="https://us.memecmo.ai/">Lini AS</a> · <a href="#contact">Kontak</a> · <a href="https://app.memecmo.ai/privacy">Privacy</a> · <a href="https://app.memecmo.ai/terms">Terms</a> · <a href="/llms.txt">llms.txt</a> · <a href="#hero">Kembali ke atas ↑</a></span>
     <span class="legal">MemeCMO Tech Limited · Hong Kong CR No. 80218619</span>
   </div>
 </footer>
