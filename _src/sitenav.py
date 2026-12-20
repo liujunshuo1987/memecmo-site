@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """The site navigation for the Python page builders (articles, GEO in Vietnam,
 media partner). One definition for every page: _src/nav.json, which build.js
-and build-about.js read too. Six items; see the rule in that file."""
+and build-about.js read too. The items and the rule for changing them are in that file."""
 import html
 import json
 import os
@@ -22,7 +22,7 @@ def links(locale):
 
 
 def anchors(locale, here=None, cls_on='on'):
-    """The six <a> elements, for a page's <nav>. `here` marks the current item."""
+    """The nav's <a> elements, for a page's <nav>. `here` marks the current item."""
     out = []
     for key, label, href in links(locale):
         on = ' class="%s"' % cls_on if key == here else ''

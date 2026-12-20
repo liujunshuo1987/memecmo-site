@@ -372,7 +372,7 @@ function buildLocale(locale) {
 
     NAV_ABOUT: (d.nav && d.nav.about) || 'About',
     NAV_ARTICLES: ARTICLES_LABEL[locale] || 'Articles',
-    // The six nav items, the same on every page (_src/nav.json).
+    // The nav items, the same on every page (_src/nav.json).
     NAV_LINKS: navLinks(locale).map(([, label, href]) => `      <a href="${href}">${label}</a>`).join('\n'),
     NAV_PRICING: navLabel(locale, 'pricing'),
     PRICING_URL: navHref(locale, 'pricing'),

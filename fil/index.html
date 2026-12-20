@@ -542,7 +542,7 @@ footer{border-top:1px solid var(--edge);padding:var(--s-8) 0 var(--s-10);margin-
 /* ── adaptive layout: one column under 960, tighter gutters on phones ── */
 @media(max-width:1600px){.nav-brand span{display:none}.nav-links{gap:var(--s-3)}.nav-in{gap:var(--s-4)}}
 .nav-links a,.nav-signin{white-space:nowrap}
-/* six links (_src/nav.json) need at most 938px beside the brand and the buttons (measured 2026-12-19: Filipino 938, Vietnamese 917, Malay 910, English 776): below 1000px, the menu button */
+/* the links (_src/nav.json; measured with all six, API included) need at most 938px beside the brand and the buttons (2026-12-19: Filipino 938, Vietnamese 917, Malay 910, English 776): below 1000px, the menu button */
 @media(max-width:1000px){
   .nav-links{display:none}
   .nav-hamburger{display:block}
@@ -579,12 +579,11 @@ footer{border-top:1px solid var(--edge);padding:var(--s-8) 0 var(--s-10);margin-
 <nav class="nav" id="nav">
   <div class="nav-in">
     <a class="nav-brand" href="https://memecmo.ai/fil/"><img src="/favicon.svg?v=2" alt="MemeCMO"><b>MEMECMO.AI</b><span>The answer in AI</span></a>
-    <!-- Six items, the same on every page: _src/nav.json -->
+    <!-- The same items on every page: _src/nav.json -->
     <div class="nav-links" id="navLinks">
       <a href="/fil/#measure">Produkto</a>
       <a href="https://app.memecmo.ai/pricing?lang=en">Presyo</a>
       <a href="https://app.memecmo.ai/mcp?lang=en">MCP</a>
-      <a href="https://app.memecmo.ai/connector?lang=en">API</a>
       <a href="/fil/articles/">Mga Artikulo</a>
       <a href="/fil/about/">Tungkol</a>
     </div>
@@ -936,7 +935,7 @@ footer{border-top:1px solid var(--edge);padding:var(--s-8) 0 var(--s-10);margin-
 <footer>
   <div class="wrap foot">
     <span>© 2026 MemeCMO.ai</span>
-    <span><a href="/fil/about/">Tungkol</a> · <a href="/fil/articles/">Mga Artikulo</a> · <a href="https://app.memecmo.ai/pricing?lang=en">Presyo</a> · <a href="https://app.memecmo.ai/mcp?lang=en">MCP</a> · <a href="https://app.memecmo.ai/connector?lang=en">API</a> · <a href="https://app.memecmo.ai/guide">Gabay</a> · <a href="https://app.memecmo.ai/demo">Demo</a> · <a href="/compare/">Compare</a> · <a href="/geo-vietnam/">GEO in Vietnam</a> · <a href="https://us.memecmo.ai/">US line</a> · <a href="#contact">Kontak</a> · <a href="https://app.memecmo.ai/privacy">Privacy</a> · <a href="https://app.memecmo.ai/terms">Terms</a> · <a href="/llms.txt">llms.txt</a> · <a href="#hero">Bumalik sa itaas ↑</a></span>
+    <span><a href="/fil/about/">Tungkol</a> · <a href="/fil/articles/">Mga Artikulo</a> · <a href="https://app.memecmo.ai/pricing?lang=en">Presyo</a> · <a href="https://app.memecmo.ai/mcp?lang=en">MCP</a> · <a href="https://app.memecmo.ai/guide">Gabay</a> · <a href="https://app.memecmo.ai/demo">Demo</a> · <a href="/compare/">Compare</a> · <a href="/geo-vietnam/">GEO in Vietnam</a> · <a href="https://us.memecmo.ai/">US line</a> · <a href="#contact">Kontak</a> · <a href="https://app.memecmo.ai/privacy">Privacy</a> · <a href="https://app.memecmo.ai/terms">Terms</a> · <a href="/llms.txt">llms.txt</a> · <a href="#hero">Bumalik sa itaas ↑</a></span>
     <span class="legal">MemeCMO Tech Limited · Hong Kong CR No. 80218619</span>
   </div>
 </footer>

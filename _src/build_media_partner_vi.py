@@ -172,7 +172,7 @@ def page():
 ''' % {
         'title': e(TITLE), 'desc': e(DESC), 'url': URL,
         'ld': '\n'.join('<script type="application/ld+json">\n%s\n</script>' % json.dumps(x, ensure_ascii=False, indent=2) for x in ld),
-        'nav': sitenav.anchors('vi'),  # the six site-wide items (_src/nav.json)
+        'nav': sitenav.anchors('vi'),  # the site-wide nav items (_src/nav.json)
         'css': CSS + EXTRA_CSS, 'logo': LOGO, 'lead': e(LEAD), 'outlets': outlets, 'reads': reads,
         'disc': pct(DISC[2], 'vi'), 'sh0': e(g['stage_head'][0]), 'sh2': e(g['stage_head'][2]), 'stages': stages,
         'partner': cards(PARTNER_GETS), 'we': cards(WE_GET), 'rules': rules, 'steps': steps,

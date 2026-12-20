@@ -107,7 +107,7 @@ ul.idx p{margin:0 0 8px;font-size:14.5px;color:var(--dim)}.when{font-size:12.5px
 
 
 def header(lc, here_index=False):
-    # The six site-wide nav items (_src/nav.json); Articles is marked on its own index.
+    # The site-wide nav items (_src/nav.json); Articles is marked on its own index.
     return '<header class="site"><a class="logo" href="%s">%s MemeCMO</a><nav>%s</nav></header>' % (
         home_url(lc), GEO.LOGO, sitenav.anchors(lc, 'articles' if here_index else None))
 
@@ -383,6 +383,6 @@ if __name__ == '__main__':
     with open(os.path.join(SRC, 'articles', 'registry.json'), 'w', encoding='utf-8') as f:
         json.dump(reg, f, ensure_ascii=False, indent=1)
     print('wrote _src/articles/registry.json')
-    # The hand-kept comparison page carries the same six nav items (_src/nav.json).
+    # The hand-kept comparison page carries the same nav items (_src/nav.json).
     if sitenav.patch_static(os.path.join(ROOT, 'compare', 'index.html'), 'en'):
         print('updated the nav of compare/index.html')
