@@ -16,7 +16,7 @@
     "name": "Platform GEO MemeCMO",
     "description": "Platform Generative Engine Optimization: rangkaian sepuluh agen yang mengukur visibilitas di AI dengan metrik standar (kehadiran, share of voice, tingkat sitasi, sentimen AI, akurasi jawaban), membangun aset yang belum ada (jawaban standar, skema JSON-LD, konten pengisi celah, penempatan di pihak ketiga, entri ensiklopedia), serta mengirimkan ringkasan mingguan dan laporan bulanan. Dua lini produk: Asia Tenggara (Vietnam, Thailand, Indonesia, Malaysia, Singapura, Filipina) dan Amerika Serikat, per negara bagian.",
     "offer_name": "Paket langganan platform dan paket kredit",
-    "offer_desc": "Starter US$99, Growth US$199, dan Scale US$1.999+ per merek × pasar per bulan (pemindaian terjadwal, panel prompt, mesin AI, laporan, hasil), ditambah paket kredit untuk menjalankan proses sesuai permintaan. Mitra agensi mendapatkan ruang kerja per klien, laporan gabungan, dan harga grosir."
+    "offer_desc": "Starter US$99, Growth US$199, dan Scale US$1.999+ per merek × pasar per bulan (pemindaian terjadwal, panel pertanyaan, mesin AI, laporan, hasil), ditambah paket kredit untuk menjalankan proses sesuai permintaan. Mitra agensi mendapatkan ruang kerja per klien, laporan gabungan, dan harga grosir."
   },
   "nav": {
     "philosophy": "Mengapa kami",
@@ -48,14 +48,14 @@
       {
         "tag": "SEPULUH AGEN · HASIL KERJA, BUKAN SARAN",
         "title": "Bukan sekadar dasbor —<br><span class=\"hl\">tim agen yang menyerahkan hasil.</span>",
-        "desc": "Penemuan prompt, pustaka jawaban standar, skema JSON-LD, konten pengisi celah, penempatan di pihak ketiga, entri ensiklopedia — setiap agen memberikan hasil yang siap dipublikasikan, hanya berdasarkan fakta yang sudah publik di situs Anda. Angka tanpa sumber diganti dengan penanda isian, tidak pernah dikarang.",
+        "desc": "Penemuan pertanyaan, pustaka jawaban standar, skema JSON-LD, konten pengisi celah, penempatan di pihak ketiga, entri ensiklopedia — setiap agen memberikan hasil yang siap dipublikasikan, hanya berdasarkan fakta yang sudah publik di situs Anda. Angka tanpa sumber diganti dengan penanda isian, tidak pernah dikarang.",
         "btn": "Lihat kesepuluh agen",
         "btn_href": "#geo-tech"
       },
       {
         "tag": "SATU STANDAR PUBLIK · PENGUKURAN YANG JUJUR",
         "title": "Diukur dengan standar<br>yang bisa Anda <span class=\"hl\">baca dan periksa.</span>",
-        "desc": "Kehadiran, share of voice, kemenonjolan, sentimen, sitasi — setiap rasio lengkap dengan pembilang dan penyebutnya, pada panel prompt tetap, dengan jawaban yang sudah dinilai dan bisa Anda buka. AI Visibility Measurement Standard v1.1 terbuka untuk publik; paket berbeda dalam cakupan, tidak pernah dalam metode.",
+        "desc": "Kehadiran, share of voice, kemenonjolan, sentimen, sitasi — setiap rasio lengkap dengan pembilang dan penyebutnya, pada panel pertanyaan tetap, dengan jawaban yang sudah dinilai dan bisa Anda buka. AI Visibility Measurement Standard v1.1 terbuka untuk publik; paket berbeda dalam cakupan, tidak pernah dalam metode.",
         "btn": "Baca standarnya",
         "btn_href": "https://app.memecmo.ai/standard/MemeCMO_AI_Visibility_Measurement_Standard_v1.1.pdf"
       },
@@ -194,7 +194,7 @@
       {
         "phase": "HARI 0 · TITIK AWAL",
         "title": "Profil, panel, pemindaian pertama",
-        "desc": "Agen Profil membangun basis fakta dari situs Anda; agen Penemuan menyusun panel prompt dalam bahasa pembeli; agen Pemantau mengukur lima mesin; agen Laporan memprioritaskan celah. Titik awal Hari-0 Anda siap dalam sekitar lima menit, pada panel yang sejak itu tidak diubah."
+        "desc": "Agen Profil membangun basis fakta dari situs Anda; agen Penemuan menyusun panel pertanyaan dalam bahasa pembeli; agen Pemantau mengukur lima mesin; agen Laporan memprioritaskan celah. Titik awal Hari-0 Anda siap dalam sekitar lima menit, pada panel yang sejak itu tidak diubah."
       },
       {
         "phase": "MINGGU 1–4 · BANGUN",
@@ -223,7 +223,7 @@
       },
       {
         "q": "Apa yang diukur MemeCMO, dan bagaimana caranya?",
-        "a": "Lima metrik standar per mesin, masing-masing dengan pembilang dan penyebutnya: kehadiran (jawaban yang menyebut Anda ÷ semua jawaban), share of voice (sebutan Anda ÷ semua sebutan merek yang dipantau, totalnya 100%), kemenonjolan, sentimen saat disebut, dan sitasi (jawaban yang mengutip domain Anda sendiri). Ditambah tingkat top-of-mind dan daftar celah pada pertanyaan dengan niat beli tinggi. Semuanya diukur pada panel prompt tetap per pasar dan didefinisikan dalam AI Visibility Measurement Standard v1.1 yang terbuka untuk publik."
+        "a": "Lima metrik standar per mesin, masing-masing dengan pembilang dan penyebutnya: kehadiran (jawaban yang menyebut Anda ÷ semua jawaban), share of voice (sebutan Anda ÷ semua sebutan merek yang dipantau, totalnya 100%), kemenonjolan, sentimen saat disebut, dan sitasi (jawaban yang mengutip domain Anda sendiri). Ditambah tingkat top-of-mind dan daftar celah pada pertanyaan dengan niat beli tinggi. Semuanya diukur pada panel pertanyaan tetap per pasar dan didefinisikan dalam AI Visibility Measurement Standard v1.1 yang terbuka untuk publik."
       },
       {
         "q": "Setiap akun AI punya memori dan personalisasi yang berbeda. Mengapa data pemindaian bisa dipercaya?",
@@ -231,7 +231,7 @@
       },
       {
         "q": "Skor AIGVR atau tingkat kehadiran berapa yang dianggap baik?",
-        "a": "Singkatnya: tidak ada nilai lulus; tiga pembanding, dan disebut pada pertanyaan kategori itulah yang penting. Tidak ada nilai lulus universal; laporan memberikan tiga pembanding berdampingan (sesuai rancangan). Pertama, terhadap garis dasar Day-0 Anda sendiri: target kontrak ditulis sebagai peningkatan dari pembacaan pertama. Kedua, terhadap pesaing yang diukur dalam pemindaian yang sama: pangsa suara memakai setiap merek yang disebut sebagai penyebut dan berjumlah 100%, sehingga siapa yang direkomendasikan AI terlihat jelas. Ketiga, pertanyaan dengan nama merek dan tanpa merek dipisahkan: pada setiap panel yang kami ukur, kehadiran ketika pengguna mengetik nama Anda hampir selalu mendekati 100% dan tidak membuktikan banyak; medan sebenarnya adalah apakah Anda disebut ketika pengguna hanya bertanya tentang kategori; tingkatnya biasanya antara satu dan dua dari sepuluh, dan di situlah ruang pertumbuhannya (terukur). Tolok ukur industri hanya diterbitkan bila lima klien atau lebih berada dalam satu kategori, jadi untuk saat ini tolok ukurnya adalah pesaing Anda di pasar Anda (sesuai rancangan). Setiap rasio menampilkan pembilang dan penyebutnya (sesuai rancangan)."
+        "a": "Singkatnya: tidak ada nilai lulus; tiga pembanding, dan disebut pada pertanyaan kategori itulah yang penting. Tidak ada nilai lulus universal; laporan memberikan tiga pembanding berdampingan (sesuai rancangan). Pertama, terhadap garis dasar Day-0 Anda sendiri: target kontrak ditulis sebagai peningkatan dari pembacaan pertama. Kedua, terhadap pesaing yang diukur dalam pemindaian yang sama: share of voice memakai setiap merek yang disebut sebagai penyebut dan berjumlah 100%, sehingga siapa yang direkomendasikan AI terlihat jelas. Ketiga, pertanyaan dengan nama merek dan tanpa merek dipisahkan: pada setiap panel yang kami ukur, kehadiran ketika pengguna mengetik nama Anda hampir selalu mendekati 100% dan tidak membuktikan banyak; medan sebenarnya adalah apakah Anda disebut ketika pengguna hanya bertanya tentang kategori; tingkatnya biasanya antara satu dan dua dari sepuluh, dan di situlah ruang pertumbuhannya (terukur). Tolok ukur industri hanya diterbitkan bila lima klien atau lebih berada dalam satu kategori, jadi untuk saat ini tolok ukurnya adalah pesaing Anda di pasar Anda (sesuai rancangan). Setiap rasio menampilkan pembilang dan penyebutnya (sesuai rancangan)."
       },
       {
         "q": "Jika angkanya naik, bagaimana kami tahu itu hasil GEO dan bukan PR, iklan, atau fluktuasi AI sendiri?",
@@ -255,11 +255,11 @@
       },
       {
         "q": "Bagaimana sistem harganya?",
-        "a": "Tiga paket per merek × pasar: Starter US$99, Growth US$199, dan Scale US$1.999+ per bulan. Paket menentukan frekuensi pemindaian terjadwal, ukuran panel prompt, mesin, jumlah proyek, frekuensi laporan, dan kredit yang disertakan; pemindaian terjadwal dan laporan sudah termasuk. Kredit hanya dipakai untuk proses yang Anda jalankan sendiri. Jumlah pengguna tidak dibatasi; mitra agensi mendapatkan ruang kerja per klien dan harga grosir. <a href=\"https://app.memecmo.ai/pricing\">Paket, kredit, dan item layanan →</a>"
+        "a": "Tiga paket per merek × pasar: Starter US$99, Growth US$199, dan Scale US$1.999+ per bulan. Paket menentukan frekuensi pemindaian terjadwal, ukuran panel pertanyaan, mesin, jumlah proyek, frekuensi laporan, dan kredit yang disertakan; pemindaian terjadwal dan laporan sudah termasuk. Kredit hanya dipakai untuk proses yang Anda jalankan sendiri. Jumlah pengguna tidak dibatasi; mitra agensi mendapatkan ruang kerja per klien dan harga grosir. <a href=\"https://app.memecmo.ai/pricing\">Paket, kredit, dan item layanan →</a>"
       },
       {
         "q": "Siapa pemilik data — dan masukannya?",
-        "a": "Fakta, merek dagang, dan dokumen merek Anda tetap milik Anda; platform, metode prompt, dan aturan penilaian adalah milik kami. Setiap koreksi yang dilakukan tim Anda — pesaing yang ditandai ulang, prompt yang diubah redaksinya, tindakan yang dicatat — direkam beserta alasannya dan digunakan kembali, sehingga masukan itu menjadi aset proyek Anda. Anda dapat mengekspor seluruh riwayat Anda hingga 12 bulan setelah kontrak berakhir, dan setiap angka yang kami publikasikan berasal dari minimal 5 merek yang telah dianonimkan."
+        "a": "Fakta, merek dagang, dan dokumen merek Anda tetap milik Anda; platform, metode penyusunan pertanyaan, dan aturan penilaian adalah milik kami. Setiap koreksi yang dilakukan tim Anda — pesaing yang ditandai ulang, pertanyaan yang diubah redaksinya, tindakan yang dicatat — direkam beserta alasannya dan digunakan kembali, sehingga masukan itu menjadi aset proyek Anda. Anda dapat mengekspor seluruh riwayat Anda hingga 12 bulan setelah kontrak berakhir, dan setiap angka yang kami publikasikan berasal dari minimal 5 merek yang telah dianonimkan."
       },
       {
         "q": "Untuk siapa MemeCMO?",
@@ -326,7 +326,7 @@
     "b1": "Ruang kerja berbasis kartu: jalankan agen · area utama · aktivitas langsung dan log tindakan",
     "b2": "Antarmuka 中文 / EN / VN; hasil kerja dalam bahasa pasar, dengan terjemahan langsung di tempat",
     "b3": "Setiap hasil dapat diekspor sebagai PDF bermerek; suntingan Anda tetap bertahan di setiap proses ulang",
-    "mock_note": "Diukur per mesin pada panel prompt tetap — pergerakannya nyata, bukan fluktuasi acak.",
+    "mock_note": "Diukur per mesin pada panel pertanyaan tetap — pergerakannya nyata, bukan fluktuasi acak.",
     "demo": "Buka demo langsung",
     "demo_sub": "Merek nyata, diukur sungguhan — diperbarui setiap minggu, tanpa perlu mendaftar."
   },
