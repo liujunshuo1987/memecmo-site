@@ -5,7 +5,7 @@
   "dir": "ltr",
   "meta": {
     "title": "MemeCMO — Ang GEO platform na ginagawang sagot ng AI ang iyong brand",
-    "description": "Ang MemeCMO ay isang Generative Engine Optimization (GEO) platform: sampung AI agent ang sumusukat kung paano inilalarawan ng ChatGPT, Gemini, Perplexity, Claude at Google AI Overview ang iyong brand, bumubuo ng kulang (standard answers, schema, content, citations), at nagre-report linggo-linggo. Anim na merkado sa Timog-Silangang Asya; Estados Unidos bawat estado.",
+    "description": "Ang MemeCMO ay isang Generative Engine Optimization (GEO) platform: sampung AI agent ang sumusukat kung paano inilalarawan ng ChatGPT, Gemini, Perplexity, Claude at Google AI Overview ang iyong brand, bumubuo ng kulang (mga standard na sagot, schema, content, citations), at nagre-report linggo-linggo. Anim na merkado sa Timog-Silangang Asya; Estados Unidos, bawat estado.",
     "keywords": "GEO platform, generative engine optimization, AEO, AI brand visibility, answer accuracy, share of voice sa AI, citation rate, ChatGPT brand mentions, Google AI Overview monitoring, GEO Pilipinas, GEO Timog-Silangang Asya"
   },
   "og": {
@@ -14,27 +14,27 @@
   },
   "service": {
     "name": "MemeCMO GEO Platform",
-    "description": "Generative Engine Optimization platform: sampung-agent na suite na sumusukat ng AI visibility sa mga standard metric (presence, share of voice, citation rate, AI sentiment, answer accuracy), bumubuo ng kulang na asset (standard answers library, JSON-LD schema, gap content, third-party placements, encyclopedia entries) at naghahatid ng lingguhang digest at buwanang report. Dalawang product line: Timog-Silangang Asya (Vietnam, Thailand, Indonesia, Malaysia, Singapore, Pilipinas) at Estados Unidos bawat estado.",
+    "description": "Platform ng Generative Engine Optimization: suite na may sampung agent na sumusukat ng AI visibility sa mga standard metric (presence, share of voice, citation rate, AI sentiment, answer accuracy), bumubuo ng kulang na asset (library ng mga standard na sagot, JSON-LD schema, gap content, third-party placements, encyclopedia entries) at naghahatid ng lingguhang digest at buwanang report. Dalawang product line: Timog-Silangang Asya (Vietnam, Thailand, Indonesia, Malaysia, Singapore, Pilipinas) at Estados Unidos, bawat estado.",
     "offer_name": "Mga platform plan at credit pack",
-    "offer_desc": "Buwanang plan bawat brand × merkado (scheduled scans, prompt library, engines, reports) at credit pack para sa on-demand scans. Ang mga agency partner ay may workspace bawat kliyente, rollup reports at wholesale pricing."
+    "offer_desc": "Starter US$99, Growth US$199 at Scale US$1,999+ bawat brand × merkado bawat buwan (scheduled scans, prompt panel, engines, reports, deliverables), dagdag ang mga credit pack para sa on-demand scans. Ang mga agency partner ay may workspace bawat kliyente, rollup reports at wholesale pricing."
   },
   "nav": {
     "philosophy": "Bakit kami",
     "tech": "Platform",
     "market": "Mga Merkado",
-    "process": "Paano tumatakbo",
+    "process": "Paano ito gumagana",
     "contact": "Kontak",
     "signin": "Mag-sign in",
     "start": "Magsimula nang libre",
     "cta": "Humiling ng access",
-    "about": "Tungkol",
+    "about": "Tungkol sa amin",
     "guide": "Gabay",
     "us": "US line",
     "methods": "Pamamaraan"
   },
   "hero": {
     "scroll_label": "MAG-SCROLL",
-    "pause_label_playing": "Nag-aautoplay",
+    "pause_label_playing": "Nag-a-autoplay",
     "pause_label_paused": "Naka-pause · i-hover para tingnan",
     "slides": [
       {
@@ -47,21 +47,21 @@
       {
         "tag": "SAMPUNG AGENT · DELIVERABLES, HINDI PAYO",
         "title": "Hindi dashboard —<br>isang <span class=\"hl\">agent team na nagde-deliver.</span>",
-        "desc": "Prompt discovery, standard-answers library, JSON-LD schema, gap content, third-party placements, encyclopedia entries — bawat agent ay gumagawa ng publish-ready deliverable, nakabatay sa iyong verified na brand facts.",
+        "desc": "Prompt discovery, library ng mga standard na sagot, JSON-LD schema, gap content, third-party placements, encyclopedia entries — bawat agent ay gumagawa ng publish-ready deliverable, nakabatay lang sa facts na pampubliko na sa iyong site. Ang numerong walang source ay nagiging placeholder, hindi kailanman iniimbento.",
         "btn": "Tingnan ang sampung agent",
         "btn_href": "#geo-tech"
       },
       {
-        "tag": "STANDARD METRICS · ANSWER ACCURACY",
-        "title": "Sinusukat sa mga metric<br>na <span class=\"hl\">pinagkakatiwalaan na</span> ng iyong CMO.",
-        "desc": "Presence, share of voice, citation rate, AI sentiment — at answer accuracy: tama ba ang product facts at links na ibinibigay ng AI sa iyong mga customer? Ang maling sagot ay support ticket na naghihintay mangyari. Nahuhuli namin ito bawat engine.",
-        "btn": "Paano kami sumusukat",
+        "tag": "ISANG PAMPUBLIKONG STANDARD · TAPAT NA PAGSUKAT",
+        "title": "Sinusukat sa standard<br>na <span class=\"hl\">mababasa at masusuri mo.</span>",
+        "desc": "Presence, share of voice, prominence, sentiment, citation — bawat rate ay may numerator at denominator, sa frozen na prompt panel, na may mga sagot na nahusgahan at puwede mong buksan. Pampubliko ang AI Visibility Measurement Standard v1.1; sa scope nagkakaiba ang mga plan, hindi kailanman sa paraan.",
+        "btn": "Basahin ang standard",
         "btn_href": "#geo-tech"
       },
       {
         "tag": "DALAWANG PRODUCT LINE · TIMOG-SILANGANG ASYA · ESTADOS UNIDOS",
         "title": "Anim na merkado sa Timog-Silangang Asya.<br><span class=\"hl\">Limampung estado ng Amerika.</span>",
-        "desc": "Sa Vietnamese, Thai, Indonesian, Malay at Filipino, halos walang laman pa ang AI knowledge layer — pag-aari ito ng mga nauuna. Sa Estados Unidos, binabago ng batas ng estado ang tamang sagot, kaya sinusukat at binubuo namin bawat estado.",
+        "desc": "Sa Vietnamese, Thai, Indonesian, Malay at Filipino, halos walang laman pa ang AI knowledge layer — pag-aari ito ng mga nauuna. Sa Estados Unidos, binabago ng batas ng estado ang tamang sagot, kaya estado por estado kaming sumusukat at bumubuo.",
         "btn": "Tuklasin ang US line",
         "btn_href": "https://us.memecmo.ai/"
       },
@@ -75,7 +75,7 @@
     ]
   },
   "tagline": {
-    "main": "<span class=\"brand\">MemeCMO</span> — hindi namin hinuhulaan kung ano ang sinasabi ng AI tungkol sa iyo. Sinusukat namin ito, inaayos, at pinapatunayang may gumalaw.",
+    "main": "<span class=\"brand\">MemeCMO</span> — hindi namin hinuhulaan kung ano ang sinasabi ng AI tungkol sa iyo. Sinusukat namin ito, inaayos, at pinapatunayang nagbago ito.",
     "sub": "Limang engine · sampung agent · isang pampublikong pamantayan sa pagsukat"
   },
   "philosophy": {
@@ -173,7 +173,7 @@
         "flag": "🇲🇾",
         "name": "Malaysia",
         "lang": "Bahasa Melayu",
-        "desc": "Malay / English / Chinese crossroads — kailangan ng GEO ng tri-lingual na koordinasyon."
+        "desc": "Sangandaan ng Malay / English / Chinese — kailangan ng GEO ng koordinasyon sa tatlong wika."
       },
       {
         "flag": "🇺🇸",
@@ -187,23 +187,23 @@
   },
   "process": {
     "tag": "PAANO TUMATAKBO",
-    "title": "Baseline. Bumuo. Sukatin muli — bawat linggo.",
-    "desc": "Tumatakbo ang scans ayon sa iskedyul bilang bahagi ng serbisyo; bumubuo ang mga agent sa pagitan; dumarating ang digest sa iyong inbox tuwing Martes.",
+    "title": "Baseline. Bumuo. Patunayan — sa iisang panel.",
+    "desc": "Tumatakbo ang mga naka-schedule na scan ayon sa cadence ng iyong plan; bumubuo ang mga agent sa pagitan; bawat aksyong itinala mo ay bine-verify at ina-attribute sa susunod na scan.",
     "steps": [
       {
         "phase": "ARAW 0 · BASELINE",
-        "title": "Full scan",
+        "title": "Profile, panel, unang scan",
         "desc": "Binubuo ng Discovery ang iyong prompt library; sinusukat ng Monitor ang limang engine; inuuna ng Report ang mga gap. Ang iyong baseline sa halos apat na minuto."
       },
       {
         "phase": "LINGGO 1–4 · BUMUO",
-        "title": "I-deliver ang mga asset",
-        "desc": "Standard answers, JSON-LD schema, gap content, third-party placements, encyclopedia entries — bawat isa ay publish-ready deliverable, bawat isa ay bine-verify mo bago ilabas."
+        "title": "I-deliver ang mga asset, i-log ang mga aksyon",
+        "desc": "Mga standard na sagot, JSON-LD, gap content, placements, at draft para sa encyclopedia — bawat isa ay nakabatay sa facts mo, ikaw ang nag-e-edit, at nananatili ang bawat edit sa mga re-run. Kapag may naging live, i-log ito: kukunin at ive-verify ng platform ang page."
       },
       {
-        "phase": "BAWAT LINGGO · SUKATIN MULI",
-        "title": "Digest, report, ayusin",
-        "desc": "Pinapanatiling maikukumpara ang scores ng scheduled scans sa frozen prompt panel. Lingguhang digest, buwanang report, alerts sa pagbaba. Kailangan ng scan ngayon? Sagot ng credits ang on-demand runs."
+        "phase": "BAWAT PERIOD · PATUNAYAN",
+        "title": "Sukatin muli, i-attribute, ayusin",
+        "desc": "Pinapanatiling maikukumpara ang scores ng mga naka-schedule na scan sa frozen panel. Effect = pagbabago sa mga tanong na tinarget mo minus pagbabago sa mga control na tanong; mga pagbabagong lampas 10 puntos lang ang binibilang. Digest sa inbox, alerts sa pagbaba, credits para sa “run it now”."
       }
     ]
   },
@@ -218,35 +218,35 @@
       },
       {
         "q": "Paano naiiba ang GEO sa SEO?",
-        "a": "Ino-optimize ng SEO ang ranking sa listahan ng blue links; ino-optimize ng GEO ang pagsama, katumpakan at prominence sa loob ng generated na sagot. Magkaiba ang mga lever: structured data, authoritative third-party citations, canonical answers sa mga tanong ng mamimili, at content na isinulat para ma-quote — hindi backlinks at keyword density."
+        "a": "Ino-optimize ng SEO ang ranking sa listahan ng blue links; ino-optimize ng GEO ang pagsama, katumpakan at prominence sa loob ng generated na sagot. Magkaiba ang mga lever: structured data, authoritative third-party citations, canonical na sagot sa mga tanong ng mamimili, at content na isinulat para ma-quote — hindi backlinks at keyword density."
       },
       {
         "q": "Ano ang sinusukat ng MemeCMO?",
-        "a": "Standard metrics bawat engine: presence (gaano kadalas kang nababanggit), share of voice (iyong bahagi sa lahat ng brand mentions), citation rate (gaano kadalas na-cite ang mga source na pabor sa iyo), AI sentiment, top-of-mind rate (gaano kadalas kang unang napapangalanan), at answer accuracy (tugma ba ang product facts at links ng AI sa iyong verified standard answers). Ang weighted AI Mindset Index ang nagbubuod sa kanila; ang metrics ang ground truth."
+        "a": "Standard metrics para sa bawat engine: presence (gaano kadalas kang nababanggit), share of voice (iyong bahagi sa lahat ng banggit sa mga brand), citation rate (gaano kadalas binabanggit ang mga source na pabor sa iyo), AI sentiment, top-of-mind rate (gaano kadalas kang unang napapangalanan), at answer accuracy (tugma ba ang product facts at links ng AI sa iyong mga beripikadong standard na sagot). Ang weighted AI Mindset Index ang nagbubuod sa kanila; ang metrics ang ground truth."
       },
       {
         "q": "Magkaiba ang memory at personalization ng bawat AI account. Bakit mapagkakatiwalaan ang scan data?",
-        "a": "Sa isang linya: nagtatanong ang scan sa malinis na session nang walang memory ng sinumang account, kaya ang reading ay sahig na hindi kailanman pinalalaki. Walang account ng sinuman ang ginagamit sa scan. Bawat tanong ay ipinapadala sa engine sa pamamagitan ng programming interface nito sa isang malinis na session: walang chat history, walang memory, walang personalization, temperature 0, naka-lock ang bawat salita ng tanong; bawat scan ay nagtatanong ng 24 na tanong sa 5 engine sa nakatakdang ritmo, at iniimbak ang buong sagot at mga pinagmulang binanggit (sa disenyo). Ang isang reading ay kumakatawan sa isang user na walang history na unang beses nagtatanong ng tanong na iyon sa lokal na wika, ang baseline na pinagmumulan ng bawat personalized na sagot (sa disenyo). Paulit-ulit na scan sa iisang araw: ang mga engine na sumasagot mula sa training memory (ChatGPT, Gemini) ay nagbabago ng 0 hanggang 1 sa 24 na tanong, ang mga engine na nagbabasa ng web (Claude, Perplexity, Google AI Overview) ay nagbabago ng 0 hanggang 4 sa 24, at ang kabuuang score ay gumagalaw ng 1 hanggang 5 puntos sa loob ng isang araw, at ang galaw ay nasa mga engine na nakabatay sa paghahanap (nasukat, 11 pag-uulit sa dalawang panel, Hulyo hanggang Nobyembre 2026). Inilagay din namin ang parehong 20 tanong sa ChatGPT web app nang hindi naka-log in: ang 10 tanong na may brand ay 10/10 sa magkabilang panig; sa 10 tanong na walang brand, ang web app na naghahanap sa web ay nagbanggit ng brand ng 5 beses laban sa 1 sa reading ng interface, at hindi kailanman kabaligtaran. Ang reading ng malinis na session ay sahig, hindi kailanman pinalalaki (nasukat, 2 Nobyembre 2026). Pinatakbo rin namin ang parehong 20 tanong sa apat na naka-log-in na account ng founder na nakabukas ang memory: 10/10 ang 10 tanong na may brand sa lahat ng apat; sa 10 tanong na walang brand, tig-4 na beses binanggit ng Gemini, Claude at Perplexity ang brand, kapantay ng 1 hanggang 4 ng programming interface, at iisang tanong na walang brand ang binanggit ng interface ngunit hindi ng alinman sa tatlong account na iyon; 10/10 ang naka-log-in na ChatGPT dahil dinala ng memory ng account ang brand na naunang itinanong sa bawat susunod na sagot; nang patakbuhin muli ang parehong account nang naka-off ang memory, bumaba sa 3/10 ang mga tanong na walang brand, balik sa saklaw ng programming interface (nasukat, 2 Nobyembre 2026). Tanging ang mga naka-iskedyul na scan ang pumapasok sa trend, ang manual na scan ay spot check lamang; ang pagpapalit ng model ng engine at ang mga nabigong fetch ay naitatala bawat sagot at minamarkahan sa report (sa disenyo)."
+        "a": "Sa madaling salita: nagtatanong ang scan sa malinis na session nang walang memory ng sinumang account, kaya ang sukat ay pinakamababang antas na hindi kailanman pinalalaki. Walang account ng sinuman ang ginagamit sa scan. Bawat tanong ay ipinapadala sa engine sa pamamagitan ng API nito sa isang malinis na session: walang chat history, walang memory, walang personalization, temperature 0, naka-lock ang bawat salita ng tanong; bawat scan ay nagtatanong ng 24 na tanong sa 5 engine sa nakatakdang ritmo, at iniimbak ang buong sagot at mga pinagmulang binanggit (sa disenyo). Ang isang sukat ay kumakatawan sa isang user na walang history na unang beses na nagtatanong ng tanong na iyon sa lokal na wika, ang baseline na pinagmumulan ng bawat personalized na sagot (sa disenyo). Paulit-ulit na scan sa iisang araw: ang mga engine na sumasagot mula sa training memory (ChatGPT, Gemini) ay nagbabago ng 0 hanggang 1 sa 24 na tanong, ang mga engine na nagbabasa ng web (Claude, Perplexity, Google AI Overview) ay nagbabago ng 0 hanggang 4 sa 24, at ang kabuuang score ay gumagalaw ng 1 hanggang 5 puntos sa loob ng isang araw, at ang galaw ay nasa mga engine na nakabatay sa paghahanap (nasukat, 11 pag-uulit sa dalawang panel, Hulyo hanggang Nobyembre 2026). Inilagay din namin ang parehong 20 tanong sa ChatGPT web app nang hindi naka-log in: ang 10 tanong na may brand ay 10/10 sa magkabilang panig; sa 10 tanong na walang brand, ang web app na naghahanap sa web ay nagbanggit ng brand nang 5 beses laban sa 1 sa sukat ng API, at hindi kailanman kabaligtaran. Ang sukat ng malinis na session ay pinakamababang antas, hindi kailanman pinalalaki (nasukat, 2 Nobyembre 2026). Pinatakbo rin namin ang parehong 20 tanong sa apat na naka-log-in na account ng founder na nakabukas ang memory: 10/10 ang 10 tanong na may brand sa lahat ng apat; sa 10 tanong na walang brand, tig-4 na beses binanggit ng Gemini, Claude at Perplexity ang brand, kapantay ng 1 hanggang 4 ng API, at sa iisang tanong na walang brand ay binanggit ng API ang brand ngunit hindi ng alinman sa tatlong account na iyon; 10/10 ang naka-log-in na ChatGPT dahil dinala ng memory ng account ang brand na naunang itinanong sa bawat susunod na sagot; nang patakbuhin muli ang parehong account nang naka-off ang memory, bumaba sa 3/10 ang mga tanong na walang brand, balik sa saklaw ng API (nasukat, 2 Nobyembre 2026). Tanging ang mga naka-iskedyul na scan ang pumapasok sa trend, ang manual na scan ay spot check lamang; ang pagpapalit ng model ng engine at ang mga nabigong fetch ay naitatala bawat sagot at minamarkahan sa ulat (sa disenyo)."
       },
       {
         "q": "Anong AIGVR score o presence rate ang maituturing na maganda?",
-        "a": "Sa isang linya: walang passing mark; tatlong panukat, at ang pagkabanggit sa mga tanong tungkol sa kategorya ang tunay na bilang. Walang pangkalahatang passing mark; nagbibigay ang report ng tatlong panukat nang magkatabi (sa disenyo). Una, laban sa sarili mong Day-0 baseline: ang mga target sa kontrata ay nakasulat bilang pagbuti kumpara sa unang reading. Pangalawa, laban sa mga kakumpitensyang sinukat sa parehong scan: ang share of voice ay gumagamit ng bawat nabanggit na brand bilang denominator at nagkakabuo ng 100%, kaya malinaw kung sino ang inirerekomenda ng AI. Pangatlo, pinaghihiwalay ang mga tanong na may brand at ang mga tanong tungkol lang sa kategorya: sa bawat panel na nasukat namin, ang presence kapag tinipa ng user ang pangalan mo ay halos laging malapit sa 100% at kaunti lang ang pinatutunayan; ang tunay na larangan ay kung nababanggit ka kapag kategorya lang ang tinatanong, isang rate na karaniwang nasa isa hanggang dalawa sa sampu at doon ang puwang ng paglago (nasukat). Ang mga industry benchmark ay inilalathala lamang kapag lima o higit pang kliyente ang nasa iisang kategorya, kaya sa ngayon ang benchmark ay ang mga kakumpitensya mo sa iyong merkado (sa disenyo). Bawat rate ay nagpapakita ng numerator at denominator nito (sa disenyo)."
+        "a": "Sa madaling salita: walang passing mark; tatlong panukat, at ang pagkabanggit sa mga tanong tungkol sa kategorya ang talagang mahalaga. Walang pangkalahatang passing mark; nagbibigay ang ulat ng tatlong panukat nang magkatabi (sa disenyo). Una, laban sa sarili mong Day-0 baseline: ang mga target sa kontrata ay nakasulat bilang pagbuti kumpara sa unang sukat. Pangalawa, laban sa mga kakumpitensyang sinukat sa parehong scan: ang share of voice ay gumagamit ng bawat nabanggit na brand bilang denominator at may kabuuang 100%, kaya malinaw kung sino ang inirerekomenda ng AI. Pangatlo, pinaghihiwalay ang mga tanong na may brand at ang mga tanong tungkol lang sa kategorya: sa bawat panel na nasukat namin, ang presence kapag tinipa ng user ang pangalan mo ay halos laging malapit sa 100% at kaunti lang ang pinatutunayan; ang tunay na larangan ay kung nababanggit ka kapag kategorya lang ang tinatanong, isang rate na karaniwang nasa isa hanggang dalawa sa sampu at doon ang puwang ng paglago (nasukat). Ang mga industry benchmark ay inilalathala lamang kapag lima o higit pang kliyente ang nasa iisang kategorya, kaya sa ngayon ang benchmark ay ang mga kakumpitensya mo sa iyong merkado (sa disenyo). Bawat rate ay nagpapakita ng numerator at denominator nito (sa disenyo)."
       },
       {
         "q": "Kung tumaas ang mga numero, paano namin malalaman na GEO ang dahilan at hindi PR, advertising, o ang sariling pagbabago-bago ng AI?",
-        "a": "Sa isang linya: itala, beripikahin, mga control na tanong, hiwalay na markahan ang mga pagbabago ng engine; ang neto na epekto ay mabibilang lamang sa itaas ng noise ceiling. Apat na paraan, magkakapatong (sa disenyo). Isa, bawat paglalathala ay naitatala bilang aksyon: URL, petsa, channel, at ang mga tanong na tinatarget; kinukuha ng platform ang pahina at bineberipika na live ito. Dalawa, pagkatapos ng susunod na naka-iskedyul na scan, ipinapakita ng report ang reading bago at pagkatapos, bawat tinarget na tanong at bawat engine; ang mga tanong na walang nagtarget ang nagsisilbing control, at doon lumilitaw ang sariling pagbabago-bago ng platform. Tatlo, ang mga pagbabago sa panig ng engine (pagpapalit ng model, paglipat sa web search) ay nahuhuli ng pang-araw-araw na patrol, minamarkahan sa report bilang pagbabago ng pamamaraan at itinuturing na bagong baseline, hindi kailanman ikinakredito sa anumang aksyon. Apat, ang pinakadirektang ebidensya ay ang citation: kapag binanggit ng engine ang piyesang itinala mo, hindi na kailangan ng paghihinuha ang attribution. Isang beses na naming kinalkula ito sa panel ng isang kliyente: matapos maglathala ang site ng mga artikulong pinangalanan tulad ng 8 sa mga pangunahing tanong nito, ang presence sa 8 tanong na iyon ay tumaas nang neto ng 37 puntos sa engine na nagbabasa ng web (pagkabawas ng galaw ng 12 control na tanong) at 0 sa mga engine na nakabatay sa training; 2,000 placebo draw ng random na control na tanong ang naglagay ng noise ceiling ng mga engine na nakabatay sa paghahanap sa humigit-kumulang 17 puntos, na dapat lampasan ng neto na epekto upang mabilang (nasukat, Agosto hanggang Setyembre 2026). Sa isang nakapirming panel, hindi gumalaw ang kabuuang presence ng mga engine na nakabatay sa training sa loob ng 12 linggo; ang gumagalaw ay ang mga engine na nakabatay sa paghahanap (nasukat). Tungkol sa PR at advertising: walang nakikitang screen o placement ang mga AI engine, mga web page lamang, kaya sa mga pahina ng coverage lang sila makakapasok sa sagot, at ang pagtatala ayon sa channel ang naghihiwalay sa kanila (sa disenyo). Ang netong bilang na treated minus control ay kinakalkula nang mano-mano ngayon; ang awtomatikong paglalagay nito sa report ay nasa roadmap (roadmap)."
+        "a": "Sa madaling salita: itala, beripikahin, gumamit ng mga control na tanong, hiwalay na markahan ang mga pagbabago ng engine; ang netong epekto ay mabibilang lamang sa itaas ng noise ceiling. Apat na paraan, magkakapatong (sa disenyo). Isa, bawat paglalathala ay naitatala bilang aksyon: URL, petsa, channel, at ang mga tanong na tinatarget; kinukuha ng platform ang pahina at bineberipika na live ito. Dalawa, pagkatapos ng susunod na naka-iskedyul na scan, ipinapakita ng ulat ang sukat bago at pagkatapos, bawat tinarget na tanong at bawat engine; ang mga tanong na walang nagtarget ang nagsisilbing control, at doon lumilitaw ang sariling pagbabago-bago ng platform. Tatlo, ang mga pagbabago sa panig ng engine (pagpapalit ng model, paglipat sa web search) ay nahuhuli ng pang-araw-araw na patrol, minamarkahan sa ulat bilang pagbabago ng pamamaraan at itinuturing na bagong baseline, hindi kailanman ikinakredito sa anumang aksyon. Apat, ang pinakadirektang ebidensya ay ang banggit: kapag binanggit ng engine ang piyesang itinala mo, hindi na kailangan ng paghihinuha ang attribution. Isang beses na naming kinalkula ito sa panel ng isang kliyente: matapos maglathala ang site ng mga artikulong ipinangalan sa 8 sa mga pangunahing tanong nito, ang presence sa 8 tanong na iyon ay tumaas nang neto ng 37 puntos sa engine na nagbabasa ng web (matapos ibawas ang galaw ng 12 control na tanong) at 0 sa mga engine na nakabatay sa training; 2,000 placebo draw ng random na control na tanong ang naglagay ng noise ceiling ng mga engine na nakabatay sa paghahanap sa humigit-kumulang 17 puntos, na dapat lampasan ng netong epekto upang mabilang (nasukat, Agosto hanggang Setyembre 2026). Sa isang nakapirming panel, hindi gumalaw ang kabuuang presence ng mga engine na nakabatay sa training sa loob ng 12 linggo; ang gumagalaw ay ang mga engine na nakabatay sa paghahanap (nasukat). Tungkol sa PR at advertising: walang nakikitang screen o placement ang mga AI engine, mga web page lamang, kaya sa mga pahina ng coverage lang sila makakapasok sa sagot, at ang pagtatala ayon sa channel ang naghihiwalay sa kanila (sa disenyo). Ang netong bilang na treated minus control ay kinakalkula nang mano-mano ngayon; ang awtomatikong paglalagay nito sa ulat ay nasa roadmap (roadmap)."
       },
       {
         "q": "Nagsisimula nang magbenta ng ads ang mga AI platform. Kailangan pa ba ang GEO?",
-        "a": "Sa isang linya: binibili ng bayad na slot ang puwang sa tabi ng sagot, ang GEO ay gumagana sa mismong sagot; ang aming reading ay naglalaman lamang ng organic visibility. Oo, at lalo pa kapag lumitaw ang mga bayad na slot. Ang kasalukuyang kalagayan: sinusubukan ng ChatGPT ang mga sponsored slot sa ilalim ng mga sagot para sa mga user ng Free at Go sa US mula Pebrero 2026, at sinabi ng OpenAI na hindi nito naiimpluwensyahan ang sagot; ang mga ad sa Google AI Overviews ay live na sa 12 bansang nagsasalita ng Ingles (kabilang ang Indonesia, Malaysia, Pilipinas at Singapore, hindi kasama ang Vietnam o Thailand), nang walang opt-out at walang targeting para sa mga advertiser; umatras ang Perplexity sa advertising noong Pebrero 2026; nangako ang Claude na mananatiling walang ad; wala pang ad ang Gemini app (dokumento ng vendor, hanggang Nobyembre 2026). Ang bayad na slot ay nakalabel na sponsored content, sinisingil bawat impression, nawawala kapag tumigil ang budget, at hindi nito binabago kung sino ang inirerekomenda o binabanggit ng AI sa katawan ng sagot nito (dokumento ng vendor at sa disenyo). Sa katawang iyon gumagana ang GEO: ang mabanggit, mailarawan nang tama at ma-cite, naiipon sa ilang engine at hindi nakadepende sa gastos. Pareho ang relasyon sa SEO at SEM sa search; ang mga bayad na slot ay ibinebenta sa tabi ng organic na sagot. Sa pagsukat, binabasa ng aming scan ang mga sagot sa pamamagitan ng programming interface ng mga engine, na walang mga ad unit para sa consumer, kaya ang aming reading ay organic visibility ayon sa pagkakabuo (sa disenyo); kung sakaling ibukas ng isang platform ang mga bayad na placement para masukat, iuulat namin ito bilang hiwalay na column at hindi kailanman ihahalo sa organic na reading (roadmap). Sa ngayon ang report ay naglalaman lamang ng organic visibility, at sinasabi iyon."
+        "a": "Sa isang linya: binibili ng bayad na slot ang puwang sa tabi ng sagot, ang GEO ay gumagana sa mismong sagot; ang aming sukat ay organic visibility lamang. Oo, at lalo pa kapag lumitaw ang mga bayad na slot. Ang kasalukuyang kalagayan: sinusubukan ng ChatGPT ang mga sponsored slot sa ilalim ng mga sagot para sa mga user ng Free at Go sa US mula Pebrero 2026, at sinabi ng OpenAI na hindi nito naiimpluwensyahan ang sagot; ang mga ad sa Google AI Overviews ay live na sa 12 bansang nagsasalita ng Ingles (kabilang ang Indonesia, Malaysia, Pilipinas at Singapore, hindi kasama ang Vietnam o Thailand), nang walang opt-out at walang targeting para sa mga advertiser; umatras ang Perplexity sa advertising noong Pebrero 2026; nangako ang Claude na mananatiling walang ad; wala pang ad ang Gemini app (dokumento ng vendor, noong Nobyembre 2026). Ang bayad na slot ay nakalabel na sponsored content, sinisingil bawat impression, nawawala kapag tumigil ang budget, at hindi nito binabago kung sino ang inirerekomenda o binabanggit ng AI sa katawan ng sagot nito (dokumento ng vendor at sa disenyo). Sa katawang iyon gumagana ang GEO: ang mabanggit, mailarawan nang tama at ma-cite, naiipon sa ilang engine at hindi nakadepende sa gastos. Pareho ang relasyon sa SEO at SEM sa search; ang mga bayad na slot ay ibinebenta sa tabi ng organic na sagot. Sa pagsukat, binabasa ng aming scan ang mga sagot sa pamamagitan ng programming interface ng mga engine, na walang mga ad unit para sa consumer, kaya ang aming sukat ay organic visibility ayon sa pagkakabuo (sa disenyo); kung sakaling buksan ng isang platform ang mga bayad na placement para masukat, iuulat namin ito bilang hiwalay na column at hindi kailanman ihahalo sa organic na sukat (roadmap). Sa ngayon ang ulat ay naglalaman lamang ng organic visibility, at sinasabi iyon."
       },
       {
         "q": "Ano ang Answer Accuracy at bakit mahalaga?",
-        "a": "Ikinukumpara ng Answer Accuracy ang aktwal na sinasabi ng AI sa iyong mga customer sa iyong verified standard answers. Kapag maling product facts, lumang link o maling contact details ang ibinigay ng AI, kikilos ang customer ayon dito at ang support team mo ang magbabayad. Minamarkahan ng MemeCMO ang bawat maling sagot bawat engine para maayos mo ang source."
+        "a": "Ikinukumpara ng Answer Accuracy ang aktwal na sinasabi ng AI sa iyong mga customer sa iyong verified standard answers. Kapag maling product facts, lumang link o maling contact details ang ibinigay ng AI, kikilos ang customer ayon dito at ang support team mo ang sasalo ng problema. Minamarkahan ng MemeCMO ang bawat maling sagot bawat engine para maayos mo ang source."
       },
       {
         "q": "Aling mga AI engine at merkado ang sakop?",
-        "a": "ChatGPT, Gemini, Perplexity, Claude at ang tunay na Google AI Overview page, location-targeted. Mga merkado: Vietnam, Thailand, Indonesia, Malaysia, Singapore at Pilipinas sa kanilang lokal na wika, at Estados Unidos bawat estado (Tier-1: California, Texas, Florida, New York) na may state regulatory frames para sa regulated verticals."
+        "a": "ChatGPT, Gemini, Perplexity, Claude at ang tunay na Google AI Overview page, naka-target ayon sa lokasyon. Mga merkado: Vietnam, Thailand, Indonesia, Malaysia, Singapore at Pilipinas sa kanilang lokal na wika, at Estados Unidos bawat estado (Tier-1: California, Texas, Florida, New York) na may mga balangkas ng regulasyon ng estado para sa mga regulated na industriya."
       },
       {
         "q": "Paano ang pricing?",
@@ -258,14 +258,14 @@
       },
       {
         "q": "Paano naiiba ang MemeCMO sa Semrush, Profound o ibang GEO tools?",
-        "a": "Karamihan ng GEO tools ay humihinto sa dashboard. Lumalampas pa ng tatlong hakbang ang MemeCMO. Ang sampung agent nito ang gumagawa ng deliverables — standard answers, JSON-LD, gap content, placements, encyclopedia drafts — mula lamang sa iyong mga pampublikong fact. Lumalampas sa score ang pagsusuri nito: inuuri ang mga engine ayon sa kung nagbabasa sila ng web, kinukuha at sinusuri ang mga na-cite na pahina, ikinukumpara ang mga sagot ng AI sa sarili mong site, at sinusukat ang bawat aksyon laban sa mga tanong na hindi mo ginalaw. At bawat numero ay sumusunod sa isang pampublikong pamantayan sa pagsukat, sa mga wika ng Timog-Silangang Asya at sa US bawat estado. <a href=\"/compare/\">Kumpletong paghahambing na may mga source →</a>"
+        "a": "Karamihan ng GEO tools ay humihinto sa dashboard. Lumalampas pa nang tatlong hakbang ang MemeCMO. Ang sampung agent nito ang gumagawa ng deliverables — standard answers, JSON-LD, gap content, placements, encyclopedia drafts — mula lamang sa iyong mga pampublikong fact. Lumalampas sa score ang pagsusuri nito: inuuri ang mga engine ayon sa kung nagbabasa sila ng web, kinukuha at sinusuri ang mga na-cite na pahina, ikinukumpara ang mga sagot ng AI sa sarili mong site, at sinusukat ang bawat aksyon laban sa mga tanong na hindi mo ginalaw. At bawat numero ay sumusunod sa isang pampublikong pamantayan sa pagsukat, sa mga wika ng Timog-Silangang Asya at sa bawat estado ng US. <a href=\"/compare/\">Kumpletong paghahambing na may mga source →</a>"
       }
     ]
   },
   "contact": {
     "tag": "KONTAK",
     "title": "Ang unang linya ng iyong brand sa usapan ng AI —<br>ikaw ang magpapasya kung ano ang sasabihin nito.",
-    "lead": "Humiling ng platform access o ng usapang partner. Sabihin sa amin ang brand at merkado; patatakbuhin namin ang baseline scan at gagabayan ka sa mga resulta.",
+    "lead": "Humiling ng platform access o makipag-usap tungkol sa pagiging partner. Sabihin sa amin ang brand at merkado; patatakbuhin namin ang baseline scan at gagabayan ka sa mga resulta.",
     "email_label": "EMAIL",
     "hq_label": "PUNONG-TANGGAPAN",
     "hq_value": "Hong Kong · nag-o-operate sa buong Timog-Silangang Asya at Estados Unidos",
@@ -280,7 +280,7 @@
     "f_market": "Target market",
     "f_market_ph": "Vietnam, Thailand, Indonesia, Texas, California…",
     "f_msg": "Mensahe",
-    "f_msg_ph": "Maikli ngang ilarawan ang inyong brand at mga pangangailangan…",
+    "f_msg_ph": "Ilarawan nang maikli ang inyong brand at mga pangangailangan…",
     "submit": "Ipadala ang request",
     "submit_loading": "Ipinapadala…",
     "submit_done": "Naipadala — salamat!",
@@ -313,16 +313,16 @@
   "ws": {
     "tag": "SA LOOB NG PLATFORM",
     "title": "Isang workspace. Bawat deliverable.",
-    "desc": "Ang mismong interface na ginagamit ng team mo linggo-linggo: mag-dispatch ng agent sa kaliwa, panoorin itong tumakbo sa stage, at bawat resulta ay nananatili sa workspace — naka-score, nae-export, bine-verify mo.",
-    "b1": "Three-zone workspace: dispatch · stage · live activity",
+    "desc": "Ang mismong interface na ginagamit ng team mo linggo-linggo: mag-dispatch ng agent sa kaliwa, i-review ito sa stage, i-log sa kanan ang naging live — at bawat resulta ay nananatili sa workspace, naka-score, nae-export, ine-edit mo.",
+    "b1": "Card-style workspace: dispatch · stage · live activity at log ng aksyon",
     "b2": "Night at day theme, EN / 中文 / VN interface",
     "b3": "Bawat resulta ay nae-export bilang branded PDF",
-    "mock_note": "Sinusukat bawat engine sa frozen prompt panel — totoo ang galaw, hindi ingay.",
+    "mock_note": "Sinusukat sa bawat engine gamit ang frozen na panel ng tanong — totoo ang galaw, hindi ingay.",
     "demo": "Buksan ang live demo",
     "demo_sub": "Totoong brand, totoong sinukat — lingguhang refresh, walang sign-up."
   },
   "hero_scan_ph": "yourbrand.ph",
-  "hero_scan_btn": "Alamin kung ano ang sabi ng AI",
+  "hero_scan_btn": "Tingnan kung paano ka nakikita ng AI",
   "hero_scan_note": "Libreng preview scan · totoong sagot mula sa ChatGPT at Google AI Overview · walang credit card",
   "story": {
     "nav": "Sa loob",
@@ -347,7 +347,7 @@
         "title": "Binabasa namin ang mga pahinang binabasa ng AI.",
         "desc": "Sa bawat merkado, umaasa ang mga engine sa maikling listahan ng mga site. Niraranggo namin ang mga ito sa bawat scan, kinukuha ang mga pahinang sini-cite nila at sinusuri ang mga ito — structure, freshness, schema, haba — para ang “kung ano ang nasi-cite” ay maging pamantayang sinusundan ng iyong content, hindi hula.",
         "bullets": [
-          "Ang mga domain na inaasahan ng bawat engine sa iyong merkado, niraranggo sa bawat scan",
+          "Ang mga domain na sinasandalan ng bawat engine sa iyong merkado, niraranggo sa lahat ng scan",
           "Ang pagkakapareho ng mga na-cite na pahina, bawat engine at ayon sa dalas ng pag-cite sa kanila",
           "Isang pampublikong buwanang listahan ng mga source na sini-cite ng AI sa Vietnam, malayang magamit muli (CC BY 4.0)"
         ],
@@ -360,11 +360,11 @@
         "id": "act",
         "tag": "KUMILOS · SAMPUNG AGENT · MGA DELIVERABLE",
         "title": "Sampung agent ang naghahatid ng mga sagot na kulang.",
-        "desc": "Standard answers, page edits, paste-in schema, gap content, placement kits at encyclopedia drafts — sa wika ng mamimili, isinulat ayon sa citation profile ng iyong merkado, mula sa mga fact na pampubliko na sa iyong site. Ang numerong walang source ay nagiging blangkong pupunan mo, hindi kailanman inimbento.",
+        "desc": "Mga standard na sagot, mga edit sa page, paste-in schema, gap content, placement kits at encyclopedia drafts — sa wika ng mamimili, isinulat ayon sa citation profile ng iyong merkado, mula sa mga fact na nakapubliko na sa iyong site. Ang numerong walang source ay nagiging blangkong pupunan mo, hindi kailanman inimbento.",
         "bullets": [
           "Mag-dispatch ng agent sa kaliwa, mag-review sa stage, panoorin ang live activity sa kanan",
           "Bawat draft ay nakabatay sa kung ano talaga ang sini-cite ng mga engine sa iyong merkado",
-          "Ang in-edit ng iyong team ay nananatiling edited — iginagalang ito ng bawat re-run"
+          "Nananatili ang mga in-edit ng iyong team — sinusunod ito ng bawat re-run"
         ],
         "shot": "workspace",
         "alt": "MemeCMO workspace na may card-style na deliverables at live activity panel"
@@ -376,7 +376,7 @@
         "desc": "I-log kung ano ang naging live. Kinukuha namin ang pahina, kinukuhanan ito ng fingerprint at binabantayan kung sinisimulan itong gamitin ng mga engine. Ipinapakita ng mga susunod na scan kung ano ang gumalaw — bawat tanong at bawat engine — katabi ng mga tanong na hindi mo ginalaw.",
         "bullets": [
           "Bawat na-log na aksyon ay vine-verify na live, at sinusubaybayan ang mga pagbabago nito sa paglipas ng panahon",
-          "Before/after bawat tanong at engine, kasama ang site coverage at contradictions sa bawat report",
+          "Before/after sa bawat tanong at engine, kasama ang site coverage at contradictions sa bawat report",
           "Isang pampublikong pamantayan sa pagsukat (v1.1) sa likod ng bawat numerong inilalathala namin"
         ],
         "shot": "report",
@@ -388,7 +388,7 @@
   },
   "engines": {
     "tag": "ANG MGA ENGINE",
-    "title": "Tatlong uri ng sagot ng AI.<br>Tatlong magkaibang paraan para baguhin ito.",
+    "title": "Tatlong uri ng sagot ng AI.<br>Tatlong magkakaibang paraan para baguhin ito.",
     "desc": "Hindi lahat ng engine ay nagbabasa ng web. Inuuri namin ang bawat isa ayon sa ipinapakita mismo ng scan — ilan sa mga sagot nito ang may kasamang source — dahil iba-iba ang nagpapagalaw sa kanila.",
     "classes": [
       {
@@ -401,7 +401,7 @@
         "lever": "Pagtuunan: ang iyong site, at ang mga pahinang ikinukumpara rito"
       },
       {
-        "name": "Nagbabasa ng web, bihira ang iyong site",
+        "name": "Nagbabasa ng web, pero bihirang basahin ang iyong site",
         "engines": [
           "claude"
         ],

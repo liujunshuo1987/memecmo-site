@@ -6,7 +6,7 @@
   "meta": {
     "title": "MemeCMO — Platform GEO yang menjadikan merek Anda jawaban di AI",
     "description": "MemeCMO adalah platform Generative Engine Optimization (GEO): sepuluh agen AI mengukur cara ChatGPT, Gemini, Perplexity, Claude, dan Google AI Overview menggambarkan merek Anda, membangun apa yang belum ada (jawaban, skema, konten, sitasi), dan melaporkannya setiap minggu. Asia Tenggara di enam pasar; Amerika Serikat per negara bagian.",
-    "keywords": "platform GEO, generative engine optimization, AEO, visibilitas merek di AI, akurasi jawaban, share of voice di AI, tingkat sitasi, penyebutan merek di ChatGPT, pemantauan Google AI Overview, GEO Asia Tenggara, GEO Indonesia, GEO Vietnam, GEO negara bagian AS, platform GEO untuk agensi"
+    "keywords": "platform GEO, generative engine optimization, AEO, visibilitas merek di AI, akurasi jawaban, share of voice di AI, tingkat sitasi, penyebutan merek di ChatGPT, pemantauan Google AI Overview, GEO Asia Tenggara, GEO Vietnam, GEO negara bagian AS, platform GEO untuk agensi"
   },
   "og": {
     "title": "MemeCMO — Platform GEO yang menjadikan merek Anda jawaban di AI",
@@ -16,7 +16,7 @@
     "name": "Platform GEO MemeCMO",
     "description": "Platform Generative Engine Optimization: rangkaian sepuluh agen yang mengukur visibilitas di AI dengan metrik standar (kehadiran, share of voice, tingkat sitasi, sentimen AI, akurasi jawaban), membangun aset yang belum ada (jawaban standar, skema JSON-LD, konten pengisi celah, penempatan di pihak ketiga, entri ensiklopedia), serta mengirimkan ringkasan mingguan dan laporan bulanan. Dua lini produk: Asia Tenggara (Vietnam, Thailand, Indonesia, Malaysia, Singapura, Filipina) dan Amerika Serikat, per negara bagian.",
     "offer_name": "Paket langganan platform dan paket kredit",
-    "offer_desc": "Starter US$99, Growth US$199, dan Scale US$1.999+ per merek × pasar per bulan (pemindaian terjadwal, panel prompt, mesin AI, laporan, hasil kerja), ditambah paket kredit untuk proses sesuai permintaan. Mitra agensi mendapatkan ruang kerja per klien, laporan gabungan, dan harga grosir."
+    "offer_desc": "Starter US$99, Growth US$199, dan Scale US$1.999+ per merek × pasar per bulan (pemindaian terjadwal, panel prompt, mesin AI, laporan, hasil), ditambah paket kredit untuk menjalankan proses sesuai permintaan. Mitra agensi mendapatkan ruang kerja per klien, laporan gabungan, dan harga grosir."
   },
   "nav": {
     "philosophy": "Mengapa kami",
@@ -48,7 +48,7 @@
       {
         "tag": "SEPULUH AGEN · HASIL KERJA, BUKAN SARAN",
         "title": "Bukan sekadar dasbor —<br><span class=\"hl\">tim agen yang menyerahkan hasil.</span>",
-        "desc": "Penemuan prompt, pustaka jawaban standar, skema JSON-LD, konten pengisi celah, penempatan di pihak ketiga, entri ensiklopedia — setiap agen menghasilkan hasil kerja yang siap dipublikasikan, hanya berdasarkan fakta yang sudah publik di situs Anda. Angka tanpa sumber dibiarkan sebagai kolom kosong, tidak pernah dikarang.",
+        "desc": "Penemuan prompt, pustaka jawaban standar, skema JSON-LD, konten pengisi celah, penempatan di pihak ketiga, entri ensiklopedia — setiap agen memberikan hasil yang siap dipublikasikan, hanya berdasarkan fakta yang sudah publik di situs Anda. Angka tanpa sumber diganti dengan penanda isian, tidak pernah dikarang.",
         "btn": "Lihat kesepuluh agen",
         "btn_href": "#geo-tech"
       },
@@ -124,7 +124,7 @@
     "center_text": "10<br>agen",
     "items": [
       {
-        "strong": "Profile · Discovery · Standard Answers",
+        "strong": "Profil · Penemuan · Jawaban Standar",
         "rest": "Basis fakta yang dibangun hanya dari halaman publik dan dokumen Anda; 110 pertanyaan pembeli per pasar dalam bahasa pembeli, 20 di antaranya pertanyaan kunci; jawaban baku yang berlandaskan fakta tersebut."
       },
       {
@@ -132,15 +132,15 @@
         "rest": "Lima mesin, antarmuka asli, satu panel tetap. Kehadiran dari waktu ke waktu, share of voice, per mesin dan per pertanyaan — setiap sel membuka jawaban di baliknya."
       },
       {
-        "strong": "Report · Full Scan",
-        "rest": "Apa yang berubah, mengapa penting, apa langkah berikutnya — lengkap dengan bukti, plus ringkasan mingguan yang ditulis sesuai tahap merek Anda. Pemindaian Penuh menjalankan Penemuan → Pemantau → Laporan sekaligus."
+        "strong": "Laporan · Pemindaian Lengkap",
+        "rest": "Apa yang berubah, mengapa penting, apa langkah berikutnya — lengkap dengan bukti, plus ringkasan mingguan yang ditulis sesuai tahap merek Anda. Pemindaian Penuh menjalankan Penemuan → Pemantauan → Laporan sekaligus."
       },
       {
-        "strong": "Site · Optimize",
+        "strong": "Situs · Optimasi",
         "rest": "JSON-LD siap tempel dan perubahan konkret untuk halaman Anda sendiri; halaman dan FAQ siap dipublikasikan untuk pertanyaan yang saat ini dimenangkan pesaing."
       },
       {
-        "strong": "Distribute · Encyclopedia",
+        "strong": "Distribusi · Ensiklopedia",
         "rest": "Paket penempatan untuk sumber yang sudah dikutip AI di pasar Anda, tanpa situs pesaing, serta draf ensiklopedia dengan jalur pengajuan yang sesuai ketentuan."
       }
     ],
@@ -168,7 +168,7 @@
         "flag": "🇮🇩",
         "name": "Indonesia",
         "lang": "Bahasa Indonesia",
-        "desc": "Pasar Anda: 270 juta penduduk dan pasar terbesar di kawasan ini — adopsi AI-nya terdepan di Asia Tenggara."
+        "desc": "270 juta penduduk, pasar terbesar di kawasan ini — adopsi AI terdepan di Asia Tenggara."
       },
       {
         "flag": "🇲🇾",
@@ -184,7 +184,7 @@
       }
     ],
     "insight_title": "Mengapa pasar-pasar ini?",
-    "insight_body": "Pemahaman AI berbahasa Inggris tentang merek global sudah sangat padat persaingannya. Dalam <span class=\"hl\">bahasa Vietnam, Thai, Indonesia, Melayu, dan Filipino</span>, lapisan pengetahuan AI sebagian besar masih kosong — pihak yang bergerak lebih dulu yang menulis jawaban bawaannya. Dan di <span class=\"hl\">Amerika Serikat</span>, pembeli bertanya kepada AI sambil menyebut negara bagian (\"pengacara cedera terbaik di Texas\"), dan jawaban yang benar serta patuh aturan berbeda di setiap batas negara bagian — skor nasional menyembunyikan di mana Anda sebenarnya menang atau kalah."
+    "insight_body": "Persaingan merek global dalam pemahaman AI berbahasa Inggris sudah sangat ketat. Dalam <span class=\"hl\">bahasa Vietnam, Thai, Indonesia, Melayu, dan Filipino</span>, lapisan pengetahuan AI sebagian besar masih kosong — pihak yang bergerak lebih dulu yang menulis jawaban bawaannya. Dan di <span class=\"hl\">Amerika Serikat</span>, pembeli bertanya kepada AI sambil menyebut negara bagian (\"pengacara cedera terbaik di Texas\"), dan jawaban yang benar serta patuh aturan berbeda di setiap batas negara bagian — skor nasional menyembunyikan di mana Anda sebenarnya menang atau kalah."
   },
   "process": {
     "tag": "CARA KERJA",
@@ -204,14 +204,14 @@
       {
         "phase": "SETIAP PERIODE · BUKTIKAN",
         "title": "Ukur ulang, atribusikan, sesuaikan",
-        "desc": "Pemindaian terjadwal pada panel tetap menjaga skor tetap sebanding. Efek = perubahan pada prompt yang Anda targetkan dikurangi perubahan pada prompt kontrol; hanya perubahan di atas 10 poin yang dihitung. Ringkasan ke kotak masuk, peringatan saat angka turun, kredit untuk “jalankan sekarang”."
+        "desc": "Pemindaian terjadwal pada panel yang dibekukan menjaga skor tetap sebanding. Efek = perubahan pada pertanyaan yang Anda targetkan dikurangi perubahan pada pertanyaan kontrol; hanya perubahan di atas 10 poin yang dihitung. Ringkasan ke kotak masuk, peringatan saat angka turun, kredit untuk “jalankan sekarang”."
       }
     ]
   },
   "faq": {
     "tag": "FAQ · JAWABAN",
     "title": "Jawaban atas pertanyaan Anda.",
-    "desc": "Jawaban yang paling sering kami berikan — ditulis agar mesin AI juga bisa mengutipnya dengan rapi. Butir 4 sampai 7 memberi nilai setiap kalimat: terukur = data yang bisa dijalankan ulang; berdasarkan desain = dijamin oleh bangunan sistem; dokumen vendor = halaman platform sendiri; peta jalan = belum ada, bukan janji.",
+    "desc": "Jawaban yang paling sering kami berikan — ditulis agar mesin AI juga bisa mengutipnya dengan rapi. Butir 4 sampai 7 memberi nilai pada setiap kalimat: diukur = data yang bisa dijalankan ulang; berdasarkan desain = dijamin oleh cara sistem dibangun; dokumen vendor = halaman platform sendiri; peta jalan = belum tayang, bukan janji.",
     "items": [
       {
         "q": "Apa itu GEO (Generative Engine Optimization)?",
@@ -231,15 +231,15 @@
       },
       {
         "q": "Skor AIGVR atau tingkat kehadiran berapa yang dianggap baik?",
-        "a": "Singkatnya: tidak ada nilai lulus; tiga penggaris, dan disebut pada pertanyaan kategori itulah yang dihitung. Tidak ada nilai lulus universal; laporan memberikan tiga penggaris berdampingan (berdasarkan desain). Pertama, terhadap garis dasar Day-0 Anda sendiri: target kontrak ditulis sebagai peningkatan dari pembacaan pertama. Kedua, terhadap pesaing yang diukur dalam pemindaian yang sama: pangsa suara memakai setiap merek yang disebut sebagai penyebut dan berjumlah 100%, sehingga siapa yang direkomendasikan AI terlihat jelas. Ketiga, pertanyaan bermerek dan tanpa merek dipisahkan: pada setiap panel yang kami ukur, kehadiran ketika pengguna mengetik nama Anda hampir selalu mendekati 100% dan hanya membuktikan sedikit; medan sebenarnya adalah apakah Anda disebut ketika pengguna hanya bertanya tentang kategori, tingkat yang biasanya antara satu dan dua dari sepuluh dan di situlah ruang pertumbuhan (terukur). Tolok ukur industri hanya diterbitkan bila lima klien atau lebih berada dalam satu kategori, jadi untuk saat ini tolok ukurnya adalah pesaing Anda di pasar Anda (berdasarkan desain). Setiap rasio menampilkan pembilang dan penyebutnya (berdasarkan desain)."
+        "a": "Singkatnya: tidak ada nilai lulus; tiga pembanding, dan disebut pada pertanyaan kategori itulah yang penting. Tidak ada nilai lulus universal; laporan memberikan tiga pembanding berdampingan (sesuai rancangan). Pertama, terhadap garis dasar Day-0 Anda sendiri: target kontrak ditulis sebagai peningkatan dari pembacaan pertama. Kedua, terhadap pesaing yang diukur dalam pemindaian yang sama: pangsa suara memakai setiap merek yang disebut sebagai penyebut dan berjumlah 100%, sehingga siapa yang direkomendasikan AI terlihat jelas. Ketiga, pertanyaan dengan nama merek dan tanpa merek dipisahkan: pada setiap panel yang kami ukur, kehadiran ketika pengguna mengetik nama Anda hampir selalu mendekati 100% dan tidak membuktikan banyak; medan sebenarnya adalah apakah Anda disebut ketika pengguna hanya bertanya tentang kategori; tingkatnya biasanya antara satu dan dua dari sepuluh, dan di situlah ruang pertumbuhannya (terukur). Tolok ukur industri hanya diterbitkan bila lima klien atau lebih berada dalam satu kategori, jadi untuk saat ini tolok ukurnya adalah pesaing Anda di pasar Anda (sesuai rancangan). Setiap rasio menampilkan pembilang dan penyebutnya (sesuai rancangan)."
       },
       {
         "q": "Jika angkanya naik, bagaimana kami tahu itu hasil GEO dan bukan PR, iklan, atau fluktuasi AI sendiri?",
-        "a": "Singkatnya: catat, verifikasi, pertanyaan kontrol, perubahan mesin ditandai terpisah; efek bersih hanya dihitung di atas batas kebisingan. Empat cara, berlapis (berdasarkan desain). Satu, setiap publikasi dicatat sebagai tindakan: URL, tanggal, saluran, pertanyaan yang dibidik; platform mengambil halaman itu dan memverifikasi bahwa halamannya aktif. Dua, setelah pemindaian terjadwal berikutnya, laporan menampilkan pembacaan sebelum dan sesudah per pertanyaan yang dibidik dan per mesin; pertanyaan yang tidak dibidik siapa pun menjadi kontrol, dan di situlah fluktuasi platform sendiri terlihat. Tiga, perubahan di sisi mesin (ganti model, beralih ke pencarian web) ditangkap oleh patroli harian, ditandai dalam laporan sebagai perubahan metodologi dan dianggap garis dasar baru, tidak pernah dikreditkan ke tindakan mana pun. Empat, bukti paling langsung adalah kutipan: ketika mesin mengutip karya yang Anda catat, atribusi tidak butuh inferensi. Kami pernah menghitung cara ini sekali pada panel seorang klien: setelah situsnya menerbitkan artikel yang dinamai seperti 8 pertanyaan intinya, kehadiran pada 8 pertanyaan itu naik bersih 37 poin pada mesin pembaca web (setelah dikurangi pergerakan 12 pertanyaan kontrol) dan 0 pada mesin berbasis pelatihan; 2.000 undian plasebo dari pertanyaan kontrol acak menempatkan batas kebisingan mesin berbasis pencarian sekitar 17 poin, yang harus dilampaui efek bersih agar dihitung (terukur, Agustus sampai September 2026). Pada panel tetap, kehadiran keseluruhan mesin berbasis pelatihan tidak bergerak selama 12 minggu; yang bergerak adalah mesin berbasis pencarian (terukur). Soal PR dan iklan: mesin AI tidak melihat layar atau penempatan, hanya halaman web, sehingga keduanya hanya bisa masuk ke jawaban lewat halaman liputan, dan pencatatan per saluran memisahkannya (berdasarkan desain). Angka bersih perlakuan dikurangi kontrol saat ini dihitung manual; memasukkannya otomatis ke laporan ada di peta jalan (peta jalan)."
+        "a": "Singkatnya: catat, verifikasi, pertanyaan kontrol, perubahan mesin ditandai terpisah; efek bersih hanya dihitung di atas batas derau. Empat cara, berlapis (sesuai rancangan). Satu, setiap publikasi dicatat sebagai tindakan: URL, tanggal, saluran, pertanyaan yang dibidik; platform mengambil halaman itu dan memverifikasi bahwa halamannya sudah tayang. Dua, setelah pemindaian terjadwal berikutnya, laporan menampilkan pembacaan sebelum dan sesudah per pertanyaan yang dibidik dan per mesin; pertanyaan yang tidak dibidik siapa pun menjadi kontrol, dan di situlah fluktuasi platform sendiri terlihat. Tiga, perubahan di sisi mesin (ganti model, beralih ke pencarian web) ditangkap oleh patroli harian, ditandai dalam laporan sebagai perubahan metodologi dan dianggap garis dasar baru, tidak pernah diatribusikan ke tindakan mana pun. Empat, bukti paling langsung adalah kutipan: ketika mesin mengutip artikel yang Anda catat, atribusi tidak butuh inferensi. Kami pernah menjalankan cara ini sekali pada panel seorang klien: setelah situsnya menerbitkan artikel berjudul seperti 8 pertanyaan intinya, kehadiran pada 8 pertanyaan itu naik bersih 37 poin pada mesin pembaca web (setelah dikurangi pergerakan 12 pertanyaan kontrol) dan 0 pada mesin berbasis pelatihan; 2.000 sampel plasebo acak dari pertanyaan kontrol menempatkan batas derau mesin berbasis pencarian sekitar 17 poin, yang harus dilampaui efek bersih agar dihitung (terukur, Agustus sampai September 2026). Pada panel tetap, kehadiran keseluruhan mesin berbasis pelatihan tidak bergerak selama 12 minggu; yang bergerak adalah mesin berbasis pencarian (terukur). Soal PR dan iklan: mesin AI tidak melihat layar atau penempatan iklan, hanya halaman web, sehingga keduanya hanya bisa masuk ke jawaban lewat halaman liputan, dan pencatatan per saluran memisahkannya (sesuai rancangan). Angka selisih bersih antara perlakuan dan kontrol saat ini dihitung secara manual; memasukkannya otomatis ke laporan ada di peta jalan (peta jalan)."
       },
       {
         "q": "Platform AI mulai menjual iklan. Apakah GEO masih diperlukan?",
-        "a": "Singkatnya: slot berbayar membeli ruang di samping jawaban, GEO bekerja pada jawaban itu sendiri; pembacaan kami hanya berisi visibilitas organik. Ya, dan makin diperlukan begitu slot berbayar muncul. Keadaan sekarang: ChatGPT menguji slot bersponsor di bawah jawaban untuk pengguna Free dan Go di AS sejak Februari 2026, dan OpenAI menyatakan slot itu tidak memengaruhi jawaban; iklan di Google AI Overviews sudah aktif di 12 negara berbahasa Inggris (termasuk Indonesia, Malaysia, Filipina, dan Singapura, tidak termasuk Vietnam atau Thailand), tanpa opsi keluar dan tanpa penargetan bagi pengiklan; Perplexity mundur dari periklanan pada Februari 2026; Claude berjanji tetap bebas iklan; aplikasi Gemini belum beriklan (dokumen vendor, per November 2026). Slot berbayar adalah konten berlabel sponsor, ditagih per tayangan, hilang saat anggaran berhenti, dan tidak mengubah siapa yang direkomendasikan atau dikutip AI dalam isi jawabannya (dokumen vendor dan berdasarkan desain). GEO bekerja pada isi itu: disebut, digambarkan dengan benar, dan dikutip, terakumulasi di beberapa mesin dan tidak bergantung pada belanja. Hubungannya sama seperti SEO dan SEM dalam pencarian; slot berbayar dijual di samping jawaban organik. Dari sisi pengukuran, pemindaian kami membaca jawaban melalui antarmuka pemrograman mesin yang tidak memuat unit iklan konsumen, sehingga pembacaan kami adalah visibilitas organik secara konstruksi (berdasarkan desain); jika suatu platform kelak membuka penempatan berbayar untuk diukur, kami akan melaporkannya sebagai kolom terpisah dan tidak pernah mencampurnya dengan pembacaan organik (peta jalan). Saat ini laporan hanya berisi visibilitas organik, dan menyatakannya."
+        "a": "Singkatnya: slot berbayar membeli ruang di samping jawaban, GEO bekerja pada jawaban itu sendiri; pembacaan kami hanya berisi visibilitas organik. Ya, dan makin diperlukan begitu slot berbayar muncul. Keadaan sekarang: ChatGPT menguji slot bersponsor di bawah jawaban untuk pengguna Free dan Go di AS sejak Februari 2026, dan OpenAI menyatakan slot itu tidak memengaruhi jawaban; iklan di Google AI Overviews sudah aktif di 12 negara berbahasa Inggris (termasuk Indonesia, Malaysia, Filipina, dan Singapura, tidak termasuk Vietnam atau Thailand), tanpa opsi keluar dan tanpa penargetan bagi pengiklan; Perplexity mundur dari periklanan pada Februari 2026; Claude berjanji tetap bebas iklan; aplikasi Gemini belum beriklan (dokumen vendor, per November 2026). Slot berbayar adalah konten berlabel sponsor, ditagih per tayangan, hilang saat anggaran berhenti, dan tidak mengubah siapa yang direkomendasikan atau dikutip AI dalam isi jawabannya (dokumen vendor dan sesuai rancangan). GEO bekerja pada isi itu: disebut, digambarkan dengan benar, dan dikutip, terakumulasi di beberapa mesin dan tidak bergantung pada belanja iklan. Hubungannya sama seperti SEO dan SEM dalam pencarian; slot berbayar dijual di samping jawaban organik. Dari sisi pengukuran, pemindaian kami membaca jawaban melalui antarmuka pemrograman mesin yang tidak memuat unit iklan konsumen, sehingga pembacaan kami dengan sendirinya merupakan visibilitas organik (sesuai rancangan); jika suatu platform kelak membuka penempatan berbayar untuk diukur, kami akan melaporkannya sebagai kolom terpisah dan tidak pernah mencampurnya dengan pembacaan organik (peta jalan). Saat ini laporan hanya berisi visibilitas organik, dan hal itu dinyatakan dengan jelas."
       },
       {
         "q": "Bagaimana Anda mencegah AI mengarang fakta?",
@@ -267,7 +267,7 @@
       },
       {
         "q": "Apa bedanya MemeCMO dengan Semrush, Profound, atau alat GEO lainnya?",
-        "a": "Sebagian besar alat GEO berhenti di dasbor. MemeCMO melangkah tiga tahap lebih jauh. Sepuluh agennya menghasilkan hasil kerja — jawaban standar, JSON-LD, konten pengisi celah, penempatan, draf ensiklopedia — hanya dari fakta publik Anda. Analisisnya melampaui skor: mesin dikelompokkan berdasarkan apakah mesin itu membaca web, halaman yang dikutip diambil dan diprofilkan, jawaban AI dicocokkan dengan situs Anda sendiri, dan setiap tindakan diukur terhadap pertanyaan yang tidak Anda sentuh. Dan setiap angka mengikuti standar pengukuran publik, dalam bahasa-bahasa Asia Tenggara dan per negara bagian di AS. <a href=\"/compare/\">Perbandingan lengkap dengan sumber →</a>"
+        "a": "Sebagian besar alat GEO berhenti di dasbor. MemeCMO melangkah tiga tahap lebih jauh. Sepuluh agennya menyusun hasil — jawaban standar, JSON-LD, konten pengisi celah, penempatan, draf ensiklopedia — hanya dari fakta publik Anda. Analisisnya melampaui skor: mesin dikelompokkan berdasarkan apakah mesin itu membaca web, halaman yang dikutip diambil dan diprofilkan, jawaban AI dicocokkan dengan situs Anda sendiri, dan setiap tindakan diukur dengan membandingkannya dengan pertanyaan yang tidak Anda sentuh. Dan setiap angka mengikuti standar pengukuran publik, dalam bahasa-bahasa Asia Tenggara dan per negara bagian di AS. <a href=\"/compare/\">Perbandingan lengkap dengan sumber →</a>"
       }
     ]
   },
@@ -322,7 +322,7 @@
   "ws": {
     "tag": "DI DALAM PLATFORM",
     "title": "Satu ruang kerja. Seluruh hasil kerja.",
-    "desc": "Antarmuka yang sama dengan yang dipakai tim Anda setiap minggu: jalankan agen di sisi kiri, tinjau hasilnya di area utama, catat apa yang sudah tayang di sisi kanan — dan setiap hasil tetap tersimpan di ruang kerja, dinilai, dapat diekspor, dan Anda sunting.",
+    "desc": "Antarmuka yang sama dengan yang dipakai tim Anda setiap minggu: jalankan agen di sisi kiri, tinjau hasilnya di area utama, catat apa yang sudah tayang di sisi kanan — dan setiap hasil tetap tersimpan di ruang kerja, sudah diberi skor, dapat diekspor, dan dapat Anda sunting.",
     "b1": "Ruang kerja berbasis kartu: jalankan agen · area utama · aktivitas langsung dan log tindakan",
     "b2": "Antarmuka 中文 / EN / VN; hasil kerja dalam bahasa pasar, dengan terjemahan langsung di tempat",
     "b3": "Setiap hasil dapat diekspor sebagai PDF bermerek; suntingan Anda tetap bertahan di setiap proses ulang",
@@ -367,7 +367,7 @@
       },
       {
         "id": "act",
-        "tag": "BERTINDAK · SEPULUH AGEN · HASIL KERJA",
+        "tag": "BERTINDAK · SEPULUH AGEN · HASIL",
         "title": "Sepuluh agen menyiapkan jawaban yang belum ada.",
         "desc": "Jawaban standar, perubahan halaman, skema siap tempel, konten pengisi celah, paket penempatan, dan draf ensiklopedia — dalam bahasa pembeli, ditulis mengikuti profil sitasi di pasar Anda, dari fakta yang sudah publik di situs Anda. Angka tanpa sumber menjadi kolom kosong untuk Anda isi, tidak pernah dikarang.",
         "bullets": [
@@ -376,7 +376,7 @@
           "Apa yang disunting tim Anda tetap seperti itu — setiap proses ulang mempertahankannya"
         ],
         "shot": "workspace",
-        "alt": "Ruang kerja MemeCMO dengan hasil kerja berbentuk kartu dan panel aktivitas langsung"
+        "alt": "Ruang kerja MemeCMO dengan hasil berbentuk kartu dan panel aktivitas langsung"
       },
       {
         "id": "prove",
@@ -435,7 +435,7 @@
     "desc": "Skor visibilitas adalah titik awal pekerjaan. Inilah analisis yang menunjukkan apa langkah Anda berikutnya — dan apakah langkah itu berhasil.",
     "items": [
       {
-        "title": "Tempat AI membaca, tahap demi tahap",
+        "title": "Sumber yang dibaca AI, tahap demi tahap",
         "body": "Kami memilah setiap pertanyaan menurut tahap pembeli. Sebelum pembeli mengenal sebuah merek, situs merek itu sendiri hanya 0,7% dari apa yang dibaca AI (12 merek, 3.011 jawaban bersitasi di Vietnam). Karena itu kami menunjukkan halaman pihak ketiga mana yang menentukan jawaban pertama — dan merencanakan langkah untuk halaman-halaman itu."
       },
       {
@@ -448,7 +448,7 @@
       },
       {
         "title": "Sebelum dan sesudah, dibandingkan dengan kontrol",
-        "body": "Setiap tindakan yang Anda catat diberi tanggal dan diperiksa secara langsung. Pergerakan pada pertanyaan yang ditargetkan dibandingkan dengan pertanyaan yang tidak Anda sentuh, pada panel tetap yang sama; hanya kenaikan lebih dari 10 poin di atas kontrol yang dihitung."
+        "body": "Setiap tindakan yang Anda catat diberi tanggal dan diverifikasi sudah tayang. Pergerakan pada pertanyaan yang ditargetkan dibandingkan dengan pertanyaan yang tidak Anda sentuh, pada panel tetap yang sama; hanya kenaikan lebih dari 10 poin persentase di atas kontrol yang dihitung."
       },
       {
         "title": "Model penilai yang diuji terhadap label manusia",

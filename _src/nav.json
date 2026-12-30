@@ -23,7 +23,7 @@
     "vi":      { "product": "Sản phẩm",     "pricing": "Bảng giá",  "mcp": "MCP", "api": "API", "articles": "Bài viết",     "about": "Về chúng tôi" },
     "id":      { "product": "Produk",       "pricing": "Harga",     "mcp": "MCP", "api": "API", "articles": "Artikel",      "about": "Tentang" },
     "th":      { "product": "ผลิตภัณฑ์",      "pricing": "ราคา",       "mcp": "MCP", "api": "API", "articles": "บทความ",        "about": "เกี่ยวกับเรา" },
-    "fil":     { "product": "Produkto",     "pricing": "Presyo",    "mcp": "MCP", "api": "API", "articles": "Mga Artikulo", "about": "Tungkol" },
+    "fil":     { "product": "Produkto",     "pricing": "Presyo",    "mcp": "MCP", "api": "API", "articles": "Mga Artikulo", "about": "Tungkol sa amin" },
     "ms":      { "product": "Produk",       "pricing": "Harga",     "mcp": "MCP", "api": "API", "articles": "Artikel",      "about": "Tentang kami" }
   }
 }

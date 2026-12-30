@@ -6,7 +6,7 @@
   "meta": {
     "title": "MemeCMO — Nền tảng GEO giúp thương hiệu trở thành câu trả lời của AI",
     "description": "MemeCMO là nền tảng Tối ưu hóa Công cụ Sinh tạo (GEO): mười AI agent đo lường cách ChatGPT, Gemini, Perplexity, Claude và Google AI Overview mô tả thương hiệu của bạn, xây dựng phần còn thiếu (câu trả lời chuẩn, schema, nội dung, trích dẫn) và báo cáo hàng tuần. Đông Nam Á sáu thị trường; Hoa Kỳ theo từng bang.",
-    "keywords": "nền tảng GEO, tối ưu hóa công cụ sinh tạo, AEO, khả năng hiển thị thương hiệu AI, độ chính xác câu trả lời, thị phần giọng nói AI, tỷ lệ trích dẫn, ChatGPT nhắc đến thương hiệu, giám sát Google AI Overview, GEO Việt Nam, GEO Đông Nam Á"
+    "keywords": "nền tảng GEO, tối ưu hóa công cụ sinh tạo, AEO, khả năng hiển thị thương hiệu AI, độ chính xác câu trả lời, thị phần thảo luận trên AI, tỷ lệ trích dẫn, lượt nhắc thương hiệu trên ChatGPT, giám sát Google AI Overview, GEO Việt Nam, GEO Đông Nam Á, GEO theo bang tại Mỹ, nền tảng GEO cho agency"
   },
   "og": {
     "title": "MemeCMO — Nền tảng GEO giúp thương hiệu trở thành câu trả lời của AI",
@@ -14,9 +14,9 @@
   },
   "service": {
     "name": "Nền tảng GEO MemeCMO",
-    "description": "Nền tảng Tối ưu hóa Công cụ Sinh tạo: bộ mười agent đo khả năng hiển thị AI bằng các chỉ số chuẩn (tần suất xuất hiện, thị phần giọng nói, tỷ lệ trích dẫn, cảm xúc AI, độ chính xác câu trả lời), xây dựng tài sản còn thiếu (thư viện câu trả lời chuẩn, schema JSON-LD, nội dung lấp khoảng trống, đăng tải bên thứ ba, mục bách khoa) và gửi bản tin hàng tuần cùng báo cáo hàng tháng. Hai dòng sản phẩm: Đông Nam Á (Việt Nam, Thái Lan, Indonesia, Malaysia, Singapore, Philippines) và Hoa Kỳ theo từng bang.",
+    "description": "Nền tảng Tối ưu hóa Công cụ Tạo sinh: bộ mười agent đo khả năng hiển thị AI bằng các chỉ số chuẩn (tỷ lệ xuất hiện, thị phần nhắc tên, tỷ lệ trích dẫn, cảm xúc AI, độ chính xác câu trả lời), xây dựng tài sản còn thiếu (thư viện câu trả lời chuẩn, schema JSON-LD, nội dung lấp khoảng trống, đăng tải trên trang bên thứ ba, mục bách khoa) và gửi bản tin hàng tuần cùng báo cáo hàng tháng. Hai dòng sản phẩm: Đông Nam Á (Việt Nam, Thái Lan, Indonesia, Malaysia, Singapore, Philippines) và Hoa Kỳ theo từng bang.",
     "offer_name": "Gói nền tảng và gói credit",
-    "offer_desc": "Starter US$99, Growth US$199 và Scale US$1,999+ mỗi thương hiệu × thị trường mỗi tháng (quét định kỳ, bộ câu hỏi, engine, báo cáo, sản phẩm bàn giao), cùng gói credit cho lần chạy theo yêu cầu. Đối tác agency có workspace riêng cho từng khách hàng, báo cáo tổng hợp và giá sỉ."
+    "offer_desc": "Starter US$99, Growth US$199 và Scale US$1,999+ mỗi thương hiệu × thị trường mỗi tháng (quét định kỳ, bộ câu, engine, báo cáo, sản phẩm), cùng gói credit cho lần chạy theo yêu cầu. Đối tác agency có workspace riêng cho từng khách, báo cáo tổng hợp và giá sỉ."
   },
   "nav": {
     "philosophy": "Vì sao chọn chúng tôi",
@@ -46,30 +46,30 @@
         "btn_href": "https://app.memecmo.ai/login"
       },
       {
-        "tag": "MƯỜI AGENT · BÀN GIAO, KHÔNG CHỈ TƯ VẤN",
-        "title": "Không phải dashboard —<br>là <span class=\"hl\">đội agent biết bàn giao.</span>",
-        "desc": "Khám phá câu hỏi, thư viện câu trả lời chuẩn, schema JSON-LD, nội dung lấp khoảng trống, đăng tải bên thứ ba, mục bách khoa — mỗi agent tạo ra sản phẩm sẵn sàng xuất bản, chỉ dựa trên dữ kiện đã công khai trên website của bạn. Con số không có nguồn thành chỗ trống, không bao giờ bịa ra.",
+        "tag": "MƯỜI AGENT · SẢN PHẨM, KHÔNG PHẢI TƯ VẤN",
+        "title": "Không phải dashboard —<br>là <span class=\"hl\">đội agent làm ra sản phẩm.</span>",
+        "desc": "Khám phá câu, thư viện câu trả lời chuẩn, schema JSON-LD, nội dung lấp khoảng trống, đăng tải trên trang bên thứ ba, mục bách khoa — mỗi agent tạo ra sản phẩm sẵn sàng xuất bản, chỉ dựa trên dữ kiện đã công khai trên website của bạn. Con số không có nguồn thành chỗ trống chờ điền, không bao giờ bịa ra.",
         "btn": "Xem mười agent",
         "btn_href": "#geo-tech"
       },
       {
         "tag": "MỘT TIÊU CHUẨN CÔNG KHAI · ĐO LƯỜNG TRUNG THỰC",
         "title": "Đo theo một tiêu chuẩn<br>bạn <span class=\"hl\">đọc được và kiểm tra được.</span>",
-        "desc": "Tỷ lệ xuất hiện, thị phần nhắc tên, độ nổi bật, cảm xúc, trích dẫn — mỗi tỷ lệ kèm tử số và mẫu số, trên bộ câu hỏi cố định, với câu trả lời đã chấm mà bạn mở ra xem được. Tiêu chuẩn đo lường khả năng hiển thị AI v1.1 là công khai; các gói khác nhau về phạm vi, không khác về phương pháp.",
+        "desc": "Tỷ lệ xuất hiện, thị phần nhắc tên, độ nổi bật, cảm xúc, trích dẫn — mỗi tỷ lệ kèm tử số và mẫu số, trên bộ câu cố định, với câu trả lời đã chấm mà bạn mở ra xem được. Tiêu chuẩn đo khả năng hiển thị AI v1.1 được công bố công khai; các gói khác nhau về phạm vi, không khác về phương pháp.",
         "btn": "Đọc tiêu chuẩn",
         "btn_href": "https://app.memecmo.ai/standard/MemeCMO_AI_Visibility_Measurement_Standard_v1.1.pdf"
       },
       {
         "tag": "HAI DÒNG SẢN PHẨM · ĐÔNG NAM Á · HOA KỲ",
         "title": "Sáu thị trường Đông Nam Á.<br><span class=\"hl\">Năm mươi bang Hoa Kỳ.</span>",
-        "desc": "Trong tiếng Việt, Thái, Indonesia, Malay và Filipino, tầng tri thức AI vẫn gần như trống — người đi trước sở hữu nó. Tại Hoa Kỳ, luật bang thay đổi câu trả lời đúng, nên chúng tôi đo và xây dựng theo từng bang.",
-        "btn": "Khám phá dòng Hoa Kỳ",
+        "desc": "Trong tiếng Việt, Thái, Indonesia, Malay và Filipino, tầng tri thức AI vẫn gần như trống — người đi trước sẽ làm chủ. Tại Hoa Kỳ, luật bang thay đổi câu trả lời đúng, nên chúng tôi đo và xây dựng theo từng bang.",
+        "btn": "Khám phá dòng sản phẩm Hoa Kỳ",
         "btn_href": "https://us.memecmo.ai/"
       },
       {
-        "tag": "DÀNH CHO ĐẠI LÝ · ĐỐI TÁC KÊNH",
-        "title": "Vận hành GEO cho <span class=\"hl\">mọi khách hàng</span><br>từ một workspace.",
-        "desc": "Mỗi khách hàng một workspace, không giới hạn người dùng, bản tin hàng tuần gửi thẳng hộp thư khách hàng, báo cáo tổng hợp một trang cho lãnh đạo, credit cho quét theo yêu cầu — và giá sỉ cho đối tác bán lại.",
+        "tag": "DÀNH CHO AGENCY · ĐỐI TÁC KÊNH",
+        "title": "Vận hành GEO cho <span class=\"hl\">mọi khách</span><br>từ một workspace.",
+        "desc": "Mỗi khách một workspace, không giới hạn người dùng, bản tin hàng tuần gửi thẳng hộp thư khách, báo cáo tổng hợp một trang cho lãnh đạo, credit cho quét theo yêu cầu — và giá sỉ cho đối tác bán lại.",
         "btn": "Trở thành đối tác",
         "btn_href": "#contact"
       }
@@ -82,12 +82,12 @@
   "philosophy": {
     "tag": "LÀM VIỆC CÙNG CHÚNG TÔI",
     "title": "Sáu cam kết, gắn liền với dịch vụ.",
-    "desc": "Những điều bạn có thể yêu cầu chúng tôi giữ đúng cam kết. Mỗi điều đều thấy được trong workspace, không phải một dòng trên slide.",
+    "desc": "Những cam kết bạn có thể yêu cầu chúng tôi thực hiện đúng. Mỗi điều đều thấy được trong workspace, không phải một dòng trên slide.",
     "cards": [
       {
         "icon": "",
         "title": "Sản phẩm bàn giao, không phải lời khuyên",
-        "desc": "Mỗi agent bàn giao thứ bạn có thể xuất bản: một trang, một khối schema, một bộ đăng tải, một bản thảo bách khoa. Bạn duyệt và đăng; chúng tôi không bao giờ đăng thay bạn."
+        "desc": "Mỗi agent bàn giao thứ bạn có thể xuất bản: một trang, một khối schema, một bộ tài liệu đăng trên trang bên thứ ba, một bản thảo bách khoa. Bạn duyệt và đăng; chúng tôi không bao giờ đăng thay bạn."
       },
       {
         "icon": "",
@@ -107,7 +107,7 @@
       {
         "icon": "",
         "title": "Một tiêu chuẩn bạn kiểm tra được",
-        "desc": "Mỗi tỷ lệ đều kèm tử số và mẫu số, được định nghĩa trong Tiêu chuẩn đo lường công khai (v1.1). Các gói khác nhau về phạm vi, không bao giờ khác về phương pháp."
+        "desc": "Mỗi tỷ lệ đều kèm tử số và mẫu số, được định nghĩa trong Tiêu chuẩn đo công khai (v1.1). Các gói khác nhau về phạm vi, không bao giờ khác về phương pháp."
       },
       {
         "icon": "",
@@ -118,8 +118,8 @@
   },
   "tech": {
     "tag": "MƯỜI AGENT",
-    "title": "Mười agent.<br>Mỗi agent để lại một sản phẩm bàn giao.",
-    "desc": "Khám phá người mua hỏi gì → đo AI trả lời gì → xây phần còn thiếu từ dữ kiện của chính bạn → ghi lại những gì đã lên sóng → đo lại trên cùng bộ câu hỏi.",
+    "title": "Mười agent.<br>Mỗi agent để lại một sản phẩm.",
+    "desc": "Khám phá người mua hỏi gì → đo AI trả lời gì → xây phần còn thiếu từ dữ kiện của chính bạn → ghi lại những gì đã đăng → đo lại trên cùng bộ câu.",
     "stack_title": "Bộ agent",
     "center_text": "10<br>agent",
     "items": [
@@ -141,10 +141,10 @@
       },
       {
         "strong": "Phân phối · Bách khoa",
-        "rest": "Bộ đăng tải cho các nguồn AI đã trích dẫn tại thị trường của bạn, loại trừ đối thủ, và bản thảo bách khoa kèm lộ trình hợp quy."
+        "rest": "Bộ tài liệu đăng bài cho các nguồn AI đã trích dẫn tại thị trường của bạn, loại trừ đối thủ, và bản thảo bách khoa kèm lộ trình tuân thủ quy định."
       }
     ],
-    "quote_title": "Không phải dashboard —<br>là <span class=\"hl\">đội agent biết bàn giao.</span>",
+    "quote_title": "Không phải dashboard —<br>là <span class=\"hl\">đội agent làm ra sản phẩm.</span>",
     "quote_desc": "Một người phụ trách ở phía bạn, mười agent ở phía chúng tôi: agent đọc, đo, xây dựng và ghi lại; đội của bạn duyệt và quyết định. Bạn không cần tuyển kỹ sư."
   },
   "market": {
@@ -174,13 +174,13 @@
         "flag": "🇲🇾",
         "name": "Malaysia",
         "lang": "Bahasa Melayu",
-        "desc": "Giao lộ Malay / Anh / Hoa — GEO cần phối hợp ba ngôn ngữ."
+        "desc": "Nơi giao thoa tiếng Mã Lai / Anh / Hoa — GEO cần phối hợp ba ngôn ngữ."
       },
       {
         "flag": "🇺🇸",
         "name": "Hoa Kỳ",
         "lang": "Theo bang · us.memecmo.ai",
-        "desc": "50 bang, hạng nhất CA · TX · FL · NY. Các ngành được quản lý nơi luật bang thay đổi câu trả lời: pháp lý, bảo hiểm, y tế, dịch vụ gia đình, năng lượng mặt trời."
+        "desc": "50 bang, nhóm ưu tiên CA · TX · FL · NY. Các ngành chịu quản lý chặt chẽ, nơi luật bang thay đổi câu trả lời: pháp lý, bảo hiểm, y tế, dịch vụ sửa chữa nhà ở, năng lượng mặt trời."
       }
     ],
     "insight_title": "Vì sao là những thị trường này?",
@@ -188,22 +188,22 @@
   },
   "process": {
     "tag": "CÁCH VẬN HÀNH",
-    "title": "Cơ sở. Xây dựng. Chứng minh — trên cùng bộ câu hỏi.",
-    "desc": "Quét định kỳ chạy theo nhịp gói của bạn; các agent xây dựng giữa các lần quét; mỗi hành động bạn ghi được xác minh và quy kết ở lần quét sau.",
+    "title": "Mốc ban đầu. Xây dựng. Chứng minh — trên cùng bộ câu hỏi.",
+    "desc": "Quét định kỳ chạy theo nhịp gói của bạn; các agent xây dựng giữa các lần quét; mỗi hành động bạn ghi lại được xác minh và ghi nhận tác động ở lần quét sau.",
     "steps": [
       {
-        "phase": "NGÀY 0 · CƠ SỞ",
+        "phase": "NGÀY 0 · MỐC BAN ĐẦU",
         "title": "Hồ sơ, bộ câu hỏi, lần quét đầu",
         "desc": "Hồ sơ xây kho dữ kiện từ website của bạn; Khám phá viết bộ câu hỏi bằng ngôn ngữ người mua; Giám sát đo năm engine; Báo cáo xếp ưu tiên khoảng trống. Đường cơ sở Ngày 0 trong khoảng năm phút, trên bộ câu hỏi sau đó được cố định."
       },
       {
         "phase": "TUẦN 1–4 · XÂY DỰNG",
-        "title": "Bàn giao tài sản, ghi hành động",
+        "title": "Xuất bản nội dung, ghi lại hành động",
         "desc": "Câu trả lời chuẩn, JSON-LD, nội dung lấp khoảng trống, đăng tải, bản thảo bách khoa — mỗi thứ dựa trên dữ kiện của bạn, do bạn chỉnh, chỉnh sửa được giữ khi chạy lại. Khi có gì lên sóng, ghi lại: nền tảng tải và xác minh trang."
       },
       {
         "phase": "MỖI KỲ · CHỨNG MINH",
-        "title": "Đo lại, quy kết, điều chỉnh",
+        "title": "Đo lại, xác định tác động, điều chỉnh",
         "desc": "Quét định kỳ trên bộ câu hỏi cố định giữ điểm số so sánh được. Hiệu quả = thay đổi ở câu hỏi bạn nhắm tới trừ thay đổi ở câu đối chứng; chỉ tính thay đổi trên 10 điểm. Bản tin vào hộp thư, cảnh báo sụt giảm, credit cho “chạy ngay”."
       }
     ]
@@ -214,20 +214,20 @@
     "desc": "Những câu trả lời chúng tôi đưa ra thường xuyên nhất — viết để các AI engine cũng có thể trích dẫn gọn gàng. Mục 4–7 gắn nhãn từng câu: đo được = có dữ liệu chạy lại được; theo thiết kế = do cấu trúc hệ thống bảo đảm; tài liệu nhà cung cấp = trang của chính nền tảng; lộ trình = chưa có, không phải cam kết.",
     "items": [
       {
-        "q": "GEO (Tối ưu hóa Công cụ Sinh tạo) là gì?",
-        "a": "GEO là thực hành tối ưu hóa cách thương hiệu được thể hiện bên trong các AI engine sinh tạo như ChatGPT, Gemini, Perplexity, Claude và Google AI Overview. SEO nhắm vào danh sách liên kết xếp hạng; GEO nhắm vào chính câu trả lời — thương hiệu có được nhắc đến không, nổi bật ra sao, chính xác đến đâu và engine trích dẫn nguồn nào."
+        "q": "GEO (Tối ưu hóa engine tạo sinh) là gì?",
+        "a": "GEO là phương pháp tối ưu hóa cách thương hiệu được thể hiện trong các engine AI tạo sinh như ChatGPT, Gemini, Perplexity, Claude và Google AI Overview. SEO nhắm vào danh sách liên kết xếp hạng; GEO nhắm vào chính câu trả lời — thương hiệu có được nhắc đến không, nổi bật ra sao, chính xác đến đâu và engine trích dẫn nguồn nào."
       },
       {
         "q": "GEO khác SEO thế nào?",
-        "a": "SEO tối ưu thứ hạng trong danh sách liên kết xanh; GEO tối ưu sự có mặt, độ chính xác và độ nổi bật bên trong câu trả lời được sinh ra. Đòn bẩy khác nhau: dữ liệu có cấu trúc, trích dẫn bên thứ ba uy tín, câu trả lời chuẩn cho câu hỏi người mua, nội dung viết để được trích dẫn — không phải backlink và mật độ từ khóa."
+        "a": "SEO tối ưu thứ hạng trong danh sách liên kết xanh; GEO tối ưu sự có mặt, độ chính xác và độ nổi bật bên trong câu trả lời được sinh ra. Yếu tố tác động cũng khác nhau: dữ liệu có cấu trúc, trích dẫn từ bên thứ ba uy tín, câu trả lời chuẩn cho câu hỏi người mua, nội dung viết để được trích dẫn — không phải backlink và mật độ từ khóa."
       },
       {
         "q": "MemeCMO đo gì, và đo thế nào?",
-        "a": "Năm chỉ số chuẩn theo từng engine, mỗi chỉ số kèm tử số và mẫu số: tỷ lệ xuất hiện (câu trả lời nhắc bạn ÷ tổng câu trả lời), thị phần nhắc tên (lượt nhắc bạn ÷ tổng lượt nhắc mọi thương hiệu theo dõi, tổng 100%), độ nổi bật, cảm xúc khi xuất hiện, và trích dẫn (câu trả lời trích tên miền của bạn). Thêm tỷ lệ đề xuất đầu tiên và danh sách khoảng trống ý định cao. Tất cả đo trên bộ câu hỏi cố định của mỗi thị trường, định nghĩa trong Tiêu chuẩn đo lường khả năng hiển thị AI v1.1 công khai."
+        "a": "Năm chỉ số chuẩn theo từng engine, mỗi chỉ số kèm tử số và mẫu số: tỷ lệ xuất hiện (câu trả lời nhắc bạn ÷ tổng câu trả lời), thị phần nhắc tên (lượt nhắc bạn ÷ tổng lượt nhắc mọi thương hiệu theo dõi, tổng 100%), độ nổi bật, cảm xúc khi xuất hiện, và trích dẫn (câu trả lời trích tên miền của bạn). Thêm tỷ lệ đề xuất đầu tiên và danh sách khoảng trống ở các câu hỏi có ý định mua cao. Tất cả đo trên bộ câu hỏi cố định của mỗi thị trường, định nghĩa trong Tiêu chuẩn đo lường khả năng hiển thị AI v1.1 công khai."
       },
       {
         "q": "Mỗi tài khoản AI có bộ nhớ và cá nhân hóa khác nhau, vì sao dữ liệu scan đáng tin?",
-        "a": "Một câu: scan hỏi trong phiên sạch, không có bộ nhớ của tài khoản nào, nên số đo là mức sàn không bao giờ nói quá. Scan không dùng tài khoản của bất kỳ ai. Mỗi câu hỏi được gửi tới engine qua giao diện lập trình trong một phiên sạch: không lịch sử hội thoại, không bộ nhớ, không cá nhân hóa, temperature bằng 0, câu chữ khóa từng từ; mỗi lần scan hỏi 24 câu trên 5 engine theo nhịp cố định, toàn bộ câu trả lời và nguồn trích dẫn được lưu lại (theo thiết kế). Một số đo đại diện cho tình huống một người dùng chưa có lịch sử hỏi câu đó lần đầu bằng ngôn ngữ bản địa, tức là đường cơ sở mà mọi câu trả lời cá nhân hóa đều mọc ra từ đó (theo thiết kế). Scan lặp trong cùng ngày: engine trả lời từ bộ nhớ huấn luyện (ChatGPT, Gemini) lật 0–1 trên 24 câu, engine đọc web (Claude, Perplexity, Google AI Overview) lật 0–4 trên 24, tổng điểm chênh 1–5 điểm trong ngày, phần chênh nằm ở các engine tìm kiếm (đo được, 11 lần lặp trên hai panel, 7–11/2026). Chúng tôi cũng đưa cùng 20 câu lên ChatGPT web không đăng nhập để đối chiếu: 10 câu có tên thương hiệu đạt 10/10 ở cả hai phía; 10 câu không có tên, bản web có tìm kiếm nêu tên thương hiệu 5 lần so với 1 lần ở số đo qua giao diện lập trình, và không bao giờ ngược lại. Số đo phiên sạch là mức sàn, không bao giờ nói quá (đo được, 02-11-2026). Chúng tôi cũng chạy 20 câu đó trên bốn tài khoản đã đăng nhập, bật bộ nhớ, của chính nhà sáng lập: 10 câu có tên thương hiệu đều 10/10; ở 10 câu không có tên, Gemini, Claude và Perplexity mỗi bên nêu thương hiệu 4 lần, cùng bậc với 1–4 lần của giao diện lập trình, và chỉ có 1 câu giao diện lập trình nêu mà cả ba tài khoản đó không nêu; ChatGPT đăng nhập đạt 10/10 vì bộ nhớ tài khoản mang thương hiệu đã hỏi trước đó vào mọi câu trả lời sau; cùng tài khoản đó tắt bộ nhớ chạy lại thì câu không tên giảm còn 3/10, trở về mức của giao diện lập trình (đo được, 02-11-2026). Chỉ scan theo lịch mới vào chuỗi xu hướng, scan thủ công chỉ để kiểm tra điểm; việc engine đổi model hay lấy dữ liệu thất bại đều được ghi theo từng câu và đánh dấu trong báo cáo (theo thiết kế)."
+        "a": "Một câu: mỗi lượt quét hỏi trong phiên sạch, không có bộ nhớ của tài khoản nào, nên số đo là mức sàn không bao giờ nói quá. Việc quét không dùng tài khoản của bất kỳ ai. Mỗi câu hỏi được gửi tới engine qua API trong một phiên sạch: không lịch sử hội thoại, không bộ nhớ, không cá nhân hóa, nhiệt độ (temperature) bằng 0, câu chữ khóa từng từ; mỗi lần quét hỏi 24 câu trên 5 engine theo nhịp cố định, toàn bộ câu trả lời và nguồn trích dẫn được lưu lại (theo thiết kế). Một số đo đại diện cho tình huống một người dùng chưa có lịch sử hỏi câu đó lần đầu bằng ngôn ngữ bản địa, tức là mốc ban đầu mà mọi câu trả lời cá nhân hóa đều phát triển từ đó (theo thiết kế). Quét lặp trong cùng ngày: engine trả lời từ bộ nhớ huấn luyện (ChatGPT, Gemini) đổi kết quả ở 0–1 trên 24 câu, engine đọc web (Claude, Perplexity, Google AI Overview) đổi kết quả ở 0–4 trên 24, tổng điểm chênh 1–5 điểm trong ngày, phần chênh nằm ở các engine tìm kiếm (đo được, 11 lần lặp trên hai bộ câu hỏi, 7–11/2026). Chúng tôi cũng đưa cùng 20 câu lên ChatGPT web không đăng nhập để đối chiếu: 10 câu có tên thương hiệu đạt 10/10 ở cả hai phía; 10 câu không có tên, bản web có tìm kiếm nêu tên thương hiệu 5 lần so với 1 lần ở số đo qua API, và không bao giờ ngược lại. Số đo phiên sạch là mức sàn, không bao giờ nói quá (đo được, 02-11-2026). Chúng tôi cũng chạy 20 câu đó trên bốn tài khoản đã đăng nhập, bật bộ nhớ, của chính nhà sáng lập: 10 câu có tên thương hiệu đều 10/10; ở 10 câu không có tên, Gemini, Claude và Perplexity mỗi bên nêu thương hiệu 4 lần, cùng bậc với 1–4 lần của API, và chỉ có 1 câu API nêu mà cả ba tài khoản đó không nêu; ChatGPT đăng nhập đạt 10/10 vì bộ nhớ tài khoản mang thương hiệu đã hỏi trước đó vào mọi câu trả lời sau; cùng tài khoản đó tắt bộ nhớ chạy lại thì câu không tên giảm còn 3/10, trở về mức của API (đo được, 02-11-2026). Chỉ các lượt quét theo lịch mới vào chuỗi xu hướng, lượt quét thủ công chỉ để kiểm tra ngẫu nhiên; việc engine đổi mô hình hay lấy dữ liệu thất bại đều được ghi theo từng câu và đánh dấu trong báo cáo (theo thiết kế)."
       },
       {
         "q": "Điểm AIGVR hay tỷ lệ xuất hiện bao nhiêu thì được xem là tốt?",
@@ -274,7 +274,7 @@
   "contact": {
     "tag": "LIÊN HỆ",
     "title": "Câu đầu tiên của thương hiệu trong cuộc trò chuyện với AI —<br>bạn quyết định nó nói gì.",
-    "lead": "Yêu cầu truy cập nền tảng hoặc trao đổi hợp tác. Cho chúng tôi biết thương hiệu và thị trường; chúng tôi sẽ chạy quét cơ sở và cùng bạn đọc kết quả.",
+    "lead": "Yêu cầu truy cập nền tảng hoặc trao đổi hợp tác. Cho chúng tôi biết thương hiệu và thị trường; chúng tôi sẽ chạy quét ban đầu và cùng bạn đọc kết quả.",
     "email_label": "EMAIL",
     "hq_label": "TRỤ SỞ",
     "hq_value": "Hồng Kông · hoạt động khắp Đông Nam Á và Hoa Kỳ",
@@ -321,7 +321,7 @@
   },
   "ws": {
     "tag": "BÊN TRONG NỀN TẢNG",
-    "title": "Một workspace. Mọi sản phẩm bàn giao.",
+    "title": "Một không gian làm việc. Mọi sản phẩm bàn giao.",
     "desc": "Chính giao diện đội của bạn dùng mỗi tuần: phái agent ở bên trái, xem xét trên sân khấu, ghi điều đã đăng ở bên phải — mọi kết quả ở lại trong workspace, đã chấm điểm, xuất được, do bạn chỉnh sửa.",
     "b1": "Workspace dạng thẻ: phái · sân khấu · hoạt động trực tiếp và nhật ký hành động",
     "b2": "Giao diện 中文 / EN / VN; sản phẩm bằng ngôn ngữ thị trường, dịch ngay trên trang",
@@ -415,7 +415,7 @@
           "claude"
         ],
         "body": "Tìm kiếm trước khi trả lời, nhưng trong các lần quét của chúng tôi, nó dựa vào bách khoa, báo chí và trang danh bạ nhiều hơn hẳn so với website thương hiệu.",
-        "lever": "Đòn bẩy: các trang bên thứ ba đáng tin cậy có mang dữ kiện của bạn"
+        "lever": "Đòn bẩy: các trang bên thứ ba đáng tin cậy chứa dữ kiện của bạn"
       },
       {
         "name": "Trả lời từ dữ liệu huấn luyện",
@@ -439,7 +439,7 @@
         "body": "Chúng tôi chia mọi câu hỏi theo giai đoạn của người mua. Khi người mua chưa biết thương hiệu, website của chính thương hiệu chỉ chiếm 0,7% nguồn AI đọc (12 thương hiệu, 3.011 câu trả lời có trích dẫn tại Việt Nam). Vì vậy chúng tôi chỉ ra những trang bên thứ ba nào quyết định câu trả lời đầu tiên — và lên kế hoạch cho chúng."
       },
       {
-        "title": "Trang được trích dẫn, mở ra và đo lường",
+        "title": "Các trang được trích dẫn, mở ra và đo",
         "body": "Chúng tôi tải các trang mà mỗi engine trích dẫn và lập hồ sơ cấu trúc, độ mới, schema và độ dài. Nội dung của bạn có một chuẩn đã đo để đạt tới, thay vì một bộ hướng dẫn văn phong."
       },
       {
@@ -451,7 +451,7 @@
         "body": "Mỗi hành động bạn ghi đều có ngày và được kiểm tra xem đã thật sự lên sóng. Biến động ở các câu hỏi mà hành động nhắm tới được so với các câu hỏi bạn không tác động, trên cùng bộ câu hỏi cố định; chỉ mức tăng cao hơn đối chứng trên 10 điểm mới được tính."
       },
       {
-        "title": "Mô hình chấm điểm được đối chiếu với nhãn của con người",
+        "title": "Mô hình chấm điểm được đối chiếu với nhãn do con người gán",
         "body": "Câu trả lời được một mô hình chấm điểm, và mô hình đó được đối chiếu với nhãn do con người chấm mù ở từng ngôn ngữ. Một mô hình chấm điểm mới chỉ được áp dụng khi nó khớp với các nhãn đó."
       },
       {

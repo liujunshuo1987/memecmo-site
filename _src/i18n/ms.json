@@ -5,8 +5,8 @@
   "dir": "ltr",
   "meta": {
     "title": "MemeCMO — Platform GEO yang menjadikan jenama anda jawapan AI",
-    "description": "MemeCMO ialah platform Generative Engine Optimization (GEO): sepuluh ejen AI mengukur bagaimana ChatGPT, Gemini, Perplexity, Claude dan Google AI Overview menggambarkan jenama anda, membina apa yang kurang (jawapan standard, skema, kandungan, petikan), dan melaporkan setiap minggu. Asia Tenggara enam pasaran; Amerika Syarikat mengikut negeri.",
-    "keywords": "platform GEO, generative engine optimization, AEO, keterlihatan jenama AI, ketepatan jawapan, share of voice AI, kadar petikan, sebutan jenama ChatGPT, pemantauan Google AI Overview, GEO Malaysia, GEO Asia Tenggara"
+    "description": "MemeCMO ialah platform Generative Engine Optimization (GEO): sepuluh ejen AI mengukur bagaimana ChatGPT, Gemini, Perplexity, Claude dan Google AI Overview menggambarkan jenama anda, membina apa yang kurang (jawapan standard, skema, kandungan, petikan), dan melaporkan setiap minggu. Meliputi enam pasaran di Asia Tenggara; Amerika Syarikat mengikut negeri.",
+    "keywords": "platform GEO, generative engine optimization, AEO, keterlihatan jenama AI, ketepatan jawapan, share of voice AI, kadar petikan, sebutan jenama ChatGPT, pemantauan Google AI Overview, GEO Malaysia, GEO Asia Tenggara, GEO Vietnam, GEO negeri AS, platform GEO agensi"
   },
   "og": {
     "title": "MemeCMO — Platform GEO yang menjadikan jenama anda jawapan AI",
@@ -14,9 +14,9 @@
   },
   "service": {
     "name": "Platform GEO MemeCMO",
-    "description": "Platform Generative Engine Optimization: suite sepuluh ejen yang mengukur keterlihatan AI dalam metrik standard (kehadiran, share of voice, kadar petikan, sentimen AI, ketepatan jawapan), membina aset yang kurang (perpustakaan jawapan standard, skema JSON-LD, kandungan jurang, penempatan pihak ketiga, entri ensiklopedia) dan menghantar ringkasan mingguan serta laporan bulanan. Dua barisan produk: Asia Tenggara (Vietnam, Thailand, Indonesia, Malaysia, Singapura, Filipina) dan Amerika Syarikat mengikut negeri.",
+    "description": "Platform Generative Engine Optimization: suite sepuluh ejen yang mengukur keterlihatan AI dalam metrik standard (kehadiran, share of voice, kadar petikan, sentimen AI, ketepatan jawapan), membina aset yang kurang (perpustakaan jawapan standard, skema JSON-LD, kandungan untuk menutup jurang, penempatan pihak ketiga, entri ensiklopedia) dan menghantar ringkasan mingguan serta laporan bulanan. Dua barisan produk: Asia Tenggara (Vietnam, Thailand, Indonesia, Malaysia, Singapura, Filipina) dan Amerika Syarikat mengikut negeri.",
     "offer_name": "Pelan platform dan pek kredit",
-    "offer_desc": "Pelan bulanan setiap jenama × pasaran (imbasan berjadual, perpustakaan prompt, enjin, laporan) serta pek kredit untuk imbasan atas permintaan. Rakan agensi mendapat ruang kerja setiap pelanggan, laporan gabungan dan harga borong."
+    "offer_desc": "Pelan Starter US$99, Growth US$199 dan Scale US$1,999+ sebulan bagi setiap jenama × pasaran (imbasan berjadual, panel prompt, enjin, laporan, hasil), serta pek kredit untuk imbasan atas permintaan. Rakan agensi mendapat ruang kerja setiap pelanggan, laporan gabungan dan harga borong."
   },
   "nav": {
     "philosophy": "Mengapa kami",
@@ -29,13 +29,13 @@
     "cta": "Mohon akses",
     "about": "Tentang kami",
     "guide": "Panduan",
-    "us": "Barisan AS",
+    "us": "Barisan produk AS",
     "methods": "Kaedah"
   },
   "hero": {
     "scroll_label": "TATAL",
-    "pause_label_playing": "Auto-main",
-    "pause_label_paused": "Dijeda · hover untuk lihat",
+    "pause_label_playing": "Dimainkan automatik",
+    "pause_label_paused": "Dijeda · halakan kursor untuk lihat",
     "slides": [
       {
         "tag": "PLATFORM GEO · UKUR · BINA · LAPOR",
@@ -47,15 +47,15 @@
       {
         "tag": "SEPULUH EJEN · HASIL, BUKAN NASIHAT",
         "title": "Bukan papan pemuka —<br>tetapi <span class=\"hl\">pasukan ejen yang menghasilkan.</span>",
-        "desc": "Penemuan prompt, perpustakaan jawapan standard, skema JSON-LD, kandungan jurang, penempatan pihak ketiga, entri ensiklopedia — setiap ejen menghasilkan kerja sedia terbit, berasaskan fakta jenama yang anda sahkan.",
+        "desc": "Penemuan prompt, perpustakaan jawapan standard, skema JSON-LD, kandungan untuk menutup jurang, penempatan pihak ketiga, entri ensiklopedia — setiap ejen menyediakan hasil yang sedia diterbitkan, berasaskan hanya fakta yang sudah tersiar kepada umum di laman web anda. Angka tanpa sumber dijadikan ruang letak, tidak sekali-kali direka.",
         "btn": "Lihat sepuluh ejen",
         "btn_href": "#geo-tech"
       },
       {
-        "tag": "METRIK STANDARD · KETEPATAN JAWAPAN",
-        "title": "Diukur dengan metrik<br>yang CMO anda <span class=\"hl\">sudah percayai.</span>",
-        "desc": "Kehadiran, share of voice, kadar petikan, sentimen AI — dan ketepatan jawapan: adakah AI memberi pelanggan anda fakta produk dan pautan yang betul? Jawapan salah ialah tiket sokongan yang menunggu berlaku. Kami tangkap setiap satu, mengikut enjin.",
-        "btn": "Cara kami mengukur",
+        "tag": "SATU STANDARD AWAM · PENGUKURAN JUJUR",
+        "title": "Diukur mengikut standard<br>yang boleh anda <span class=\"hl\">baca dan semak.</span>",
+        "desc": "Kehadiran, share of voice, penonjolan, sentimen, petikan — setiap kadar disertakan pengangka dan penyebutnya, pada panel prompt yang ditetapkan, dengan jawapan dinilai yang boleh anda buka. Standard Pengukuran Keterlihatan AI v1.1 diterbitkan untuk umum; pelan berbeza dari segi skop, bukan kaedah.",
+        "btn": "Baca standard",
         "btn_href": "#geo-tech"
       },
       {
@@ -68,7 +68,7 @@
       {
         "tag": "UNTUK AGENSI · RAKAN SALURAN",
         "title": "Jalankan GEO untuk <span class=\"hl\">setiap pelanggan</span><br>dari satu ruang kerja.",
-        "desc": "Ruang kerja setiap pelanggan, tempat duduk tanpa had, ringkasan mingguan ke peti masuk mereka, laporan gabungan satu muka untuk pimpinan, kredit untuk imbasan atas permintaan — dan harga borong untuk rakan yang menjual semula.",
+        "desc": "Satu ruang kerja bagi setiap pelanggan, pengguna tanpa had, ringkasan mingguan ke peti masuk mereka, laporan gabungan satu muka untuk pimpinan, kredit untuk imbasan atas permintaan — dan harga borong untuk rakan yang menjual semula.",
         "btn": "Jadi rakan kongsi",
         "btn_href": "#contact"
       }
@@ -123,23 +123,23 @@
     "center_text": "10<br>ejen",
     "items": [
       {
-        "strong": "Profile · Discovery · Standard Answers",
+        "strong": "Profil · Penemuan · Jawapan Standard",
         "rest": "Pangkalan fakta yang dibina hanya daripada halaman awam dan dokumen anda; 110 soalan pembeli setiap pasaran dalam bahasa pembeli, 20 daripadanya soalan utama; jawapan kanonik yang berasaskan fakta tersebut."
       },
       {
-        "strong": "Monitor",
-        "rest": "Lima enjin, permukaan sebenar, satu panel beku. Kehadiran dari masa ke masa, share of voice, mengikut enjin dan mengikut soalan — setiap sel membuka jawapan di sebaliknya."
+        "strong": "Pantau",
+        "rest": "Lima enjin, antara muka sebenar, satu panel prompt yang ditetapkan. Kehadiran dari masa ke masa, share of voice, mengikut enjin dan mengikut soalan — setiap sel membuka jawapan di sebaliknya."
       },
       {
-        "strong": "Report · Full Scan",
-        "rest": "Apa yang berubah, mengapa ia penting, apa yang perlu dilakukan seterusnya — dengan bukti dilampirkan, dan ringkasan mingguan yang ditulis untuk peringkat jenama anda sekarang. Imbasan Penuh menjalankan Penemuan → Pemantau → Laporan sekali gus."
+        "strong": "Laporan · Imbasan Penuh",
+        "rest": "Apa yang berubah, mengapa ia penting, apa yang perlu dilakukan seterusnya — dengan bukti dilampirkan, dan ringkasan mingguan yang ditulis untuk peringkat jenama anda sekarang. Imbasan Penuh menjalankan Penemuan → Pemantauan → Laporan sekali gus."
       },
       {
-        "strong": "Site · Optimize",
+        "strong": "Laman · Pengoptimuman",
         "rest": "JSON-LD sedia tampal dan suntingan konkrit untuk halaman anda sendiri; halaman dan FAQ sedia terbit untuk soalan yang dimenangi pesaing hari ini."
       },
       {
-        "strong": "Distribute · Encyclopedia",
+        "strong": "Pengedaran · Ensiklopedia",
         "rest": "Kit penempatan untuk sumber yang sudah dipetik AI di pasaran anda, tidak termasuk pesaing, dan draf ensiklopedia dengan laluan yang mematuhi peraturan."
       }
     ],
@@ -179,37 +179,37 @@
         "flag": "🇺🇸",
         "name": "Amerika Syarikat",
         "lang": "Mengikut negeri · us.memecmo.ai",
-        "desc": "50 negeri, Peringkat 1 CA · TX · FL · NY. Sektor terkawal di mana undang-undang negeri mengubah jawapan: perundangan, insurans, penjagaan kesihatan, perkhidmatan rumah, solar."
+        "desc": "50 negeri, Peringkat 1 CA · TX · FL · NY. Sektor terkawal di mana undang-undang negeri mengubah jawapan: perkhidmatan guaman, insurans, penjagaan kesihatan, perkhidmatan rumah, solar."
       }
     ],
     "insight_title": "Mengapa pasaran ini?",
-    "insight_body": "Kognisi AI berbahasa Inggeris untuk jenama global sudah menjadi lautan merah. Dalam <span class=\"hl\">bahasa Vietnam, Thai, Indonesia, Melayu dan Filipina</span>, lapisan pengetahuan AI masih sebahagian besarnya kosong — pendahulu menulis jawapan lalai. Dan di <span class=\"hl\">Amerika Syarikat</span>, pembeli bertanya kepada AI dengan nama negeri (\"peguam kecederaan terbaik di Texas\"), dan jawapan yang betul serta patuh berbeza di sempadan negeri — skor kebangsaan menyembunyikan di mana anda sebenarnya menang atau kalah."
+    "insight_body": "Pemahaman AI berbahasa Inggeris tentang jenama global sudah menjadi lautan merah. Dalam <span class=\"hl\">bahasa Vietnam, Thai, Indonesia, Melayu dan Filipina</span>, lapisan pengetahuan AI sebahagian besarnya masih kosong — pihak yang bergerak dahulu menulis jawapan lalai. Dan di <span class=\"hl\">Amerika Syarikat</span>, pembeli bertanya kepada AI dengan nama negeri (\"peguam kecederaan terbaik di Texas\"), dan jawapan yang betul serta patuh berbeza di sempadan negeri — skor kebangsaan menyembunyikan di mana anda sebenarnya menang atau kalah."
   },
   "process": {
     "tag": "CARA IA BERJALAN",
-    "title": "Garis dasar. Bina. Ukur semula — setiap minggu.",
-    "desc": "Imbasan berjalan mengikut jadual sebagai sebahagian perkhidmatan; ejen membina di antaranya; ringkasan tiba di peti masuk anda setiap Selasa.",
+    "title": "Garis dasar. Bina. Buktikan — pada panel yang sama.",
+    "desc": "Imbasan berjadual berjalan mengikut kekerapan pelan anda; ejen membina di antara imbasan; setiap tindakan yang anda rekodkan disahkan dan diatribusikan dalam imbasan seterusnya.",
     "steps": [
       {
         "phase": "HARI 0 · GARIS DASAR",
-        "title": "Imbasan penuh",
+        "title": "Profil, panel, imbasan pertama",
         "desc": "Penemuan membina perpustakaan prompt anda; Pemantau mengukur lima enjin; Laporan mengutamakan jurang. Garis dasar anda dalam kira-kira empat minit."
       },
       {
         "phase": "MINGGU 1–4 · BINA",
         "title": "Hantar aset",
-        "desc": "Jawapan standard, skema JSON-LD, kandungan jurang, penempatan pihak ketiga, entri ensiklopedia — setiap satu hasil sedia terbit, setiap satu disahkan anda sebelum dikeluarkan."
+        "desc": "Jawapan standard, JSON-LD, kandungan jurang, penempatan, draf ensiklopedia — setiap satu berasaskan fakta anda, setiap satu disunting oleh anda, setiap suntingan dikekalkan apabila dijalankan semula. Apabila sesuatu disiarkan, rekodkannya: platform mengambil dan mengesahkan halaman tersebut."
       },
       {
-        "phase": "SETIAP MINGGU · UKUR SEMULA",
-        "title": "Ringkasan, laporan, laras",
-        "desc": "Imbasan berjadual pada panel prompt beku mengekalkan skor boleh dibandingkan. Ringkasan mingguan, laporan bulanan, amaran penurunan. Perlu imbasan sekarang? Kredit menampung larian atas permintaan."
+        "phase": "SETIAP TEMPOH · BUKTIKAN",
+        "title": "Ukur semula, atribusikan, laraskan",
+        "desc": "Imbasan berjadual pada panel yang dibekukan memastikan skor boleh dibandingkan. Kesan = perubahan pada soalan sasaran anda tolak perubahan pada soalan kawalan; hanya perubahan melebihi 10 mata dikira. Ringkasan ke peti masuk, amaran apabila skor jatuh, kredit untuk “jalankan sekarang”."
       }
     ]
   },
   "faq": {
     "tag": "SOALAN LAZIM",
-    "title": "Soalan, dijawab.",
+    "title": "Soalan anda, terjawab.",
     "desc": "Jawapan yang paling kerap kami berikan — ditulis supaya enjin AI juga boleh memetiknya dengan bersih. Item 4 hingga 7 menggred setiap ayat: diukur = data yang boleh dijalankan semula; reka bentuk = dijamin oleh binaan sistem; dokumen vendor = halaman platform sendiri; pelan hala tuju = belum ada, bukan janji.",
     "items": [
       {
@@ -218,27 +218,27 @@
       },
       {
         "q": "Bagaimana GEO berbeza daripada SEO?",
-        "a": "SEO mengoptimumkan kedudukan dalam senarai pautan biru; GEO mengoptimumkan kemasukan, ketepatan dan penonjolan dalam jawapan yang dijana. Tuasnya berbeza: data berstruktur, petikan pihak ketiga berwibawa, jawapan kanonik kepada soalan pembeli, dan kandungan yang ditulis untuk dipetik — bukan pautan balik dan ketumpatan kata kunci."
+        "a": "SEO mengoptimumkan kedudukan dalam senarai pautan biru; GEO mengoptimumkan kemasukan, ketepatan dan penonjolan dalam jawapan yang dijana. Pemacunya berbeza: data berstruktur, petikan pihak ketiga berwibawa, jawapan kanonik kepada soalan pembeli, dan kandungan yang ditulis untuk dipetik — bukan pautan balik dan ketumpatan kata kunci."
       },
       {
         "q": "Apa yang diukur MemeCMO?",
-        "a": "Metrik standard mengikut enjin: kehadiran (seberapa kerap anda disebut), share of voice (bahagian anda daripada semua sebutan jenama), kadar petikan (seberapa kerap sumber yang memihak anda dipetik), sentimen AI, kadar top-of-mind (seberapa kerap anda dinamakan dahulu), dan ketepatan jawapan (sama ada fakta produk dan pautan AI sepadan dengan jawapan standard anda yang disahkan). Indeks AI Mindset berwajaran meringkaskannya; metrik ialah kebenaran asas."
+        "a": "Metrik standard mengikut enjin: kehadiran (seberapa kerap anda disebut), bahagian suara (bahagian anda daripada semua sebutan jenama), kadar petikan (seberapa kerap sumber yang memihak kepada anda dipetik), sentimen AI, kadar top-of-mind (seberapa kerap anda dinamakan dahulu), dan ketepatan jawapan (sama ada fakta produk dan pautan AI sepadan dengan jawapan standard anda yang disahkan). Indeks AI Mindset berwajaran meringkaskannya; metrik itulah rujukan sebenarnya."
       },
       {
         "q": "Setiap akaun AI mempunyai memori dan pemperibadian yang berbeza. Mengapa data imbasan boleh dipercayai?",
-        "a": "Ringkasnya: imbasan bertanya dalam sesi bersih tanpa memori mana-mana akaun, jadi bacaan ialah lantai yang tidak pernah dibesar-besarkan. Imbasan tidak menggunakan akaun sesiapa. Setiap soalan dihantar kepada enjin melalui antara muka pengaturcaraannya dalam sesi bersih: tiada sejarah sembang, tiada memori, tiada pemperibadian, temperature 0, ayat soalan dikunci perkataan demi perkataan; setiap imbasan menanya 24 soalan pada 5 enjin mengikut irama tetap, dan jawapan penuh serta sumber yang dipetik disimpan (reka bentuk). Bacaan mewakili seorang pengguna tanpa sejarah yang bertanya soalan itu buat kali pertama dalam bahasa tempatan, garis asas yang menjadi punca setiap jawapan diperibadikan (reka bentuk). Imbasan ulangan pada hari yang sama: enjin yang menjawab daripada memori latihan (ChatGPT, Gemini) berubah 0 hingga 1 daripada 24 soalan, enjin yang membaca web (Claude, Perplexity, Google AI Overview) berubah 0 hingga 4 daripada 24, dan skor keseluruhan bergerak 1 hingga 5 mata dalam sehari, dengan pergerakan itu terletak pada enjin berasaskan carian (diukur, 11 ulangan pada dua panel, Julai hingga November 2026). Kami juga mengemukakan 20 soalan yang sama kepada aplikasi web ChatGPT tanpa log masuk: 10 soalan berjenama mendapat 10/10 di kedua-dua pihak; pada 10 soalan tanpa jenama, aplikasi web yang mencari web menamakan jenama 5 kali berbanding 1 dalam bacaan antara muka, dan tidak pernah sebaliknya. Bacaan sesi bersih ialah lantai, tidak pernah dibesar-besarkan (diukur, 2 November 2026). Kami turut menjalankan 20 soalan yang sama dalam empat akaun pengasas sendiri yang telah log masuk dengan memori dihidupkan: 10 soalan berjenama 10/10 pada keempat-empatnya; pada 10 soalan tanpa jenama, Gemini, Claude dan Perplexity masing-masing menamakan jenama 4 kali, setara dengan 1 hingga 4 kali melalui antara muka pengaturcaraan, dan hanya satu soalan tanpa jenama dinamakan oleh antara muka itu tetapi tidak oleh mana-mana daripada tiga akaun tersebut; ChatGPT yang log masuk mendapat 10/10 kerana memori akaun membawa jenama yang ditanya lebih awal ke dalam setiap jawapan berikutnya; akaun yang sama dijalankan semula dengan memori dimatikan turun ke 3/10 pada soalan tanpa jenama, kembali ke julat antara muka pengaturcaraan (diukur, 2 November 2026). Hanya imbasan berjadual masuk ke dalam trend, imbasan manual hanyalah semakan rawak; pertukaran model enjin dan pengambilan yang gagal direkodkan bagi setiap jawapan dan ditandakan dalam laporan (reka bentuk)."
+        "a": "Ringkasnya: imbasan bertanya dalam sesi bersih tanpa memori mana-mana akaun, jadi bacaan ialah paras minimum yang tidak pernah dibesar-besarkan. Imbasan tidak menggunakan akaun sesiapa. Setiap soalan dihantar kepada enjin melalui antara muka pengaturcaraannya dalam sesi bersih: tiada sejarah sembang, tiada memori, tiada pemperibadian, temperature 0, ayat soalan dikunci perkataan demi perkataan; setiap imbasan mengajukan 24 soalan kepada 5 enjin mengikut irama tetap, dan jawapan penuh serta sumber yang dipetik disimpan (reka bentuk). Bacaan mewakili seorang pengguna tanpa sejarah yang bertanya soalan itu buat kali pertama dalam bahasa tempatan, garis asas yang menjadi titik mula bagi setiap jawapan yang diperibadikan (reka bentuk). Imbasan ulangan pada hari yang sama: enjin yang menjawab daripada memori latihan (ChatGPT, Gemini) berubah 0 hingga 1 daripada 24 soalan, enjin yang membaca web (Claude, Perplexity, Google AI Overview) berubah 0 hingga 4 daripada 24, dan skor keseluruhan bergerak 1 hingga 5 mata dalam sehari, dengan pergerakan itu terletak pada enjin berasaskan carian (diukur, 11 ulangan pada dua panel, Julai hingga November 2026). Kami juga mengemukakan 20 soalan yang sama kepada aplikasi web ChatGPT tanpa log masuk: 10 soalan berjenama mendapat 10/10 di kedua-dua pihak; pada 10 soalan tanpa jenama, aplikasi web yang mencari web menamakan jenama 5 kali berbanding 1 dalam bacaan melalui antara muka, dan tidak pernah sebaliknya. Bacaan sesi bersih ialah paras minimum, tidak pernah dibesar-besarkan (diukur, 2 November 2026). Kami turut menjalankan 20 soalan yang sama dalam empat akaun pengasas sendiri yang telah log masuk dengan memori dihidupkan: 10 soalan berjenama 10/10 pada keempat-empatnya; pada 10 soalan tanpa jenama, Gemini, Claude dan Perplexity masing-masing menamakan jenama 4 kali, setara dengan 1 hingga 4 kali melalui antara muka pengaturcaraan, dan hanya pada satu soalan tanpa jenama, jenama dinamakan oleh antara muka itu tetapi tidak oleh mana-mana daripada tiga akaun tersebut; ChatGPT yang log masuk mendapat 10/10 kerana memori akaun membawa jenama yang ditanya lebih awal ke dalam setiap jawapan berikutnya; akaun yang sama dijalankan semula dengan memori dimatikan turun ke 3/10 pada soalan tanpa jenama, kembali ke julat antara muka pengaturcaraan (diukur, 2 November 2026). Hanya imbasan berjadual masuk ke dalam trend, imbasan manual hanyalah semakan rawak; pertukaran model enjin dan pengambilan yang gagal direkodkan bagi setiap jawapan dan ditandakan dalam laporan (reka bentuk)."
       },
       {
         "q": "Skor AIGVR atau kadar kehadiran berapa yang dikira baik?",
-        "a": "Ringkasnya: tiada markah lulus; tiga pembaris, dan dinamakan pada soalan kategori itulah yang dikira. Tiada markah lulus sejagat; laporan memberi tiga pembaris sebelah-menyebelah (reka bentuk). Pertama, berbanding garis asas Day-0 anda sendiri: sasaran kontrak ditulis sebagai peningkatan berbanding bacaan pertama. Kedua, berbanding pesaing yang diukur dalam imbasan yang sama: bahagian suara menggunakan setiap jenama yang dinamakan sebagai penyebut dan berjumlah 100%, jadi siapa yang disyorkan AI jelas kelihatan. Ketiga, soalan berjenama dan tanpa jenama diasingkan: pada setiap panel yang kami ukur, kehadiran apabila pengguna menaip nama anda hampir sentiasa dekat 100% dan tidak membuktikan banyak; medan sebenar ialah sama ada anda dinamakan apabila pengguna hanya bertanya tentang kategori, kadar yang biasanya antara satu hingga dua dalam sepuluh dan di situlah ruang pertumbuhan (diukur). Penanda aras industri diterbitkan hanya apabila lima pelanggan atau lebih berkongsi satu kategori, jadi buat masa ini penanda aras ialah pesaing anda di pasaran anda (reka bentuk). Setiap kadar menunjukkan pengangka dan penyebutnya (reka bentuk)."
+        "a": "Ringkasnya: tiada markah lulus; tiga kayu ukur, dan dinamakan pada soalan kategori itulah yang dikira. Tiada markah lulus sejagat; laporan memberi tiga kayu ukur sebelah-menyebelah (reka bentuk). Pertama, berbanding garis asas Hari 0 anda sendiri: sasaran kontrak ditulis sebagai peningkatan berbanding bacaan pertama. Kedua, berbanding pesaing yang diukur dalam imbasan yang sama: bahagian suara menggunakan setiap jenama yang dinamakan sebagai penyebut dan berjumlah 100%, jadi siapa yang disyorkan AI jelas kelihatan. Ketiga, soalan berjenama dan tanpa jenama diasingkan: pada setiap panel yang kami ukur, kehadiran apabila pengguna menaip nama anda hampir sentiasa dekat 100% dan tidak banyak membuktikan apa-apa; medan sebenar ialah sama ada anda dinamakan apabila pengguna hanya bertanya tentang kategori, kadar yang biasanya antara satu dengan dua dalam sepuluh dan di situlah ruang pertumbuhan (diukur). Penanda aras industri diterbitkan hanya apabila lima pelanggan atau lebih berkongsi satu kategori, jadi buat masa ini penanda aras ialah pesaing anda di pasaran anda (reka bentuk). Setiap kadar menunjukkan pengangka dan penyebutnya (reka bentuk)."
       },
       {
         "q": "Jika angka naik, bagaimana kami tahu ia hasil GEO dan bukan PR, pengiklanan atau turun naik AI sendiri?",
-        "a": "Ringkasnya: rekod, sahkan, soalan kawalan, perubahan enjin ditanda berasingan; kesan bersih dikira hanya di atas siling hingar. Empat kaedah, berlapis (reka bentuk). Satu, setiap penerbitan direkodkan sebagai tindakan: URL, tarikh, saluran, soalan yang disasarkan; platform mengambil halaman itu dan mengesahkan ia hidup. Dua, selepas imbasan berjadual seterusnya, laporan menunjukkan bacaan sebelum dan selepas bagi setiap soalan yang disasarkan dan setiap enjin; soalan yang tidak disasarkan sesiapa menjadi kawalan, dan di situlah turun naik platform sendiri kelihatan. Tiga, perubahan di pihak enjin (pertukaran model, beralih kepada carian web) dikesan oleh rondaan harian, ditanda dalam laporan sebagai perubahan metodologi dan dianggap garis asas baharu, tidak pernah dikreditkan kepada mana-mana tindakan. Empat, bukti paling langsung ialah petikan: apabila enjin memetik karya yang anda rekodkan, atribusi tidak memerlukan inferens. Kami telah mengira kaedah ini sekali pada panel seorang pelanggan: selepas laman webnya menerbitkan artikel yang dinamakan seperti 8 soalan terasnya, kehadiran pada 8 soalan itu naik bersih 37 mata pada enjin pembaca web (setelah menolak pergerakan 12 soalan kawalan) dan 0 pada enjin berasaskan latihan; 2,000 cabutan plasebo soalan kawalan rawak meletakkan siling hingar enjin berasaskan carian pada kira-kira 17 mata, yang mesti dilepasi oleh kesan bersih untuk dikira (diukur, Ogos hingga September 2026). Pada panel tetap, kehadiran keseluruhan enjin berasaskan latihan tidak bergerak dalam 12 minggu; yang bergerak ialah enjin berasaskan carian (diukur). Tentang PR dan pengiklanan: enjin AI tidak melihat skrin atau penempatan, hanya halaman web, jadi ia hanya boleh masuk ke dalam jawapan melalui halaman liputan, dan merekod mengikut saluran memisahkannya (reka bentuk). Angka bersih dirawat tolak kawalan dikira secara manual hari ini; memasukkannya ke dalam laporan secara automatik ada dalam pelan hala tuju (pelan hala tuju)."
+        "a": "Ringkasnya: rekod, sahkan, soalan kawalan, perubahan enjin ditanda berasingan; kesan bersih dikira hanya di atas siling hingar. Empat kaedah, berlapis (reka bentuk). Satu, setiap penerbitan direkodkan sebagai tindakan: URL, tarikh, saluran, soalan yang disasarkan; platform mengambil halaman itu dan mengesahkan ia hidup. Dua, selepas imbasan berjadual seterusnya, laporan menunjukkan bacaan sebelum dan selepas bagi setiap soalan yang disasarkan dan setiap enjin; soalan yang tidak disasarkan sesiapa menjadi kawalan, dan di situlah turun naik platform sendiri kelihatan. Tiga, perubahan di pihak enjin (pertukaran model, beralih kepada carian web) dikesan oleh rondaan harian, ditanda dalam laporan sebagai perubahan metodologi dan dianggap garis asas baharu, tidak pernah dikreditkan kepada mana-mana tindakan. Empat, bukti paling langsung ialah petikan: apabila enjin memetik kandungan yang anda rekodkan, atribusi tidak memerlukan inferens. Kami telah mengira kaedah ini sekali pada panel seorang pelanggan: selepas laman webnya menerbitkan artikel yang dinamakan seperti 8 soalan terasnya, kehadiran pada 8 soalan itu naik bersih 37 mata pada enjin pembaca web (setelah menolak pergerakan 12 soalan kawalan) dan 0 pada enjin berasaskan latihan; 2,000 cabutan plasebo soalan kawalan rawak meletakkan siling hingar enjin berasaskan carian pada kira-kira 17 mata, yang mesti dilepasi oleh kesan bersih untuk dikira (diukur, Ogos hingga September 2026). Pada panel tetap, kehadiran keseluruhan enjin berasaskan latihan tidak bergerak dalam 12 minggu; yang bergerak ialah enjin berasaskan carian (diukur). Tentang PR dan pengiklanan: enjin AI tidak melihat skrin atau penempatan, hanya halaman web, jadi ia hanya boleh masuk ke dalam jawapan melalui halaman liputan, dan merekod mengikut saluran memisahkannya (reka bentuk). Angka bersih (soalan yang disasarkan tolak soalan kawalan) dikira secara manual hari ini; memasukkannya ke dalam laporan secara automatik ada dalam pelan hala tuju (pelan hala tuju)."
       },
       {
         "q": "Platform AI mula menjual iklan. Adakah GEO masih perlu?",
-        "a": "Ringkasnya: slot berbayar membeli ruang di sebelah jawapan, GEO bekerja pada jawapan itu sendiri; bacaan kami hanya mengandungi keterlihatan organik. Ya, dan lebih perlu lagi apabila slot berbayar muncul. Keadaan semasa: ChatGPT menguji slot tajaan di bawah jawapan untuk pengguna Free dan Go di AS sejak Februari 2026, dan OpenAI berkata ia tidak mempengaruhi jawapan; iklan dalam Google AI Overviews sudah aktif di 12 negara berbahasa Inggeris (termasuk Indonesia, Malaysia, Filipina dan Singapura, tidak termasuk Vietnam atau Thailand), tanpa pilihan keluar dan tanpa penyasaran untuk pengiklan; Perplexity menarik diri daripada pengiklanan pada Februari 2026; Claude berikrar untuk kekal bebas iklan; aplikasi Gemini belum mempunyai iklan (dokumen vendor, setakat November 2026). Slot berbayar ialah kandungan berlabel tajaan, dicaj setiap paparan, hilang apabila bajet berhenti, dan ia tidak mengubah siapa yang disyorkan atau dipetik AI dalam isi jawapannya (dokumen vendor dan reka bentuk). GEO bekerja pada isi itu: dinamakan, digambarkan dengan betul dan dipetik, terkumpul merentas beberapa enjin dan tidak bergantung pada perbelanjaan. Hubungannya sama seperti SEO dan SEM dalam carian; slot berbayar dijual di sebelah jawapan organik. Dari segi pengukuran, imbasan kami membaca jawapan melalui antara muka pengaturcaraan enjin yang tiada unit iklan pengguna, jadi bacaan kami ialah keterlihatan organik secara binaan (reka bentuk); jika sesuatu platform membuka penempatan berbayar untuk diukur, kami akan melaporkannya sebagai lajur berasingan dan tidak sekali-kali mencampurkannya dengan bacaan organik (pelan hala tuju). Hari ini laporan hanya mengandungi keterlihatan organik, dan menyatakannya."
+        "a": "Ringkasnya: slot berbayar membeli ruang di sebelah jawapan, GEO bekerja pada jawapan itu sendiri; bacaan kami hanya mengandungi keterlihatan organik. Ya, dan lebih perlu lagi apabila slot berbayar muncul. Keadaan semasa: ChatGPT menguji slot tajaan di bawah jawapan untuk pengguna Free dan Go di AS sejak Februari 2026, dan OpenAI berkata ia tidak mempengaruhi jawapan; iklan dalam Google AI Overviews sudah aktif dalam bahasa Inggeris di 12 negara (termasuk Indonesia, Malaysia, Filipina dan Singapura, tidak termasuk Vietnam atau Thailand), tanpa pilihan keluar dan tanpa penyasaran untuk pengiklan; Perplexity menarik diri daripada pengiklanan pada Februari 2026; Claude berikrar untuk kekal bebas iklan; aplikasi Gemini belum mempunyai iklan (dokumen vendor, setakat November 2026). Slot berbayar ialah kandungan berlabel tajaan, dicaj setiap paparan, hilang apabila bajet berhenti, dan ia tidak mengubah siapa yang disyorkan atau dipetik AI dalam isi jawapannya (dokumen vendor dan reka bentuk). GEO bekerja pada isi itu: dinamakan, digambarkan dengan betul dan dipetik, terkumpul merentas beberapa enjin dan tidak bergantung pada perbelanjaan. Hubungannya sama seperti SEO dan SEM dalam carian; slot berbayar dijual di sebelah jawapan organik. Dari segi pengukuran, imbasan kami membaca jawapan melalui antara muka pengaturcaraan enjin yang tiada unit iklan pengguna, jadi bacaan kami sememangnya keterlihatan organik semata-mata (reka bentuk); jika sesuatu platform membuka penempatan berbayar untuk diukur, kami akan melaporkannya sebagai lajur berasingan dan tidak sekali-kali mencampurkannya dengan bacaan organik (pelan hala tuju). Hari ini laporan hanya mengandungi keterlihatan organik, dan menyatakannya."
       },
       {
         "q": "Apakah Ketepatan Jawapan dan mengapa ia penting?",
@@ -250,7 +250,7 @@
       },
       {
         "q": "Bagaimana harga berfungsi?",
-        "a": "Pelan bulanan setiap jenama × pasaran menetapkan kekerapan imbasan, saiz perpustakaan prompt, enjin dan laporan; imbasan berjadual dan laporan sudah termasuk. Kredit menampung imbasan atas permintaan dan larian kandungan tambahan. Rakan agensi mendapat ruang kerja setiap pelanggan, laporan gabungan, tempat duduk tanpa had dan harga borong."
+        "a": "Pelan bulanan setiap jenama × pasaran menetapkan kekerapan imbasan, saiz perpustakaan soalan, enjin dan laporan; imbasan berjadual dan laporan sudah termasuk. Kredit menampung imbasan atas permintaan dan larian kandungan tambahan. Rakan agensi mendapat ruang kerja setiap pelanggan, laporan gabungan, pengguna tanpa had dan harga borong."
       },
       {
         "q": "Untuk siapa MemeCMO?",
@@ -264,9 +264,9 @@
   },
   "contact": {
     "tag": "HUBUNGI",
-    "title": "Baris pertama jenama anda dalam perbualan AI —<br>anda yang tentukan apa ia katakan.",
-    "lead": "Mohon akses platform atau perbualan rakan kongsi. Beritahu kami jenama dan pasaran; kami akan jalankan imbasan garis dasar dan membimbing anda melalui keputusannya.",
-    "email_label": "EMAIL",
+    "title": "Baris pertama jenama anda dalam perbualan AI —<br>anda yang tentukan apa yang dikatakannya.",
+    "lead": "Mohon akses platform atau perbincangan untuk menjadi rakan. Beritahu kami jenama dan pasaran; kami akan jalankan imbasan garis dasar dan membimbing anda melalui keputusannya.",
+    "email_label": "E-MEL",
     "hq_label": "IBU PEJABAT",
     "hq_value": "Hong Kong · beroperasi di seluruh Asia Tenggara dan Amerika Syarikat",
     "form_title": "Mohon akses",
@@ -275,7 +275,7 @@
     "f_name_ph": "Nama anda",
     "f_company": "Syarikat",
     "f_company_ph": "Nama syarikat",
-    "f_email": "Emel",
+    "f_email": "E-mel",
     "f_email_ph": "your@company.com",
     "f_market": "Pasaran sasaran",
     "f_market_ph": "Vietnam, Thailand, Indonesia, Texas, California…",
@@ -306,20 +306,20 @@
       },
       {
         "val": "Mingguan",
-        "label": "Irama ringkasan"
+        "label": "Standard pengukuran awam"
       }
     ]
   },
   "ws": {
     "tag": "DALAM PLATFORM",
     "title": "Satu ruang kerja. Setiap hasil.",
-    "desc": "Antara muka yang sama digunakan pasukan anda setiap minggu: hantar ejen di kiri, lihat ia berjalan di pentas, dan setiap keputusan kekal dalam ruang kerja — diskor, boleh dieksport, disahkan oleh anda.",
-    "b1": "Ruang kerja tiga zon: hantaran · pentas · aktiviti langsung",
+    "desc": "Antara muka yang sama digunakan pasukan anda setiap minggu: hantar ejen di kiri, semak di pentas, catat apa yang telah disiarkan di kanan — dan setiap keputusan kekal dalam ruang kerja, diskor, boleh dieksport, disunting oleh anda.",
+    "b1": "Ruang kerja gaya kad: hantar ejen · pentas · aktiviti langsung dan log tindakan",
     "b2": "Tema malam/siang, antara muka EN / 中文 / VN",
     "b3": "Setiap keputusan dieksport sebagai PDF berjenama",
-    "mock_note": "Diukur mengikut enjin pada panel prompt beku — pergerakan adalah isyarat benar, bukan hingar.",
+    "mock_note": "Diukur mengikut enjin pada panel soalan beku — pergerakan ialah isyarat benar, bukan hingar.",
     "demo": "Buka demo langsung",
-    "demo_sub": "Jenama sebenar, diukur sebenar — dikemas kini mingguan, tanpa daftar."
+    "demo_sub": "Jenama sebenar, benar-benar diukur — dikemas kini mingguan, tanpa pendaftaran."
   },
   "hero_scan_ph": "jenamaanda.my",
   "hero_scan_btn": "Lihat apa kata AI tentang anda",
@@ -362,7 +362,7 @@
         "title": "Sepuluh ejen menghasilkan jawapan yang belum ada.",
         "desc": "Jawapan standard, suntingan halaman, skema sedia tampal, kandungan jurang, kit penempatan dan draf ensiklopedia — dalam bahasa pembeli, ditulis mengikut profil petikan pasaran anda, daripada fakta yang sudah diterbitkan di laman anda. Angka tanpa sumber menjadi ruang kosong untuk anda isi, tidak sekali-kali direka.",
         "bullets": [
-          "Hantar ejen di kiri, semak di pentas, lihat aktiviti langsung di kanan",
+          "Hantar ejen di kiri, semak di ruang tengah, lihat aktiviti langsung di kanan",
           "Setiap draf berpandukan apa yang benar-benar dipetik enjin di pasaran anda",
           "Apa yang disunting pasukan anda kekal — setiap larian semula menghormatinya"
         ],
@@ -426,7 +426,7 @@
     "desc": "Skor keterlihatan ialah titik permulaan kerja. Inilah analisis yang memberitahu anda apa yang perlu dilakukan seterusnya — dan sama ada ia berkesan.",
     "items": [
       {
-        "title": "Di mana AI membaca, mengikut peringkat",
+        "title": "Sumber yang dibaca AI, mengikut peringkat",
         "body": "Kami membahagikan setiap soalan mengikut peringkat pembeli. Sebelum pembeli mengenali sesebuah jenama, laman jenama itu sendiri hanya 0.7% daripada apa yang dibaca AI (12 jenama, 3,011 jawapan bersumber di Vietnam). Jadi kami tunjukkan halaman pihak ketiga mana yang menentukan jawapan pertama — dan merancang untuknya."
       },
       {
@@ -439,7 +439,7 @@
       },
       {
         "title": "Sebelum dan selepas, berbanding kumpulan kawalan",
-        "body": "Setiap tindakan yang anda catat diberi tarikh dan disemak secara langsung. Pergerakan pada soalan yang disasarkannya dibandingkan dengan soalan yang tidak anda sentuh, pada panel beku yang sama; hanya kenaikan melebihi 10 mata di atas kawalan yang dikira."
+        "body": "Setiap tindakan yang anda catat diberi tarikh dan disahkan telah disiarkan. Pergerakan pada soalan yang disasarkannya dibandingkan dengan soalan yang tidak anda sentuh, pada panel beku yang sama; hanya kenaikan melebihi 10 mata peratusan di atas kawalan yang dikira."
       },
       {
         "title": "Model pemarkahan yang diuji dengan label manusia",
