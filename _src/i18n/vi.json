@@ -214,7 +214,7 @@
     "desc": "Những câu trả lời chúng tôi đưa ra thường xuyên nhất — viết để các AI engine cũng có thể trích dẫn gọn gàng. Mục 4–7 gắn nhãn từng câu: đo được = có dữ liệu chạy lại được; theo thiết kế = do cấu trúc hệ thống bảo đảm; tài liệu nhà cung cấp = trang của chính nền tảng; lộ trình = chưa có, không phải cam kết.",
     "items": [
       {
-        "q": "GEO (Tối ưu hóa engine tạo sinh) là gì?",
+        "q": "GEO (Tối ưu hóa Công cụ Sinh tạo) là gì?",
         "a": "GEO là phương pháp tối ưu hóa cách thương hiệu được thể hiện trong các engine AI tạo sinh như ChatGPT, Gemini, Perplexity, Claude và Google AI Overview. SEO nhắm vào danh sách liên kết xếp hạng; GEO nhắm vào chính câu trả lời — thương hiệu có được nhắc đến không, nổi bật ra sao, chính xác đến đâu và engine trích dẫn nguồn nào."
       },
       {
