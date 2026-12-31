@@ -5,8 +5,8 @@
   "dir": "ltr",
   "meta": {
     "title": "MemeCMO — Nền tảng GEO giúp thương hiệu trở thành câu trả lời của AI",
-    "description": "MemeCMO là nền tảng Tối ưu hóa Công cụ Sinh tạo (GEO): mười AI agent đo lường cách ChatGPT, Gemini, Perplexity, Claude và Google AI Overview mô tả thương hiệu của bạn, xây dựng phần còn thiếu (câu trả lời chuẩn, schema, nội dung, trích dẫn) và báo cáo hàng tuần. Đông Nam Á sáu thị trường; Hoa Kỳ theo từng bang.",
-    "keywords": "nền tảng GEO, tối ưu hóa công cụ sinh tạo, AEO, khả năng hiển thị thương hiệu AI, độ chính xác câu trả lời, thị phần thảo luận trên AI, tỷ lệ trích dẫn, lượt nhắc thương hiệu trên ChatGPT, giám sát Google AI Overview, GEO Việt Nam, GEO Đông Nam Á, GEO theo bang tại Mỹ, nền tảng GEO cho agency"
+    "description": "MemeCMO là nền tảng Tối ưu hóa Công cụ Tạo sinh (GEO): mười AI agent đo lường cách ChatGPT, Gemini, Perplexity, Claude và Google AI Overview mô tả thương hiệu của bạn, xây dựng phần còn thiếu (câu trả lời chuẩn, schema, nội dung, trích dẫn) và báo cáo hàng tuần. Sáu thị trường Đông Nam Á; Hoa Kỳ theo từng bang.",
+    "keywords": "nền tảng GEO, tối ưu hóa công cụ tạo sinh, AEO, khả năng hiển thị thương hiệu trên AI, độ chính xác câu trả lời, thị phần thảo luận trên AI, tỷ lệ trích dẫn, lượt nhắc thương hiệu trên ChatGPT, giám sát Google AI Overview, GEO Việt Nam, GEO Đông Nam Á, GEO theo bang tại Mỹ, nền tảng GEO cho agency"
   },
   "og": {
     "title": "MemeCMO — Nền tảng GEO giúp thương hiệu trở thành câu trả lời của AI",
@@ -48,7 +48,7 @@
       {
         "tag": "MƯỜI AGENT · SẢN PHẨM BÀN GIAO, KHÔNG PHẢI TƯ VẤN",
         "title": "Không phải dashboard —<br>là <span class=\"hl\">đội agent làm ra sản phẩm.</span>",
-        "desc": "Khám phá câu, thư viện câu trả lời chuẩn, schema JSON-LD, nội dung lấp khoảng trống, đăng tải trên trang bên thứ ba, mục bách khoa — mỗi agent tạo ra sản phẩm bàn giao sẵn sàng xuất bản, chỉ dựa trên dữ kiện đã công khai trên website của bạn. Con số không có nguồn thành chỗ trống chờ điền, không bao giờ bịa ra.",
+        "desc": "Khám phá câu người mua hỏi, thư viện câu trả lời chuẩn, schema JSON-LD, nội dung lấp khoảng trống, đăng tải trên trang bên thứ ba, mục bách khoa — mỗi agent tạo ra sản phẩm bàn giao sẵn sàng xuất bản, chỉ dựa trên dữ kiện đã công khai trên website của bạn. Con số không có nguồn được để thành chỗ trống chờ điền, không bao giờ bịa ra.",
         "btn": "Xem mười agent",
         "btn_href": "#geo-tech"
       },
@@ -137,7 +137,7 @@
       },
       {
         "strong": "Website · Tối ưu",
-        "rest": "JSON-LD để dán trực tiếp và các chỉnh sửa cụ thể cho trang của chính bạn; trang và FAQ sẵn đăng cho những câu hỏi mà đối thủ đang thắng hiện nay."
+        "rest": "JSON-LD để dán trực tiếp và các chỉnh sửa cụ thể cho trang của chính bạn; trang và FAQ sẵn sàng đăng cho những câu hỏi mà đối thủ đang thắng hiện nay."
       },
       {
         "strong": "Phân phối · Bách khoa",
@@ -189,22 +189,22 @@
   "process": {
     "tag": "CÁCH VẬN HÀNH",
     "title": "Mốc ban đầu. Xây dựng. Chứng minh — trên cùng bộ câu hỏi.",
-    "desc": "Quét định kỳ chạy theo nhịp gói của bạn; các agent xây dựng giữa các lần quét; mỗi hành động bạn ghi lại được xác minh và ghi nhận tác động ở lần quét sau.",
+    "desc": "Quét định kỳ chạy theo tần suất của gói bạn dùng; các agent xây dựng giữa các lần quét; mỗi hành động bạn ghi lại được xác minh và ghi nhận tác động ở lần quét sau.",
     "steps": [
       {
         "phase": "NGÀY 0 · MỐC BAN ĐẦU",
         "title": "Hồ sơ, bộ câu hỏi, lần quét đầu",
-        "desc": "Hồ sơ xây kho dữ kiện từ website của bạn; Khám phá viết bộ câu hỏi bằng ngôn ngữ người mua; Giám sát đo năm công cụ AI; Báo cáo xếp ưu tiên khoảng trống. Đường cơ sở Ngày 0 trong khoảng năm phút, trên bộ câu hỏi sau đó được cố định."
+        "desc": "Hồ sơ xây kho dữ kiện từ website của bạn; Khám phá viết bộ câu bằng ngôn ngữ người mua; Giám sát đo năm công cụ AI; Báo cáo xếp ưu tiên khoảng trống. Mốc ban đầu Ngày 0 trong khoảng năm phút, trên bộ câu sau đó được cố định."
       },
       {
         "phase": "TUẦN 1–4 · XÂY DỰNG",
         "title": "Xuất bản nội dung, ghi lại hành động",
-        "desc": "Câu trả lời chuẩn, JSON-LD, nội dung lấp khoảng trống, đăng tải, bản thảo bách khoa — mỗi thứ dựa trên dữ kiện của bạn, do bạn chỉnh, chỉnh sửa được giữ khi chạy lại. Khi có gì lên sóng, ghi lại: nền tảng tải và xác minh trang."
+        "desc": "Câu trả lời chuẩn, JSON-LD, nội dung lấp khoảng trống, đăng tải, bản thảo mục bách khoa — mỗi thứ dựa trên dữ kiện của bạn, do bạn chỉnh, chỉnh sửa được giữ khi chạy lại. Khi nội dung được đăng, hãy ghi lại: nền tảng tải và xác minh trang."
       },
       {
         "phase": "MỖI KỲ · CHỨNG MINH",
         "title": "Đo lại, xác định tác động, điều chỉnh",
-        "desc": "Quét định kỳ trên bộ câu hỏi cố định giữ điểm số so sánh được. Hiệu quả = thay đổi ở câu hỏi bạn nhắm tới trừ thay đổi ở câu đối chứng; chỉ tính thay đổi trên 10 điểm. Bản tin vào hộp thư, cảnh báo sụt giảm, credit cho “chạy ngay”."
+        "desc": "Quét định kỳ trên bộ câu hỏi cố định giữ điểm số so sánh được. Hiệu quả = thay đổi ở câu bạn nhắm tới trừ thay đổi ở câu đối chứng; chỉ tính thay đổi trên 10 điểm. Bản tóm tắt vào hộp thư, cảnh báo sụt giảm, credit cho “chạy ngay”."
       }
     ]
   },
@@ -214,7 +214,7 @@
     "desc": "Những câu trả lời chúng tôi đưa ra thường xuyên nhất — viết để các công cụ AI cũng có thể trích dẫn gọn gàng. Mục 4–7 gắn nhãn từng câu: đo được = có dữ liệu chạy lại được; theo thiết kế = do cấu trúc hệ thống bảo đảm; tài liệu nhà cung cấp = trang của chính nền tảng; lộ trình = chưa có, không phải cam kết.",
     "items": [
       {
-        "q": "GEO (Tối ưu hóa Công cụ Sinh tạo) là gì?",
+        "q": "GEO (Tối ưu hóa Công cụ Tạo sinh) là gì?",
         "a": "GEO là phương pháp tối ưu hóa cách thương hiệu được thể hiện trong các công cụ AI tạo sinh như ChatGPT, Gemini, Perplexity, Claude và Google AI Overview. SEO nhắm vào danh sách liên kết xếp hạng; GEO nhắm vào chính câu trả lời — thương hiệu có được nhắc đến không, nổi bật ra sao, chính xác đến đâu và công cụ AI trích dẫn nguồn nào."
       },
       {
@@ -227,15 +227,15 @@
       },
       {
         "q": "Mỗi tài khoản AI có bộ nhớ và cá nhân hóa khác nhau, vì sao dữ liệu quét đáng tin?",
-        "a": "Một câu: mỗi lượt quét hỏi trong phiên sạch, không có bộ nhớ của tài khoản nào, nên số đo là mức sàn không bao giờ nói quá. Việc quét không dùng tài khoản của bất kỳ ai. Mỗi câu hỏi được gửi tới công cụ AI qua API trong một phiên sạch: không lịch sử hội thoại, không bộ nhớ, không cá nhân hóa, nhiệt độ (temperature) bằng 0, câu chữ khóa từng từ; mỗi lần quét hỏi 24 câu trên 5 công cụ AI theo nhịp cố định, toàn bộ câu trả lời và nguồn trích dẫn được lưu lại (theo thiết kế). Một số đo đại diện cho tình huống một người dùng chưa có lịch sử hỏi câu đó lần đầu bằng ngôn ngữ bản địa, tức là mốc ban đầu mà mọi câu trả lời cá nhân hóa đều phát triển từ đó (theo thiết kế). Quét lặp trong cùng ngày: công cụ AI trả lời từ bộ nhớ huấn luyện (ChatGPT, Gemini) đổi kết quả ở 0–1 trên 24 câu, công cụ AI đọc web (Claude, Perplexity, Google AI Overview) đổi kết quả ở 0–4 trên 24, tổng điểm chênh 1–5 điểm trong ngày, phần chênh nằm ở các công cụ AI tìm kiếm (đo được, 11 lần lặp trên hai bộ câu hỏi, 7–11/2026). Chúng tôi cũng đưa cùng 20 câu lên ChatGPT web không đăng nhập để đối chiếu: 10 câu có tên thương hiệu đạt 10/10 ở cả hai phía; 10 câu không có tên, bản web có tìm kiếm nêu tên thương hiệu 5 lần so với 1 lần ở số đo qua API, và không bao giờ ngược lại. Số đo phiên sạch là mức sàn, không bao giờ nói quá (đo được, 02-11-2026). Chúng tôi cũng chạy 20 câu đó trên bốn tài khoản đã đăng nhập, bật bộ nhớ, của chính nhà sáng lập: 10 câu có tên thương hiệu đều 10/10; ở 10 câu không có tên, Gemini, Claude và Perplexity mỗi bên nêu thương hiệu 4 lần, cùng bậc với 1–4 lần của API, và chỉ có 1 câu API nêu mà cả ba tài khoản đó không nêu; ChatGPT đăng nhập đạt 10/10 vì bộ nhớ tài khoản mang thương hiệu đã hỏi trước đó vào mọi câu trả lời sau; cùng tài khoản đó tắt bộ nhớ chạy lại thì câu không tên giảm còn 3/10, trở về mức của API (đo được, 02-11-2026). Chỉ các lượt quét theo lịch mới vào chuỗi xu hướng, lượt quét thủ công chỉ để kiểm tra ngẫu nhiên; việc công cụ AI đổi mô hình hay lấy dữ liệu thất bại đều được ghi theo từng câu và đánh dấu trong báo cáo (theo thiết kế)."
+        "a": "Tóm gọn trong một câu: mỗi lượt quét hỏi trong phiên sạch, không có bộ nhớ của tài khoản nào, nên số đo là mức sàn không bao giờ nói quá. Việc quét không dùng tài khoản của bất kỳ ai. Mỗi câu hỏi được gửi tới công cụ AI qua API trong một phiên sạch: không lịch sử hội thoại, không bộ nhớ, không cá nhân hóa, nhiệt độ (temperature) bằng 0, câu chữ khóa từng từ; mỗi lần quét hỏi 24 câu trên 5 công cụ AI theo nhịp cố định, toàn bộ câu trả lời và nguồn trích dẫn được lưu lại (theo thiết kế). Mỗi số đo đại diện cho tình huống một người dùng chưa có lịch sử hỏi câu đó lần đầu bằng ngôn ngữ bản địa, tức là mốc ban đầu mà mọi câu trả lời cá nhân hóa đều phát triển từ đó (theo thiết kế). Quét lặp trong cùng ngày: công cụ AI trả lời từ bộ nhớ huấn luyện (ChatGPT, Gemini) đổi kết quả ở 0–1 trên 24 câu, công cụ AI đọc web (Claude, Perplexity, Google AI Overview) đổi kết quả ở 0–4 trên 24, tổng điểm chênh 1–5 điểm trong ngày, phần chênh nằm ở các công cụ AI có tìm kiếm web (đo được, 11 lần lặp trên hai bộ câu hỏi, 7–11/2026). Chúng tôi cũng đưa cùng 20 câu lên ChatGPT web không đăng nhập để đối chiếu: 10 câu có tên thương hiệu đạt 10/10 ở cả hai phía; 10 câu không có tên, bản web có tìm kiếm nêu tên thương hiệu 5 lần so với 1 lần ở số đo qua API, và không bao giờ ngược lại. Số đo phiên sạch là mức sàn, không bao giờ nói quá (đo được, 02-11-2026). Chúng tôi cũng chạy 20 câu đó trên bốn tài khoản đã đăng nhập, bật bộ nhớ, của chính nhà sáng lập: 10 câu có tên thương hiệu đều 10/10; ở 10 câu không có tên, Gemini, Claude và Perplexity mỗi bên nêu thương hiệu 4 lần, cùng bậc với 1–4 lần của API, và chỉ có 1 câu API nêu mà cả ba tài khoản đó không nêu; ChatGPT đăng nhập đạt 10/10 vì bộ nhớ tài khoản mang thương hiệu đã hỏi trước đó vào mọi câu trả lời sau; cùng tài khoản đó tắt bộ nhớ chạy lại thì câu không tên giảm còn 3/10, trở về mức của API (đo được, 02-11-2026). Chỉ các lượt quét theo lịch mới vào chuỗi xu hướng, lượt quét thủ công chỉ để kiểm tra nhanh; việc công cụ AI đổi mô hình hay lấy dữ liệu thất bại đều được ghi theo từng câu và đánh dấu trong báo cáo (theo thiết kế)."
       },
       {
         "q": "Điểm AIGVR hay tỷ lệ xuất hiện bao nhiêu thì được xem là tốt?",
-        "a": "Một câu: không có điểm đạt; ba thước đo, và được nêu tên ở câu ngành hàng mới là thực lực. Không có điểm đạt chung cho mọi ngành; báo cáo đưa ba thước đo cạnh nhau (theo thiết kế). Một, so với đường cơ sở Day-0 của chính bạn: mục tiêu hợp đồng được viết dưới dạng mức cải thiện so với lần đo đầu. Hai, so với các đối thủ được đo trong cùng lần quét: thị phần tiếng nói lấy mọi thương hiệu được nêu tên làm mẫu số và cộng đúng 100%, nên AI đang gợi ý ai là thấy ngay. Ba, tách câu hỏi có tên thương hiệu khỏi câu hỏi chỉ nói về ngành hàng: trên mọi panel chúng tôi đã đo, tỷ lệ xuất hiện khi người dùng gõ tên bạn gần như luôn sát 100% và chứng minh rất ít; chiến trường thật là bạn có được nêu tên khi người dùng chỉ hỏi về ngành hàng hay không, tỷ lệ này thường chỉ một đến hai phần mười và đó chính là dư địa tăng trưởng (đo được). Benchmark ngành chỉ được công bố khi có từ 5 khách hàng trở lên trong cùng ngành, nên hiện tại benchmark chính là đối thủ của bạn trên thị trường (theo thiết kế). Mọi tỷ lệ đều kèm tử số và mẫu số (theo thiết kế)."
+        "a": "Tóm gọn trong một câu: không có điểm đạt; ba thước đo, và được nêu tên ở câu hỏi về ngành hàng mới là thực lực. Không có điểm đạt chung cho mọi ngành; báo cáo đưa ba thước đo cạnh nhau (theo thiết kế). Một, so với đường cơ sở Day-0 của chính bạn: mục tiêu hợp đồng được viết dưới dạng mức cải thiện so với lần đo đầu. Hai, so với các đối thủ được đo trong cùng lần quét: thị phần tiếng nói lấy mọi thương hiệu được nêu tên làm mẫu số và cộng đúng 100%, nên AI đang gợi ý ai là thấy ngay. Ba, tách câu hỏi có tên thương hiệu khỏi câu hỏi chỉ nói về ngành hàng: trên mọi bộ câu hỏi chúng tôi đã đo, tỷ lệ xuất hiện khi người dùng gõ tên bạn gần như luôn sát 100% và không nói lên được nhiều; chiến trường thật là bạn có được nêu tên khi người dùng chỉ hỏi về ngành hàng hay không, tỷ lệ này thường chỉ một đến hai phần mười và đó chính là dư địa tăng trưởng (đo được). Benchmark ngành chỉ được công bố khi có từ 5 khách hàng trở lên trong cùng ngành, nên hiện tại benchmark chính là đối thủ của bạn trên thị trường (theo thiết kế). Mọi tỷ lệ đều kèm tử số và mẫu số (theo thiết kế)."
       },
       {
         "q": "Nếu chỉ số tăng, làm sao biết đó là nhờ GEO chứ không phải PR, quảng cáo hay dao động tự nhiên của AI?",
-        "a": "Một câu: ghi nhận, xác minh, câu đối chứng, thay đổi công cụ AI gắn nhãn riêng; hiệu ứng ròng chỉ tính khi vượt ngưỡng nhiễu. Bốn cách, chồng lên nhau (theo thiết kế). Một, mỗi lần xuất bản được ghi thành một hành động: URL, ngày, kênh, các câu hỏi nhắm tới; nền tảng tải trang về và xác minh trang đang hoạt động. Hai, sau lần quét theo lịch kế tiếp, báo cáo cho thấy số đo trước và sau theo từng câu hỏi được nhắm tới và từng công cụ AI; những câu hỏi không ai nhắm tới đóng vai trò đối chứng, và dao động của chính nền tảng AI hiện ra ở đó. Ba, thay đổi từ phía công cụ AI (đổi model, chuyển sang tìm kiếm web) được tuần tra hằng ngày phát hiện, đánh dấu trong báo cáo là thay đổi phương pháp và coi là đường cơ sở mới, không bao giờ tính công cho một hành động nào. Bốn, bằng chứng trực tiếp nhất là trích dẫn: khi công cụ AI trích dẫn chính bài bạn đã ghi, việc quy kết không cần suy luận. Cách làm này đã được tính một lần trên panel của một khách hàng: sau khi website đăng các bài trùng tên 8 câu hỏi cốt lõi, tỷ lệ xuất hiện của 8 câu đó trên công cụ AI đọc web tăng ròng 37 điểm (đã trừ biến động của 12 câu đối chứng), còn các công cụ AI trả lời từ bộ nhớ huấn luyện là 0; 2.000 lần rút ngẫu nhiên câu đối chứng làm giả dược cho thấy ngưỡng nhiễu của các công cụ AI tìm kiếm khoảng 17 điểm, hiệu ứng ròng phải vượt ngưỡng đó mới được tính (đo được, 8–9/2026). Trên panel cố định, tỷ lệ xuất hiện tổng thể của các công cụ AI trả lời từ bộ nhớ huấn luyện không đổi suốt 12 tuần; thứ dao động là các công cụ AI tìm kiếm (đo được). Về PR và quảng cáo: công cụ AI không thấy màn hình hay vị trí quảng cáo, chỉ thấy trang web, nên chúng chỉ có thể đi vào câu trả lời qua các trang đưa tin, và việc ghi theo kênh giúp tách bạch (theo thiết kế). Con số thuần (nhóm tác động trừ nhóm đối chứng) hiện được tính thủ công; đưa tự động vào báo cáo đang nằm trong lộ trình (lộ trình)."
+        "a": "Tóm gọn trong một câu: ghi nhận, xác minh, câu đối chứng, thay đổi công cụ AI gắn nhãn riêng; hiệu ứng ròng chỉ tính khi vượt ngưỡng nhiễu. Bốn cách, chồng lên nhau (theo thiết kế). Một, mỗi lần xuất bản được ghi thành một hành động: URL, ngày, kênh, các câu hỏi nhắm tới; nền tảng tải trang về và xác minh trang đang hoạt động. Hai, sau lần quét theo lịch kế tiếp, báo cáo cho thấy số đo trước và sau theo từng câu hỏi được nhắm tới và từng công cụ AI; những câu hỏi không ai nhắm tới đóng vai trò đối chứng, và dao động của chính nền tảng AI hiện ra ở đó. Ba, thay đổi từ phía công cụ AI (đổi model, chuyển sang tìm kiếm web) được đợt kiểm tra tự động hằng ngày phát hiện, đánh dấu trong báo cáo là thay đổi phương pháp và coi là đường cơ sở mới, không bao giờ tính công cho một hành động nào. Bốn, bằng chứng trực tiếp nhất là trích dẫn: khi công cụ AI trích dẫn chính bài bạn đã ghi, việc quy kết không cần suy luận. Cách làm này đã được tính một lần trên bộ câu hỏi của một khách hàng: sau khi website đăng các bài trùng tên 8 câu hỏi cốt lõi, tỷ lệ xuất hiện của 8 câu đó trên công cụ AI đọc web tăng ròng 37 điểm (đã trừ biến động của 12 câu đối chứng), còn các công cụ AI trả lời từ bộ nhớ huấn luyện là 0; 2.000 lần kiểm định giả dược với câu đối chứng rút ngẫu nhiên cho thấy ngưỡng nhiễu của các công cụ AI có tìm kiếm web khoảng 17 điểm, hiệu ứng ròng phải vượt ngưỡng đó mới được tính (đo được, 8–9/2026). Trên bộ câu hỏi cố định, tỷ lệ xuất hiện tổng thể của các công cụ AI trả lời từ bộ nhớ huấn luyện không đổi suốt 12 tuần; thứ dao động là các công cụ AI có tìm kiếm web (đo được). Về PR và quảng cáo: công cụ AI không thấy màn hình hay vị trí quảng cáo, chỉ thấy trang web, nên chúng chỉ có thể đi vào câu trả lời qua các trang đưa tin, và việc ghi theo kênh giúp tách bạch (theo thiết kế). Con số ròng (nhóm tác động trừ nhóm đối chứng) hiện được tính thủ công; đưa tự động vào báo cáo đang nằm trong lộ trình (lộ trình)."
       },
       {
         "q": "Các nền tảng AI bắt đầu bán quảng cáo, có còn cần GEO không?",
@@ -243,19 +243,19 @@
       },
       {
         "q": "Làm sao ngăn AI bịa dữ kiện?",
-        "a": "Agent nội dung chỉ được dùng số liệu từ hồ sơ thương hiệu và tài liệu bạn tải lên; số không có nguồn thành chỗ trống để bạn điền. Tên miền đối thủ và nhà cung cấp bị loại khỏi mục tiêu đăng tải, từ dịch cứng được viết lại theo cách nói thị trường, tuyên bố không nguồn bị gắn cờ, và chúng tôi không đăng gì thay bạn — bạn đăng, rồi ghi hành động, chúng tôi xác minh."
+        "a": "Agent nội dung chỉ được dùng số liệu từ hồ sơ thương hiệu và tài liệu bạn tải lên; con số nào không có nguồn sẽ thành chỗ trống để bạn điền. Tên miền đối thủ và nhà cung cấp bị loại khỏi mục tiêu đăng tải, cụm từ dịch sượng được viết lại theo cách nói của thị trường, tuyên bố không nguồn bị gắn cờ, và chúng tôi không đăng gì thay bạn — bạn đăng, rồi ghi hành động, chúng tôi xác minh."
       },
       {
         "q": "Tiêu chuẩn đo lường là gì?",
         "a": "Một tài liệu công khai (v1.1, tháng 9/2026) định nghĩa mọi chỉ số, thiết kế lấy mẫu, nhãn độ tin cậy, độ phủ trích dẫn (4/5 công cụ AI), đối chiếu với trang công khai của khách hàng, xác minh hành động đã ghi và quy tắc công bố danh sách nguồn. Mọi con số nền tảng hiển thị đều truy được về đó. <a href=\"https://app.memecmo.ai/standard/MemeCMO_AI_Visibility_Measurement_Standard_v1.1.pdf\">Đọc tiêu chuẩn →</a>"
       },
       {
-        "q": "Những công cụ AI và thị trường nào được bao phủ?",
-        "a": "ChatGPT, Gemini, Perplexity, Claude và trang Google AI Overview thật, định vị theo khu vực. Thị trường: Việt Nam, Thái Lan, Indonesia, Malaysia, Singapore và Philippines bằng ngôn ngữ địa phương, cùng Hoa Kỳ theo từng bang (hạng nhất: California, Texas, Florida, New York), kèm khung luật bang cho ngành có quản lý."
+        "q": "MemeCMO hỗ trợ những công cụ AI và thị trường nào?",
+        "a": "ChatGPT, Gemini, Perplexity, Claude và trang Google AI Overview thật, định vị theo khu vực. Thị trường: Việt Nam, Thái Lan, Indonesia, Malaysia, Singapore và Philippines bằng ngôn ngữ địa phương, cùng Hoa Kỳ theo từng bang (nhóm 1: California, Texas, Florida, New York), kèm khung luật bang cho ngành chịu quản lý chặt."
       },
       {
         "q": "Tính phí thế nào?",
-        "a": "Ba gói theo thương hiệu × thị trường: Starter US$99, Growth US$199 và Scale US$1,999+ mỗi tháng. Gói quyết định nhịp quét định kỳ, quy mô bộ câu hỏi, số công cụ AI, số dự án, tần suất báo cáo và credit kèm theo; quét và báo cáo định kỳ đã bao gồm. Credit chỉ trả cho lần chạy bạn tự kích hoạt. Không giới hạn tài khoản; đối tác agency có không gian làm việc riêng cho từng khách và giá sỉ. <a href=\"https://app.memecmo.ai/pricing\">Gói, credit và hạng mục dịch vụ →</a>"
+        "a": "Ba gói theo thương hiệu × thị trường: Starter US$99, Growth US$199 và Scale US$1,999+ mỗi tháng. Gói quyết định nhịp quét định kỳ, quy mô bộ câu hỏi, số công cụ AI, số dự án, tần suất báo cáo và credit kèm theo; quét và báo cáo định kỳ đã bao gồm. Credit chỉ dùng cho những lần chạy bạn tự kích hoạt. Không giới hạn tài khoản; đối tác agency có không gian làm việc riêng cho từng khách và giá sỉ. <a href=\"https://app.memecmo.ai/pricing\">Gói, credit và hạng mục dịch vụ →</a>"
       },
       {
         "q": "Dữ liệu thuộc về ai — và phản hồi thuộc về ai?",
@@ -263,7 +263,7 @@
       },
       {
         "q": "MemeCMO dành cho ai?",
-        "a": "Thương hiệu vào Đông Nam Á — đặc biệt là doanh nghiệp Trung Quốc ra toàn cầu — thương hiệu khu vực bảo vệ thị trường nhà, thương hiệu Mỹ trong ngành có quản lý nơi câu trả lời khác nhau theo bang, và các agency, nhóm truyền thông phục vụ họ với tư cách đối tác kênh."
+        "a": "Thương hiệu vào Đông Nam Á — đặc biệt là doanh nghiệp Trung Quốc vươn ra toàn cầu — thương hiệu khu vực bảo vệ thị trường nội địa, thương hiệu Mỹ trong ngành chịu quản lý chặt nơi câu trả lời khác nhau theo bang, và các agency, tập đoàn truyền thông phục vụ họ với tư cách đối tác kênh."
       },
       {
         "q": "MemeCMO khác Semrush, Profound hay các công cụ GEO khác thế nào?",
@@ -322,8 +322,8 @@
   "ws": {
     "tag": "BÊN TRONG NỀN TẢNG",
     "title": "Một không gian làm việc. Mọi sản phẩm bàn giao.",
-    "desc": "Chính giao diện đội của bạn dùng mỗi tuần: phái agent ở bên trái, xem xét trên sân khấu, ghi điều đã đăng ở bên phải — mọi kết quả ở lại trong không gian làm việc, đã chấm điểm, xuất được, do bạn chỉnh sửa.",
-    "b1": "Không gian làm việc dạng thẻ: phái · sân khấu · hoạt động trực tiếp và nhật ký hành động",
+    "desc": "Chính giao diện đội của bạn dùng mỗi tuần: giao việc cho agent ở bên trái, duyệt ở khung giữa, ghi điều đã đăng ở bên phải — mọi kết quả ở lại trong không gian làm việc, đã chấm điểm, xuất được, do bạn chỉnh sửa.",
+    "b1": "Không gian làm việc dạng thẻ: giao việc · khung duyệt · hoạt động trực tiếp và nhật ký hành động",
     "b2": "Giao diện 中文 / EN / VN; sản phẩm bàn giao bằng ngôn ngữ thị trường, dịch ngay trên trang",
     "b3": "Mọi kết quả xuất thành PDF có thương hiệu; chỉnh sửa của bạn được giữ qua mọi lần chạy lại",
     "mock_note": "Đo theo từng công cụ AI trên bộ câu hỏi cố định — biến động là tín hiệu thật, không phải nhiễu.",
@@ -348,7 +348,7 @@
           "Mỗi con số đều mở ra toàn bộ câu trả lời phía sau và các trang mà công cụ AI đã trích dẫn"
         ],
         "shot": "monitor",
-        "alt": "Bảng giám sát MemeCMO: tỷ lệ xuất hiện theo thời gian, bảng hiện diện thương hiệu, theo công cụ AI"
+        "alt": "Bảng giám sát MemeCMO: tỷ lệ xuất hiện theo thời gian, bảng hiện diện thương hiệu, tỷ lệ xuất hiện theo công cụ AI"
       },
       {
         "id": "sources",
@@ -371,7 +371,7 @@
         "title": "Mười agent bàn giao những câu trả lời còn thiếu.",
         "desc": "Câu trả lời chuẩn, chỉnh sửa trang, schema để dán trực tiếp, nội dung lấp khoảng trống, bộ đăng tải và bản thảo bách khoa — bằng ngôn ngữ người mua, viết theo hồ sơ trích dẫn của thị trường bạn, từ những dữ kiện đã công khai trên website của bạn. Con số không có nguồn sẽ thành chỗ trống để bạn điền, không bao giờ bịa ra.",
         "bullets": [
-          "Giao việc cho agent ở bên trái, duyệt trên sân khấu ở giữa, theo dõi hoạt động trực tiếp ở bên phải",
+          "Giao việc cho agent ở bên trái, duyệt ở khung giữa, theo dõi hoạt động trực tiếp ở bên phải",
           "Mỗi bản thảo được định hướng theo những gì công cụ AI thật sự trích dẫn tại thị trường của bạn",
           "Những gì đội của bạn đã sửa sẽ được giữ nguyên — mọi lần chạy lại đều tôn trọng điều đó"
         ],
@@ -382,9 +382,9 @@
         "id": "prove",
         "tag": "CHỨNG MINH · TRƯỚC VÀ SAU",
         "title": "Bằng chứng, không phải cảm giác.",
-        "desc": "Ghi lại những gì đã lên sóng. Chúng tôi tải trang, tạo dấu nhận dạng nội dung và theo dõi xem các công cụ AI có bắt đầu dùng trang đó không. Các lần quét tiếp theo cho thấy điều gì đã thay đổi — theo câu hỏi và theo công cụ AI — đặt cạnh những câu hỏi bạn không tác động.",
+        "desc": "Ghi lại những gì đã đăng. Chúng tôi tải trang, tạo dấu nhận dạng nội dung và theo dõi xem các công cụ AI có bắt đầu dùng trang đó không. Các lần quét tiếp theo cho thấy điều gì đã thay đổi — theo câu hỏi và theo công cụ AI — đặt cạnh những câu hỏi bạn không tác động.",
         "bullets": [
-          "Mỗi hành động đã ghi được xác minh là đã thật sự lên sóng, và các thay đổi của nó được theo dõi theo thời gian",
+          "Mỗi hành động đã ghi được xác minh là đã thật sự được đăng, và các thay đổi của nó được theo dõi theo thời gian",
           "Trước/sau theo từng câu hỏi và công cụ AI, cùng độ phủ website và các mâu thuẫn trong mỗi báo cáo",
           "Một tiêu chuẩn đo lường công khai (v1.1) đằng sau mọi con số chúng tôi công bố"
         ],
@@ -440,7 +440,7 @@
       },
       {
         "title": "Các trang được trích dẫn, mở ra và đo",
-        "body": "Chúng tôi tải các trang mà mỗi công cụ AI trích dẫn và lập hồ sơ cấu trúc, độ mới, schema và độ dài. Nội dung của bạn có một chuẩn đã đo để đạt tới, thay vì một bộ hướng dẫn văn phong."
+        "body": "Chúng tôi tải các trang mà mỗi công cụ AI trích dẫn và lập hồ sơ cấu trúc, độ mới, schema và độ dài. Nội dung của bạn có một chuẩn đo từ thực tế để đạt tới, thay vì một bộ hướng dẫn văn phong."
       },
       {
         "title": "Website của bạn, đặt cạnh điều AI nói",
@@ -448,7 +448,7 @@
       },
       {
         "title": "Trước và sau, so với nhóm đối chứng",
-        "body": "Mỗi hành động bạn ghi đều có ngày và được kiểm tra xem đã thật sự lên sóng. Biến động ở các câu hỏi mà hành động nhắm tới được so với các câu hỏi bạn không tác động, trên cùng bộ câu hỏi cố định; chỉ mức tăng cao hơn đối chứng trên 10 điểm mới được tính."
+        "body": "Mỗi hành động bạn ghi đều có ngày và được kiểm tra xem đã thật sự được đăng chưa. Biến động ở các câu hỏi mà hành động nhắm tới được so với các câu hỏi bạn không tác động, trên cùng bộ câu hỏi cố định; chỉ mức tăng cao hơn đối chứng trên 10 điểm mới được tính."
       },
       {
         "title": "Mô hình chấm điểm được đối chiếu với nhãn do con người gán",
