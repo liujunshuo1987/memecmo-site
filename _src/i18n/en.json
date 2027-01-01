@@ -16,7 +16,7 @@
     "name": "MemeCMO GEO Platform",
     "description": "Generative Engine Optimization platform: a ten-agent suite that measures AI visibility in standard metrics (presence, share of voice, citation rate, AI sentiment, answer accuracy), builds the missing assets (standard answers, JSON-LD schema, gap content, third-party placements, encyclopedia entries) and delivers weekly digests and monthly reports. Two product lines: Southeast Asia (Vietnam, Thailand, Indonesia, Malaysia, Singapore, Philippines) and the United States, state by state.",
     "offer_name": "Platform plans and credit packs",
-    "offer_desc": "Starter US$99, Growth US$199 and Scale US$1,999+ per brand × market per month (scheduled scans, prompt panel, engines, reports, deliverables), plus credit packs for on-demand runs. Agency partners get workspaces per client, rollup reports and wholesale pricing."
+    "offer_desc": "Single-brand Plus US$299 per month for one brand in one market. Multi-brand Plus US$1,245 per month for the first 5 projects, then US$249 each. Scheduled scans and reports are included; credits pay only for extra runs you start. Media groups and agencies: partner terms on request."
   },
   "nav": {
     "philosophy": "Why us",
@@ -255,11 +255,11 @@
       },
       {
         "q": "How does pricing work?",
-        "a": "Three plans per brand × market: Starter US$99, Growth US$199 and Scale US$1,999+ per month. The plan sets the scheduled scan cadence, prompt panel size, engines, projects, report frequency and included credits; scheduled scans and reports are included. Credits pay only for runs you trigger yourself. Seats are unlimited; agency partners get a workspace per client and wholesale pricing. <a href=\"https://app.memecmo.ai/pricing\">Plans, credits and service items →</a>"
+        "a": "A project is one brand in one market. Single-brand Plus is US$299 per project per month. Multi-brand Plus is US$1,245 per month for the first 5 projects, then US$249 for each one after. Scheduled scans and reports are included; credits pay only for extra runs you start yourself. Media groups and agencies use partner terms. <a href=\"https://app.memecmo.ai/pricing\">Plans and credits →</a>"
       },
       {
         "q": "Who owns the data — and the feedback?",
-        "a": "Your brand facts, marks and documents stay yours; the platform, prompt method and scoring rules are ours. Every correction your team makes — a re-tagged competitor, a reworded prompt, a logged action — is recorded with its reason and reused, so the feedback becomes your project's asset. You can export your full history up to 12 months after termination, and any figure we publish comes from at least 5 brands, de-identified."
+        "a": "Your brand facts, marks and documents stay yours; the platform, prompt method and scoring rules are ours. Every correction your team makes — a re-tagged competitor, a reworded prompt, a logged action — is recorded with its reason and reused, so the feedback becomes your project's asset. After a subscription ends we keep your data for at least 90 days, so you can export it or come back, and any figure we publish comes from at least 5 brands, de-identified."
       },
       {
         "q": "Who is MemeCMO for?",
@@ -279,7 +279,7 @@
     "hq_label": "HEADQUARTERS",
     "hq_value": "Hong Kong · operating across Southeast Asia and the United States",
     "form_title": "Request access",
-    "form_sub": "We respond within 24 hours.",
+    "form_sub": "Tell us the brand and the market.",
     "f_name": "Name",
     "f_name_ph": "Your name",
     "f_company": "Company",
@@ -451,8 +451,8 @@
         "body": "Every action you log is dated and checked live. Movement on the questions it targeted is set against the questions you didn't touch, on the same frozen panel; only gains more than 10 points above the control count."
       },
       {
-        "title": "A scoring model held to human labels",
-        "body": "Answers are scored by a model, and that model is checked against blind human labels in each language. A new scoring model is adopted only when it agrees with them."
+        "title": "Every verdict can be opened",
+        "body": "Answers are scored by a model. The full answer behind each verdict is kept, so you can read it and check the call. When the scoring model changes, the report says so and the new readings start a new baseline."
       },
       {
         "title": "A failed answer is never “not mentioned”",

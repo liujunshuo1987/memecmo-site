@@ -16,7 +16,7 @@
     "name": "Platform GEO MemeCMO",
     "description": "Platform Generative Engine Optimization: suite sepuluh ejen yang mengukur keterlihatan AI dalam metrik standard (kehadiran, share of voice, kadar petikan, sentimen AI, ketepatan jawapan), membina aset yang kurang (perpustakaan jawapan standard, skema JSON-LD, kandungan untuk menutup jurang, penempatan pihak ketiga, entri ensiklopedia) dan menghantar ringkasan mingguan serta laporan bulanan. Dua barisan produk: Asia Tenggara (Vietnam, Thailand, Indonesia, Malaysia, Singapura, Filipina) dan Amerika Syarikat mengikut negeri.",
     "offer_name": "Pelan platform dan pek kredit",
-    "offer_desc": "Pelan Starter US$99, Growth US$199 dan Scale US$1,999+ sebulan bagi setiap jenama × pasaran (imbasan berjadual, panel prompt, enjin, laporan, hasil), serta pek kredit untuk imbasan atas permintaan. Rakan agensi mendapat ruang kerja setiap pelanggan, laporan gabungan dan harga borong."
+    "offer_desc": "Single-brand Plus US$299 sebulan untuk satu jenama di satu pasaran. Multi-brand Plus US$1,245 sebulan untuk 5 projek pertama, kemudian US$249 setiap satu. Imbasan berjadual dan laporan sudah termasuk; kredit hanya untuk imbasan tambahan yang anda jalankan sendiri. Kumpulan media dan agensi: terma rakan kongsi disediakan."
   },
   "nav": {
     "philosophy": "Mengapa kami",
@@ -270,7 +270,7 @@
     "hq_label": "IBU PEJABAT",
     "hq_value": "Hong Kong · beroperasi di seluruh Asia Tenggara dan Amerika Syarikat",
     "form_title": "Mohon akses",
-    "form_sub": "Kami membalas dalam 24 jam.",
+    "form_sub": "Beritahu kami jenama dan pasarannya.",
     "f_name": "Nama",
     "f_name_ph": "Nama anda",
     "f_company": "Syarikat",
@@ -442,8 +442,8 @@
         "body": "Setiap tindakan yang anda catat diberi tarikh dan disahkan telah disiarkan. Pergerakan pada soalan yang disasarkannya dibandingkan dengan soalan yang tidak anda sentuh, pada panel beku yang sama; hanya kenaikan melebihi 10 mata peratusan di atas kawalan yang dikira."
       },
       {
-        "title": "Model pemarkahan yang diuji dengan label manusia",
-        "body": "Jawapan diberi skor oleh model, dan model itu disemak berbanding label manusia yang dibuat secara buta dalam setiap bahasa. Model pemarkahan baharu hanya digunakan apabila ia sepadan dengan label tersebut."
+        "title": "Setiap penilaian boleh dibuka",
+        "body": "Jawapan diberi skor oleh model. Jawapan penuh di sebalik setiap penilaian disimpan supaya anda boleh membaca dan menyemaknya. Apabila model pemarkahan bertukar, laporan menyatakannya dan bacaan baharu memulakan garis asas baharu."
       },
       {
         "title": "Jawapan gagal tidak pernah dikira “tidak disebut”",

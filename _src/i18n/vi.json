@@ -16,7 +16,7 @@
     "name": "Nền tảng GEO MemeCMO",
     "description": "Nền tảng Tối ưu hóa Công cụ Tạo sinh: bộ mười agent đo khả năng hiển thị AI bằng các chỉ số chuẩn (tỷ lệ xuất hiện, thị phần nhắc tên, tỷ lệ trích dẫn, cảm xúc AI, độ chính xác câu trả lời), xây dựng tài sản còn thiếu (thư viện câu trả lời chuẩn, schema JSON-LD, nội dung lấp khoảng trống, đăng tải trên trang bên thứ ba, mục bách khoa) và gửi bản tin hàng tuần cùng báo cáo hàng tháng. Hai dòng sản phẩm: Đông Nam Á (Việt Nam, Thái Lan, Indonesia, Malaysia, Singapore, Philippines) và Hoa Kỳ theo từng bang.",
     "offer_name": "Gói nền tảng và gói credit",
-    "offer_desc": "Starter US$99, Growth US$199 và Scale US$1,999+ mỗi thương hiệu × thị trường mỗi tháng (quét định kỳ, bộ câu, công cụ AI, báo cáo, sản phẩm bàn giao), cùng gói credit cho lần chạy theo yêu cầu. Đối tác agency có không gian làm việc riêng cho từng khách, báo cáo tổng hợp và giá sỉ."
+    "offer_desc": "Plus Một thương hiệu: US$299 mỗi tháng cho một thương hiệu tại một thị trường. Plus Đa thương hiệu: US$1,245 mỗi tháng cho 5 dự án đầu, từ dự án thứ 6 là US$249 mỗi dự án. Đã gồm quét định kỳ và báo cáo; credit chỉ dùng cho lần quét thêm do bạn tự chạy. Tập đoàn truyền thông và agency có chính sách đối tác riêng."
   },
   "nav": {
     "philosophy": "Vì sao chọn chúng tôi",
@@ -255,11 +255,11 @@
       },
       {
         "q": "Tính phí thế nào?",
-        "a": "Ba gói theo thương hiệu × thị trường: Starter US$99, Growth US$199 và Scale US$1,999+ mỗi tháng. Gói quyết định nhịp quét định kỳ, quy mô bộ câu hỏi, số công cụ AI, số dự án, tần suất báo cáo và credit kèm theo; quét và báo cáo định kỳ đã bao gồm. Credit chỉ dùng cho những lần chạy bạn tự kích hoạt. Không giới hạn tài khoản; đối tác agency có không gian làm việc riêng cho từng khách và giá sỉ. <a href=\"https://app.memecmo.ai/pricing\">Gói, credit và hạng mục dịch vụ →</a>"
+        "a": "Một dự án là một thương hiệu tại một thị trường. Plus Một thương hiệu: US$299 mỗi dự án mỗi tháng. Plus Đa thương hiệu: US$1,245 mỗi tháng cho 5 dự án đầu, từ dự án thứ 6 là US$249 mỗi dự án. Đã gồm quét định kỳ và báo cáo; credit chỉ dùng cho lần quét thêm do bạn tự chạy. Tập đoàn truyền thông và agency có chính sách đối tác riêng. <a href=\"https://app.memecmo.ai/pricing\">Bảng giá và credit →</a>"
       },
       {
         "q": "Dữ liệu thuộc về ai — và phản hồi thuộc về ai?",
-        "a": "Dữ kiện thương hiệu, nhãn hiệu và tài liệu của bạn thuộc về bạn; nền tảng, phương pháp bộ câu hỏi và quy tắc chấm điểm thuộc về chúng tôi. Mỗi lần đội bạn sửa — gắn lại nhãn đối thủ, viết lại câu hỏi, ghi hành động — đều được lưu kèm lý do và dùng lại, nên phản hồi trở thành tài sản của dự án. Bạn xuất được toàn bộ lịch sử trong 12 tháng sau khi chấm dứt, và mọi con số chúng tôi công bố đến từ ít nhất 5 thương hiệu, đã ẩn danh."
+        "a": "Dữ kiện thương hiệu, nhãn hiệu và tài liệu của bạn thuộc về bạn; nền tảng, phương pháp bộ câu hỏi và quy tắc chấm điểm thuộc về chúng tôi. Mỗi lần đội bạn sửa — gắn lại nhãn đối thủ, viết lại câu hỏi, ghi hành động — đều được lưu kèm lý do và dùng lại, nên phản hồi trở thành tài sản của dự án. Sau khi gói kết thúc, dữ liệu được giữ ít nhất 90 ngày để bạn xuất hoặc đăng ký lại, và mọi con số chúng tôi công bố đến từ ít nhất 5 thương hiệu, đã ẩn danh."
       },
       {
         "q": "MemeCMO dành cho ai?",
@@ -279,7 +279,7 @@
     "hq_label": "TRỤ SỞ",
     "hq_value": "Hồng Kông · hoạt động khắp Đông Nam Á và Hoa Kỳ",
     "form_title": "Yêu cầu truy cập",
-    "form_sub": "Chúng tôi phản hồi trong 24 giờ.",
+    "form_sub": "Cho chúng tôi biết thương hiệu và thị trường.",
     "f_name": "Họ tên",
     "f_name_ph": "Họ tên của bạn",
     "f_company": "Công ty",
@@ -451,8 +451,8 @@
         "body": "Mỗi hành động bạn ghi đều có ngày và được kiểm tra xem đã thật sự được đăng chưa. Biến động ở các câu hỏi mà hành động nhắm tới được so với các câu hỏi bạn không tác động, trên cùng bộ câu hỏi cố định; chỉ mức tăng cao hơn đối chứng trên 10 điểm mới được tính."
       },
       {
-        "title": "Mô hình chấm điểm được đối chiếu với nhãn do con người gán",
-        "body": "Câu trả lời được một mô hình chấm điểm, và mô hình đó được đối chiếu với nhãn do con người chấm mù ở từng ngôn ngữ. Một mô hình chấm điểm mới chỉ được áp dụng khi nó khớp với các nhãn đó."
+        "title": "Mọi kết quả chấm đều mở ra kiểm tra được",
+        "body": "Câu trả lời do một mô hình chấm điểm. Toàn văn câu trả lời đằng sau mỗi kết quả được lưu lại để bạn mở ra và tự kiểm tra. Khi đổi mô hình chấm điểm, báo cáo ghi rõ và số đo mới bắt đầu một mốc mới."
       },
       {
         "title": "Câu trả lời lỗi không bao giờ bị tính là “không được nhắc đến”",

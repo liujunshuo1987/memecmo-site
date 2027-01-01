@@ -16,7 +16,7 @@
     "name": "MemeCMO GEO Platform",
     "description": "Platform ng Generative Engine Optimization: suite na may sampung agent na sumusukat ng AI visibility sa mga standard metric (presence, share of voice, citation rate, AI sentiment, answer accuracy), bumubuo ng kulang na asset (library ng mga standard na sagot, JSON-LD schema, gap content, third-party placements, encyclopedia entries) at naghahatid ng lingguhang digest at buwanang report. Dalawang product line: Timog-Silangang Asya (Vietnam, Thailand, Indonesia, Malaysia, Singapore, Pilipinas) at Estados Unidos, bawat estado.",
     "offer_name": "Mga platform plan at credit pack",
-    "offer_desc": "Starter US$99, Growth US$199 at Scale US$1,999+ bawat brand × merkado bawat buwan (scheduled scans, prompt panel, engines, reports, deliverables), dagdag ang mga credit pack para sa on-demand scans. Ang mga agency partner ay may workspace bawat kliyente, rollup reports at wholesale pricing."
+    "offer_desc": "Single-brand Plus: US$299 kada buwan para sa isang brand sa isang market. Multi-brand Plus: US$1,245 kada buwan para sa unang 5 proyekto, pagkatapos ay US$249 bawat isa. Kasama na ang naka-iskedyul na scan at mga ulat; para lang sa dagdag na scan na ikaw ang nagpatakbo ang credits. May partner terms para sa mga media group at agency."
   },
   "nav": {
     "philosophy": "Bakit kami",
@@ -270,7 +270,7 @@
     "hq_label": "PUNONG-TANGGAPAN",
     "hq_value": "Hong Kong · nag-o-operate sa buong Timog-Silangang Asya at Estados Unidos",
     "form_title": "Humiling ng access",
-    "form_sub": "Sumasagot kami sa loob ng 24 oras.",
+    "form_sub": "Sabihin sa amin ang brand at market.",
     "f_name": "Pangalan",
     "f_name_ph": "Inyong pangalan",
     "f_company": "Kumpanya",
@@ -442,8 +442,8 @@
         "body": "Bawat aksyong ini-log mo ay may petsa at vine-verify nang live. Ang galaw sa mga tanong na tinarget nito ay ikinukumpara sa mga tanong na hindi mo ginalaw, sa parehong frozen panel; ang mga pagtaas lang na higit sa 10 puntos sa itaas ng control ang binibilang."
       },
       {
-        "title": "Isang scoring model na sinusuri laban sa human labels",
-        "body": "Isang model ang nag-i-score sa mga sagot, at sinusuri ang model na iyon laban sa blind human labels sa bawat wika. Ginagamit lang ang bagong scoring model kapag tumutugma ito sa mga iyon."
+        "title": "Mabubuksan ang bawat hatol",
+        "body": "Isang model ang nag-i-score sa mga sagot. Itinatago ang buong sagot sa likod ng bawat hatol para mabasa at masuri mo. Kapag pinalitan ang scoring model, sinasabi ito ng ulat at nagsisimula ng bagong baseline ang mga bagong resulta."
       },
       {
         "title": "Ang bigong sagot ay hindi kailanman “hindi nabanggit”",

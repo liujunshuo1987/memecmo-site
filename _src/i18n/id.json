@@ -16,7 +16,7 @@
     "name": "Platform GEO MemeCMO",
     "description": "Platform Generative Engine Optimization: rangkaian sepuluh agen yang mengukur visibilitas di AI dengan metrik standar (kehadiran, share of voice, tingkat sitasi, sentimen AI, akurasi jawaban), membangun aset yang belum ada (jawaban standar, skema JSON-LD, konten pengisi celah, penempatan di pihak ketiga, entri ensiklopedia), serta mengirimkan ringkasan mingguan dan laporan bulanan. Dua lini produk: Asia Tenggara (Vietnam, Thailand, Indonesia, Malaysia, Singapura, Filipina) dan Amerika Serikat, per negara bagian.",
     "offer_name": "Paket langganan platform dan paket kredit",
-    "offer_desc": "Starter US$99, Growth US$199, dan Scale US$1.999+ per merek × pasar per bulan (pemindaian terjadwal, panel pertanyaan, mesin AI, laporan, hasil), ditambah paket kredit untuk menjalankan proses sesuai permintaan. Mitra agensi mendapatkan ruang kerja per klien, laporan gabungan, dan harga grosir."
+    "offer_desc": "Single-brand Plus US$299 per bulan untuk satu merek di satu pasar. Multi-brand Plus US$1,245 per bulan untuk 5 proyek pertama, lalu US$249 per proyek. Pemindaian terjadwal dan laporan sudah termasuk; kredit hanya untuk pemindaian tambahan yang Anda jalankan sendiri. Grup media dan agensi: tersedia skema mitra."
   },
   "nav": {
     "philosophy": "Mengapa kami",
@@ -255,11 +255,11 @@
       },
       {
         "q": "Bagaimana sistem harganya?",
-        "a": "Tiga paket per merek × pasar: Starter US$99, Growth US$199, dan Scale US$1.999+ per bulan. Paket menentukan frekuensi pemindaian terjadwal, ukuran panel pertanyaan, mesin, jumlah proyek, frekuensi laporan, dan kredit yang disertakan; pemindaian terjadwal dan laporan sudah termasuk. Kredit hanya dipakai untuk proses yang Anda jalankan sendiri. Jumlah pengguna tidak dibatasi; mitra agensi mendapatkan ruang kerja per klien dan harga grosir. <a href=\"https://app.memecmo.ai/pricing\">Paket, kredit, dan item layanan →</a>"
+        "a": "Satu proyek adalah satu merek di satu pasar. Single-brand Plus US$299 per proyek per bulan. Multi-brand Plus US$1,245 per bulan untuk 5 proyek pertama, lalu US$249 untuk setiap proyek berikutnya. Pemindaian terjadwal dan laporan sudah termasuk; kredit hanya untuk pemindaian tambahan yang Anda jalankan sendiri. Grup media dan agensi memakai skema mitra. <a href=\"https://app.memecmo.ai/pricing\">Paket dan kredit →</a>"
       },
       {
         "q": "Siapa pemilik data — dan masukannya?",
-        "a": "Fakta, merek dagang, dan dokumen merek Anda tetap milik Anda; platform, metode penyusunan pertanyaan, dan aturan penilaian adalah milik kami. Setiap koreksi yang dilakukan tim Anda — pesaing yang ditandai ulang, pertanyaan yang diubah redaksinya, tindakan yang dicatat — direkam beserta alasannya dan digunakan kembali, sehingga masukan itu menjadi aset proyek Anda. Anda dapat mengekspor seluruh riwayat Anda hingga 12 bulan setelah kontrak berakhir, dan setiap angka yang kami publikasikan berasal dari minimal 5 merek yang telah dianonimkan."
+        "a": "Fakta, merek dagang, dan dokumen merek Anda tetap milik Anda; platform, metode penyusunan pertanyaan, dan aturan penilaian adalah milik kami. Setiap koreksi yang dilakukan tim Anda — pesaing yang ditandai ulang, pertanyaan yang diubah redaksinya, tindakan yang dicatat — direkam beserta alasannya dan digunakan kembali, sehingga masukan itu menjadi aset proyek Anda. Setelah langganan berakhir, data Anda disimpan minimal 90 hari agar bisa diekspor atau dilanjutkan, dan setiap angka yang kami publikasikan berasal dari minimal 5 merek yang telah dianonimkan."
       },
       {
         "q": "Untuk siapa MemeCMO?",
@@ -279,7 +279,7 @@
     "hq_label": "KANTOR PUSAT",
     "hq_value": "Hong Kong · beroperasi di Asia Tenggara dan Amerika Serikat",
     "form_title": "Ajukan akses",
-    "form_sub": "Kami membalas dalam 24 jam.",
+    "form_sub": "Beri tahu kami merek dan pasarnya.",
     "f_name": "Nama",
     "f_name_ph": "Nama Anda",
     "f_company": "Perusahaan",
@@ -451,8 +451,8 @@
         "body": "Setiap tindakan yang Anda catat diberi tanggal dan diverifikasi sudah tayang. Pergerakan pada pertanyaan yang ditargetkan dibandingkan dengan pertanyaan yang tidak Anda sentuh, pada panel tetap yang sama; hanya kenaikan lebih dari 10 poin persentase di atas kontrol yang dihitung."
       },
       {
-        "title": "Model penilai yang diuji terhadap label manusia",
-        "body": "Jawaban dinilai oleh sebuah model, dan model itu diperiksa terhadap pelabelan buta oleh manusia di setiap bahasa. Model penilai baru hanya diadopsi jika hasilnya sejalan dengan label tersebut."
+        "title": "Setiap penilaian bisa dibuka",
+        "body": "Jawaban dinilai oleh sebuah model. Jawaban lengkap di balik setiap penilaian disimpan, sehingga Anda bisa membacanya dan memeriksanya. Saat model penilai berganti, laporan menyebutkannya dan angka baru memulai baseline baru."
       },
       {
         "title": "Jawaban yang gagal tidak pernah dianggap “tidak disebut”",
