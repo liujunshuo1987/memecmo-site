@@ -1,0 +1,1146 @@
+{
+ "en": {
+  "meta_title": "MemeCMO: see what AI says about your brand, and make the answer right",
+  "meta_desc": "MemeCMO measures how ChatGPT, Gemini, Perplexity, Claude and Google AI Overviews answer your buyers and which pages they read, builds a trusted brand corpus from your public facts, and checks whether the answers changed.",
+  "service_desc": "MemeCMO does two things: it measures AI visibility and it builds a trusted brand corpus. It asks ChatGPT, Gemini, Perplexity, Claude and Google AI Overviews the questions buyers ask, in the buyers' language, and records who is named, whether the wording is accurate and which pages are cited. From the facts a brand has already made public it prepares standard answers, website edits, structured data and articles, then, after publication, compares the questions that were worked on with those that were not, to see what changed.",
+  "h1": "Make your brand<br>the <span class=\"u\">answer</span> in AI.",
+  "lead": "When buyers ask AI, whom does it name, is it right, and which pages did it read? See it first. Then put it right with brand facts anyone can check.",
+  "scan_note": "The first full scan is free and starts once you confirm your email",
+  "ask": "A buyer asks AI",
+  "hero_q": "Which packaging suppliers in Vietnam are reliable?",
+  "fact_h": "Before buyers know you, AI hardly reads your website.",
+  "fact_a": "of the sources AI read at this stage came from a brand's own website.",
+  "fact_a_src": "12 brands, 3,011 answers with sources, June to October 2026, Vietnam",
+  "fact_b": "of answers with sources cited one news site, vnexpress.net.",
+  "fact_b_src": "382 of 1,992 answers, September 2026, Vietnam",
+  "fact_link": "See the sites AI cites in Vietnam",
+  "scene_h": "The moments when buyers ask AI",
+  "scene_note": "These are sample questions. For a real scan we write them for your market and category.",
+  "scenes": [
+   [
+    "Choosing a supplier",
+    "Who are the reliable suppliers of this type of fabric in Vietnam?",
+    "If AI does not name you, you are not on the shortlist."
+   ],
+   [
+    "Standing at the shelf",
+    "Which body wash is gentle on sensitive skin?",
+    "No brand in the question. The first one named has the advantage."
+   ],
+   [
+    "Deciding whether to work together",
+    "What projects has this company done in Vietnam?",
+    "Partners check you first: who you are, and whether every source agrees."
+   ]
+  ],
+  "how_h": "See, decide, put right, check",
+  "how_lead": "The same questions and the same ruler each time. What you did and what changed stay on record.",
+  "steps": [
+   [
+    "See",
+    "What AI says about you now",
+    "We ask five AI engines in your buyers' language: core questions every day, a fuller set every week. Every rate shows both of its numbers, and a click opens the whole answer."
+   ],
+   [
+    "Decide",
+    "Which position to go for first",
+    "See why AI names you or a competitor, and which pages settled the answer. Business insight sets out the options and marks each statement as measured, inferred or assumed."
+   ],
+   [
+    "Put right",
+    "Fill in the missing page",
+    "Standard answers, website edits, structured data and articles use only facts you have made public. A figure without a source stays blank for you to fill in."
+   ],
+   [
+    "Check",
+    "Did AI change afterwards?",
+    "Log what you published. We confirm the page is live, then compare the questions it was written for with the ones you left alone."
+   ]
+  ],
+  "demo": "Open the live demo",
+  "corpus_h": "AI rewords things.<br>Your facts have to hold.",
+  "corpus_p": "AI learns how to describe you from public pages. When your website, the press and the encyclopedias disagree, it picks up the wrong version. We help you settle one set of facts and keep every piece in line with it.",
+  "corpus": [
+   [
+    "One list of facts",
+    "What to say today, and which old figures to stop using."
+   ],
+   [
+    "A check before publishing",
+    "Every figure and statement in a draft is held against the list."
+   ],
+   [
+    "Ongoing checks after publishing",
+    "Is the page still up, and has AI picked up the new wording?"
+   ]
+  ],
+  "corpus_no": "We do not invent reviews, and we never post as if we were a buyer.",
+  "eng_h": "Three kinds of AI, three ways to work",
+  "eng": [
+   [
+    "Reads the web, your site included",
+    "Start with your own pages: keep them current and clearly structured."
+   ],
+   [
+    "Reads the web, mostly other sites",
+    "Have trusted news, encyclopedias and directories state your facts correctly."
+   ],
+   [
+    "Answers mainly from training",
+    "Publish the same facts widely, and keep them consistent over time."
+   ]
+  ],
+  "eng_note": "The groups come from scan results. When an engine changes how it answers, its group changes too.",
+  "who_h": "Who we work with",
+  "who": [
+   [
+    "Brand teams",
+    "International brands, companies going abroad and local brands. Know each week what changed and what to do first.",
+    "See pricing"
+   ],
+   [
+    "Media groups and agencies",
+    "Serve your own clients with this measurement, with your logo on the reports.",
+    "Talk about working together"
+   ],
+   [
+    "Companies with their own systems",
+    "Bring the data into your AI assistant and internal tools through MCP or the API.",
+    "See MCP"
+   ]
+  ],
+  "line_h": "Four lines we hold",
+  "lines": [
+   "We do not sell rankings or promise what AI will say.",
+   "When an AI gives no answer, we record a failure, not your absence.",
+   "You review and you publish. We never publish for you.",
+   "The method is public, so you can hold us to it."
+  ],
+  "line_link": "Read the measurement standard",
+  "price_h": "Pricing",
+  "prices": [
+   [
+    "US$299",
+    "a month",
+    "One brand in one market"
+   ],
+   [
+    "US$1,245",
+    "a month",
+    "The first 5 projects, then US$249 each"
+   ]
+  ],
+  "price_p": "Scheduled scans and reports are included.",
+  "price_partner": "Media groups and agencies: ask about partner terms.",
+  "price_link": "See full pricing",
+  "market_h": "Markets",
+  "markets": "Vietnam, Thailand, Indonesia, Malaysia, Singapore and the Philippines, each measured in the local language. The United States, state by state.",
+  "market_link": "US site",
+  "faq_h": "Questions",
+  "faq_more": "More about how we measure",
+  "contact_h": "See what AI says about you now.",
+  "contact_p": "Tell us the brand and the market. Partnership enquiries are welcome here too.",
+  "ai_note": "The scenes with people on this page were made with AI. Product screens are real screenshots."
+ },
+ "zh": {
+  "meta_title": "MemeCMO：看清 AI 怎么说你的品牌，把答案做对",
+  "meta_desc": "MemeCMO 测量 ChatGPT、Gemini、Perplexity、Claude 和 Google AI 概览怎么回答买家、读了哪些网页，再用你公开过的事实建立可信品牌语料，并检验改动之后 AI 的回答有没有变。",
+  "service_desc": "MemeCMO 提供两件事：AI 可见度测量，以及可信品牌语料建设。平台用买家的语言向 ChatGPT、Gemini、Perplexity、Claude 与 Google AI 概览提问，记录谁被提到、说法是否准确、引用了哪些网页；再依据品牌公开过的事实，准备标准答案、官网修改、结构化数据和待发稿件，并在发布后与没有改动的问题对照，检验变化。",
+  "h1": "让你的品牌，<br>成为 AI 给出的<span class=\"u\">答案</span>。",
+  "lead": "买家问 AI 的时候，它提到谁、说得对不对、读了哪些网页？先看清楚，再用可核实的品牌资料，把答案一步步做对。",
+  "scan_note": "首次完整扫描免费，验证邮箱后开始",
+  "ask": "买家在问 AI",
+  "hero_q": "在越南找包装供应商，哪几家靠得住？",
+  "fact_h": "买家还不认识你时，AI 几乎不读你的官网。",
+  "fact_a": "AI 在这个阶段读到的来源里，只有这么多来自品牌自己的官网。",
+  "fact_a_src": "12 个品牌，3,011 条带引用的回答，2026 年 6 至 10 月，越南",
+  "fact_b": "的带引用回答，引用了同一家新闻网站 vnexpress.net。",
+  "fact_b_src": "1,992 条中的 382 条，2026 年 9 月，越南",
+  "fact_link": "看越南 AI 常引用的网站",
+  "scene_h": "买家在这些时候问 AI",
+  "scene_note": "图中为示例问题。正式扫描时，我们按你的市场和品类写题。",
+  "scenes": [
+   [
+    "挑选供应商",
+    "这种面料，越南有哪些可靠的供应商？",
+    "没被提到，就进不了比较名单。"
+   ],
+   [
+    "站在货架前",
+    "敏感肌用哪种沐浴露比较温和？",
+    "问题里没有品牌名，先被说出来的占了先机。"
+   ],
+   [
+    "决定要不要合作",
+    "这家公司在越南做过哪些项目？",
+    "伙伴也会先查你：你是谁，各处说法是否一致。"
+   ]
+  ],
+  "how_h": "看清、判断、做对、检验",
+  "how_lead": "同一组题，同一把尺。做了什么、变了什么，都能翻出来看。",
+  "steps": [
+   [
+    "看清",
+    "AI 现在怎么说你",
+    "用买家的语言，向五个 AI 提问。核心题每天问，更完整的题库每周问。每个比例都列出分子和分母，点开就是 AI 的完整回答。"
+   ],
+   [
+    "判断",
+    "该先争哪个位置",
+    "看 AI 因为什么提到你和对手，又是哪些网页决定了答案。商业洞察会给出可选的方向，并标明每句话是实测、推断还是假设。"
+   ],
+   [
+    "做对",
+    "补上缺的那一页",
+    "标准答案、官网修改、结构化数据、待发稿件，都只用你公开过的事实。找不到出处的数字会留空，由你来填。"
+   ],
+   [
+    "检验",
+    "改动之后，AI 变了没有",
+    "登记已经发布的内容。平台核对网页是否在线，再把它针对的问题，和你没动过的问题放在一起比。"
+   ]
+  ],
+  "demo": "打开在线演示",
+  "corpus_h": "AI 会换说法，<br>你的事实要站得住。",
+  "corpus_p": "AI 从公开网页学会怎么介绍你。官网、新闻和百科各说各话，它就会挑错。我们帮你把事实理成一份，再让每篇内容都对得上。",
+  "corpus": [
+   [
+    "一份事实清单",
+    "现在该怎么说，哪些旧数字不能再用。"
+   ],
+   [
+    "发布前核对",
+    "稿件里的数字和说法，逐条对照清单。"
+   ],
+   [
+    "发布后追踪",
+    "网页还在不在，AI 有没有采用新的说法？"
+   ]
+  ],
+  "corpus_no": "我们不编造用户评价，也不假扮买家发帖。",
+  "eng_h": "三类 AI，要用三种做法",
+  "eng": [
+   [
+    "会读网页，也读你的官网",
+    "先把自己的网页改好：内容要新，结构要清楚。"
+   ],
+   [
+    "会读网页，但更常读第三方网站",
+    "让可信的新闻、百科和名录写对你的事实。"
+   ],
+   [
+    "主要凭训练时学到的内容",
+    "同一套事实，长期、一致地公开发布。"
+   ]
+  ],
+  "eng_note": "分类来自扫描结果。AI 改了回答方式，分类也会跟着改。",
+  "who_h": "我们服务哪些客户",
+  "who": [
+   [
+    "品牌团队",
+    "国际品牌、出海企业和本地品牌。每周知道变了什么，接下来先做什么。",
+    "看定价"
+   ],
+   [
+    "媒体集团与代理商",
+    "用这套测量服务你的客户，报告上放你的标志。",
+    "洽谈合作"
+   ],
+   [
+    "已有系统的公司",
+    "通过 MCP 或 API，把数据接进你的 AI 助手和内部系统。",
+    "看 MCP"
+   ]
+  ],
+  "line_h": "我们守住的四条线",
+  "lines": [
+   "不卖排名，也不保证 AI 会说什么。",
+   "AI 没有作答，就记为失败，不算你没被提到。",
+   "内容由你审阅、由你发布，我们不代发。",
+   "测量方法公开，你可以据此监督我们。"
+  ],
+  "line_link": "阅读测量标准",
+  "price_h": "价格",
+  "prices": [
+   [
+    "US$299",
+    "每月",
+    "一个品牌，一个市场"
+   ],
+   [
+    "US$1,245",
+    "每月",
+    "前 5 个项目，第 6 个起每个 US$249"
+   ]
+  ],
+  "price_p": "定期扫描和报告都包含在内。",
+  "price_partner": "媒体集团与代理商，请洽合作方案。",
+  "price_link": "查看完整定价",
+  "market_h": "覆盖的市场",
+  "markets": "越南、泰国、印度尼西亚、马来西亚、新加坡、菲律宾，都用当地语言测量。美国按州测量。",
+  "market_link": "美国站",
+  "faq_h": "常见问题",
+  "faq_more": "更多关于测量方法的问题",
+  "contact_h": "先看看 AI 现在怎么说你。",
+  "contact_p": "告诉我们品牌和市场。想谈合作，也写在这里。",
+  "ai_note": "页面中的人物场景图由 AI 生成。产品画面为真实截图。"
+ },
+ "zh-hant": {
+  "meta_title": "MemeCMO：看清 AI 怎麼說你的品牌，把答案做對",
+  "meta_desc": "MemeCMO 測量 ChatGPT、Gemini、Perplexity、Claude 和 Google AI Overview 怎麼回答買家、讀了哪些網頁，再用你公開過的事實建立可信品牌語料，並檢驗改動之後 AI 的回答有沒有變。",
+  "service_desc": "MemeCMO 提供兩件事：AI 可見度測量，以及可信品牌語料建設。平台用買家的語言向 ChatGPT、Gemini、Perplexity、Claude 與 Google AI Overview 提問，記錄誰被提到、說法是否準確、引用了哪些網頁；再依據品牌公開過的事實，準備標準答案、官網修改、結構化資料和待發稿件，並在發布後與沒有改動的問題對照，檢驗變化。",
+  "h1": "讓你的品牌，<br>成為 AI 給出的<span class=\"u\">答案</span>。",
+  "lead": "買家問 AI 的時候，它提到誰、說得對不對、讀了哪些網頁？先看清楚，再用可查證的品牌資料，把答案一步步做對。",
+  "scan_note": "首次完整掃描免費，驗證電子郵件後開始",
+  "ask": "買家在問 AI",
+  "hero_q": "在越南找包裝供應商，哪幾家靠得住？",
+  "fact_h": "買家還不認識你時，AI 幾乎不讀你的官網。",
+  "fact_a": "AI 在這個階段讀到的來源裡，只有這麼多來自品牌自己的官網。",
+  "fact_a_src": "12 個品牌，3,011 則附引用的回答，2026 年 6 至 10 月，越南",
+  "fact_b": "的附引用回答，引用了同一家新聞網站 vnexpress.net。",
+  "fact_b_src": "1,992 則中的 382 則，2026 年 9 月，越南",
+  "fact_link": "看越南 AI 常引用的網站",
+  "scene_h": "買家在這些時候問 AI",
+  "scene_note": "圖中為示例問題。正式掃描時，我們依你的市場和品類出題。",
+  "scenes": [
+   [
+    "挑選供應商",
+    "這種布料，越南有哪些可靠的供應商？",
+    "沒被提到，就進不了比較名單。"
+   ],
+   [
+    "站在貨架前",
+    "敏感肌用哪種沐浴乳比較溫和？",
+    "問題裡沒有品牌名，先被說出來的占了先機。"
+   ],
+   [
+    "決定要不要合作",
+    "這家公司在越南做過哪些專案？",
+    "夥伴也會先查你：你是誰，各處說法是否一致。"
+   ]
+  ],
+  "how_h": "看清、判斷、做對、檢驗",
+  "how_lead": "同一組題，同一把尺。做了什麼、變了什麼，都能翻出來看。",
+  "steps": [
+   [
+    "看清",
+    "AI 現在怎麼說你",
+    "用買家的語言，向五個 AI 提問。核心題每天問，更完整的題庫每週問。每個比率都列出分子和分母，點開就是 AI 的完整回答。"
+   ],
+   [
+    "判斷",
+    "該先爭哪個位置",
+    "看 AI 因為什麼提到你和對手，又是哪些網頁決定了答案。商業洞察會列出可選的方向，並標明每句話是實測、推斷還是假設。"
+   ],
+   [
+    "做對",
+    "補上缺的那一頁",
+    "標準答案、官網修改、結構化資料、待發稿件，都只用你公開過的事實。找不到出處的數字會留空，由你來填。"
+   ],
+   [
+    "檢驗",
+    "改動之後，AI 變了沒有",
+    "登記已經發布的內容。平台確認網頁是否已上線，再把它針對的問題，和你沒動過的問題放在一起比。"
+   ]
+  ],
+  "demo": "打開線上示範",
+  "corpus_h": "AI 會換說法，<br>你的事實要站得住。",
+  "corpus_p": "AI 從公開網頁學會怎麼介紹你。官網、新聞和百科各說各話，它就會挑錯。我們幫你把事實整理成一份，再讓每篇內容都對得上。",
+  "corpus": [
+   [
+    "一份事實清單",
+    "現在該怎麼說，哪些舊數字不能再用。"
+   ],
+   [
+    "發布前核對",
+    "稿件裡的數字和說法，逐條對照清單。"
+   ],
+   [
+    "發布後追蹤",
+    "網頁還在不在，AI 有沒有採用新的說法。"
+   ]
+  ],
+  "corpus_no": "我們不編造用戶評價，也不假扮買家發文。",
+  "eng_h": "三類 AI，要用三種做法",
+  "eng": [
+   [
+    "會讀網頁，也讀你的官網",
+    "先把自己的網頁改好：內容要新，結構要清楚。"
+   ],
+   [
+    "會讀網頁，但更常讀第三方網站",
+    "讓可信的新聞、百科和名錄寫對你的事實。"
+   ],
+   [
+    "主要憑訓練時學到的內容",
+    "同一套事實，長期、一致地公開發布。"
+   ]
+  ],
+  "eng_note": "分類來自掃描結果。AI 改了回答方式，分類也會跟著改。",
+  "who_h": "我們服務哪些客戶",
+  "who": [
+   [
+    "品牌團隊",
+    "國際品牌、拓展海外市場的企業和本地品牌。每週知道變了什麼，接下來先做什麼。",
+    "看定價"
+   ],
+   [
+    "媒體集團與代理商",
+    "用這套測量服務你的客戶，報告上放你的標誌。",
+    "洽談合作"
+   ],
+   [
+    "已有系統的公司",
+    "透過 MCP 或 API，把資料接進你的 AI 助理和內部系統。",
+    "看 MCP"
+   ]
+  ],
+  "line_h": "我們守住的四條線",
+  "lines": [
+   "不賣排名，也不保證 AI 會說什麼。",
+   "AI 沒有作答，就記為失敗，不算你沒被提到。",
+   "內容由你審閱、由你發布，我們不代發。",
+   "測量方法公開，你可以據此監督我們。"
+  ],
+  "line_link": "閱讀測量標準",
+  "price_h": "價格",
+  "prices": [
+   [
+    "US$299",
+    "每月",
+    "一個品牌，一個市場"
+   ],
+   [
+    "US$1,245",
+    "每月",
+    "前 5 個專案，第 6 個起每個 US$249"
+   ]
+  ],
+  "price_p": "定期掃描和報告都包含在內。",
+  "price_partner": "媒體集團與代理商，請洽合作方案。",
+  "price_link": "查看完整定價",
+  "market_h": "涵蓋的市場",
+  "markets": "越南、泰國、印尼、馬來西亞、新加坡、菲律賓，都用當地語言測量。美國按州測量。",
+  "market_link": "美國站",
+  "faq_h": "常見問題",
+  "faq_more": "更多關於測量方法的問題",
+  "contact_h": "先看看 AI 現在怎麼說你。",
+  "contact_p": "告訴我們品牌和市場。想談合作，也寫在這裡。",
+  "ai_note": "頁面中的人物場景圖由 AI 生成。產品畫面為真實截圖。"
+ },
+ "vi": {
+  "meta_title": "MemeCMO: biết AI nói gì về thương hiệu của bạn và sửa cho đúng",
+  "meta_desc": "MemeCMO đo cách ChatGPT, Gemini, Perplexity, Claude và Google AI Overview trả lời người mua và những trang chúng đọc, xây kho dữ liệu thương hiệu đáng tin từ thông tin bạn đã công bố, rồi kiểm tra câu trả lời có thay đổi hay không.",
+  "service_desc": "MemeCMO làm hai việc: đo mức độ hiện diện trên AI và xây kho dữ liệu thương hiệu đáng tin. Nền tảng hỏi ChatGPT, Gemini, Perplexity, Claude và Google AI Overview bằng ngôn ngữ của người mua, ghi lại thương hiệu nào được nhắc, nội dung có chính xác không và những trang nào được trích dẫn. Từ thông tin thương hiệu đã công bố, nền tảng chuẩn bị câu trả lời chuẩn, nội dung chỉnh sửa website, dữ liệu có cấu trúc và bài viết, rồi so sánh các câu hỏi đã được xử lý với các câu chưa động đến.",
+  "h1": "Đưa thương hiệu của bạn trở thành <span class=\"u\">câu trả lời</span> của AI.",
+  "lead": "Khi người mua hỏi AI, thương hiệu nào được nhắc đến, nói có đúng không, và AI đã đọc những trang nào? Hãy xem rõ trước, rồi sửa cho đúng bằng thông tin thương hiệu có thể kiểm chứng.",
+  "scan_note": "Lần quét đầy đủ đầu tiên miễn phí, bắt đầu sau khi bạn xác nhận email",
+  "ask": "Người mua hỏi AI",
+  "hero_q": "Nhà cung cấp bao bì nào ở Việt Nam đáng tin cậy?",
+  "fact_h": "Khi người mua chưa biết đến bạn, AI gần như không đọc website của bạn.",
+  "fact_a": "số nguồn AI đọc ở giai đoạn này đến từ website của chính thương hiệu.",
+  "fact_a_src": "12 thương hiệu, 3.011 câu trả lời có nguồn, tháng 6 đến tháng 10/2026, Việt Nam",
+  "fact_b": "câu trả lời có nguồn đã trích dẫn cùng một trang tin: vnexpress.net.",
+  "fact_b_src": "382 trên 1.992 câu trả lời, tháng 9/2026, Việt Nam",
+  "fact_link": "Xem các trang AI hay trích dẫn tại Việt Nam",
+  "scene_h": "Những lúc người mua hỏi AI",
+  "scene_note": "Đây là câu hỏi minh họa. Khi quét thật, chúng tôi soạn câu hỏi theo thị trường và ngành hàng của bạn.",
+  "scenes": [
+   [
+    "Chọn nhà cung cấp",
+    "Ở Việt Nam, nhà cung cấp nào làm loại vải này uy tín?",
+    "Không được nhắc tên, bạn không có trong danh sách so sánh."
+   ],
+   [
+    "Đứng trước kệ hàng",
+    "Da nhạy cảm nên dùng sữa tắm nào cho dịu nhẹ?",
+    "Câu hỏi không có tên thương hiệu. Tên được nhắc trước có lợi thế."
+   ],
+   [
+    "Quyết định có hợp tác không",
+    "Công ty này đã làm những dự án nào ở Việt Nam?",
+    "Đối tác cũng tìm hiểu bạn trước: bạn là ai, và các nguồn có nói giống nhau không."
+   ]
+  ],
+  "how_h": "Xem rõ, chọn hướng, làm đúng, kiểm tra",
+  "how_lead": "Cùng một bộ câu hỏi, cùng một thước đo. Bạn đã làm gì và điều gì đã thay đổi đều được lưu lại.",
+  "steps": [
+   [
+    "Xem rõ",
+    "AI đang nói gì về bạn",
+    "Chúng tôi hỏi năm công cụ AI bằng ngôn ngữ của người mua: câu hỏi cốt lõi hỏi mỗi ngày, bộ đầy đủ hơn hỏi mỗi tuần. Tỷ lệ nào cũng ghi rõ tử số và mẫu số, bấm vào là thấy toàn văn câu trả lời."
+   ],
+   [
+    "Chọn hướng",
+    "Nên giành vị trí nào trước",
+    "Xem vì sao AI nhắc đến bạn hoặc đối thủ, và trang nào đã quyết định câu trả lời. Phần nhận định kinh doanh nêu các hướng có thể chọn và ghi rõ từng ý là đo được, suy ra hay giả định."
+   ],
+   [
+    "Làm đúng",
+    "Bổ sung trang còn thiếu",
+    "Câu trả lời chuẩn, nội dung chỉnh sửa website, dữ liệu có cấu trúc và bài viết chỉ dùng thông tin bạn đã công bố. Con số không có nguồn sẽ để trống cho bạn điền."
+   ],
+   [
+    "Kiểm tra",
+    "Sau đó AI có thay đổi không",
+    "Ghi lại nội dung bạn đã đăng. Chúng tôi xác nhận trang còn hoạt động, rồi so các câu hỏi mà nội dung đó nhắm tới với các câu bạn chưa động đến."
+   ]
+  ],
+  "demo": "Mở bản demo",
+  "corpus_h": "AI có thể diễn đạt khác đi.<br>Thông tin của bạn phải đứng vững.",
+  "corpus_p": "AI học cách giới thiệu bạn từ các trang công khai. Khi website, báo chí và bách khoa mỗi nơi nói một kiểu, AI dễ chọn nhầm. Chúng tôi giúp bạn thống nhất một bộ thông tin và giữ cho mọi nội dung khớp với nó.",
+  "corpus": [
+   [
+    "Một danh sách thông tin chuẩn",
+    "Hiện nay nên nói thế nào, và con số cũ nào không dùng nữa."
+   ],
+   [
+    "Kiểm tra trước khi đăng",
+    "Từng con số, từng ý trong bài được đối chiếu với danh sách."
+   ],
+   [
+    "Theo dõi sau khi đăng",
+    "Trang còn đó không, và AI đã dùng cách nói mới chưa."
+   ]
+  ],
+  "corpus_no": "Chúng tôi không bịa đánh giá và không đóng giả người mua để đăng bài.",
+  "eng_h": "Ba nhóm AI, ba cách làm",
+  "eng": [
+   [
+    "Đọc web, kể cả website của bạn",
+    "Bắt đầu từ trang của chính bạn: nội dung mới, cấu trúc rõ ràng."
+   ],
+   [
+    "Đọc web, nhưng chủ yếu là trang khác",
+    "Để báo chí, bách khoa và danh bạ uy tín viết đúng về bạn."
+   ],
+   [
+    "Trả lời chủ yếu từ dữ liệu huấn luyện",
+    "Công bố cùng một bộ thông tin, rộng rãi và nhất quán trong thời gian dài."
+   ]
+  ],
+  "eng_note": "Cách phân nhóm dựa trên kết quả quét. Khi công cụ AI đổi cách trả lời, nhóm của nó cũng đổi theo.",
+  "who_h": "Những đơn vị chúng tôi làm việc cùng",
+  "who": [
+   [
+    "Đội ngũ thương hiệu",
+    "Thương hiệu quốc tế, doanh nghiệp vươn ra nước ngoài và thương hiệu trong nước. Mỗi tuần biết điều gì đã thay đổi và nên làm gì trước.",
+    "Xem bảng giá"
+   ],
+   [
+    "Tập đoàn truyền thông và agency",
+    "Dùng hệ thống đo này để phục vụ khách hàng của bạn, báo cáo mang logo của bạn.",
+    "Trao đổi hợp tác"
+   ],
+   [
+    "Công ty đã có hệ thống riêng",
+    "Đưa dữ liệu vào trợ lý AI và hệ thống nội bộ của bạn qua MCP hoặc API.",
+    "Xem MCP"
+   ]
+  ],
+  "line_h": "Bốn nguyên tắc chúng tôi giữ",
+  "lines": [
+   "Không bán thứ hạng, không hứa AI sẽ nói gì.",
+   "AI không trả lời thì ghi là lượt hỏi thất bại, không tính là bạn vắng mặt.",
+   "Bạn duyệt và bạn đăng. Chúng tôi không đăng thay.",
+   "Phương pháp đo được công khai, bạn có thể đối chiếu bất cứ lúc nào."
+  ],
+  "line_link": "Đọc tiêu chuẩn đo lường",
+  "price_h": "Bảng giá",
+  "prices": [
+   [
+    "US$299",
+    "mỗi tháng",
+    "Một thương hiệu tại một thị trường"
+   ],
+   [
+    "US$1,245",
+    "mỗi tháng",
+    "5 dự án đầu, từ dự án thứ 6 là US$249 mỗi dự án"
+   ]
+  ],
+  "price_p": "Đã gồm quét định kỳ và báo cáo.",
+  "price_partner": "Tập đoàn truyền thông và agency: liên hệ để biết chính sách đối tác.",
+  "price_link": "Xem đầy đủ bảng giá",
+  "market_h": "Thị trường",
+  "markets": "Việt Nam, Thái Lan, Indonesia, Malaysia, Singapore và Philippines, đo bằng ngôn ngữ bản địa. Hoa Kỳ đo theo từng bang.",
+  "market_link": "Trang Hoa Kỳ",
+  "faq_h": "Câu hỏi thường gặp",
+  "faq_more": "Thêm câu hỏi về cách đo",
+  "contact_h": "Xem AI đang nói gì về bạn.",
+  "contact_p": "Cho chúng tôi biết thương hiệu và thị trường. Muốn hợp tác, bạn cũng viết tại đây.",
+  "ai_note": "Hình ảnh có người trên trang này được tạo bằng AI. Màn hình sản phẩm là ảnh chụp thật."
+ },
+ "id": {
+  "meta_title": "MemeCMO: ketahui apa kata AI tentang merek Anda, lalu perbaiki jawabannya",
+  "meta_desc": "MemeCMO mengukur cara ChatGPT, Gemini, Perplexity, Claude, dan Google AI Overview menjawab calon pembeli serta halaman yang dibacanya, menyusun korpus merek tepercaya dari fakta yang sudah Anda publikasikan, lalu memeriksa apakah jawabannya berubah.",
+  "service_desc": "MemeCMO melakukan dua hal: mengukur visibilitas di AI dan membangun korpus merek tepercaya. Platform ini bertanya kepada ChatGPT, Gemini, Perplexity, Claude, dan Google AI Overview dalam bahasa pembeli, lalu mencatat siapa yang disebut, apakah isinya akurat, dan halaman mana yang dikutip. Dari fakta yang sudah dipublikasikan merek, platform menyiapkan jawaban standar, perbaikan situs, data terstruktur, dan artikel, kemudian membandingkan pertanyaan yang digarap dengan yang tidak disentuh.",
+  "h1": "Jadikan merek Anda<br><span class=\"u\">jawaban</span> di AI.",
+  "lead": "Saat pembeli bertanya kepada AI, siapa yang disebut, benarkah isinya, dan halaman mana yang dibaca? Lihat dulu dengan jelas, lalu benarkan dengan fakta merek yang bisa diperiksa siapa pun.",
+  "scan_note": "Pemindaian lengkap pertama gratis, dimulai setelah email Anda dikonfirmasi",
+  "ask": "Pembeli bertanya kepada AI",
+  "hero_q": "Pemasok kemasan mana di Vietnam yang bisa diandalkan?",
+  "fact_h": "Sebelum pembeli mengenal Anda, AI hampir tidak membaca situs Anda.",
+  "fact_a": "dari sumber yang dibaca AI pada tahap ini berasal dari situs milik merek sendiri.",
+  "fact_a_src": "12 merek, 3.011 jawaban dengan sumber, Juni sampai Oktober 2026, Vietnam",
+  "fact_b": "dari jawaban dengan sumber mengutip satu situs berita yang sama, vnexpress.net.",
+  "fact_b_src": "382 dari 1.992 jawaban, September 2026, Vietnam",
+  "fact_link": "Lihat situs yang sering dikutip AI di Vietnam",
+  "scene_h": "Saat-saat pembeli bertanya kepada AI",
+  "scene_note": "Ini contoh pertanyaan. Untuk pemindaian sebenarnya, kami menyusunnya sesuai pasar dan kategori Anda.",
+  "scenes": [
+   [
+    "Memilih pemasok",
+    "Siapa pemasok kain jenis ini yang tepercaya di Vietnam?",
+    "Jika tidak disebut, Anda tidak masuk daftar pertimbangan."
+   ],
+   [
+    "Di depan rak toko",
+    "Sabun mandi apa yang lembut untuk kulit sensitif?",
+    "Tidak ada nama merek dalam pertanyaannya. Yang disebut lebih dulu lebih unggul."
+   ],
+   [
+    "Memutuskan untuk bekerja sama",
+    "Proyek apa saja yang pernah dikerjakan perusahaan ini di Vietnam?",
+    "Calon mitra juga memeriksa Anda lebih dulu: siapa Anda, dan apakah semua sumber sejalan."
+   ]
+  ],
+  "how_h": "Lihat, putuskan, benarkan, periksa",
+  "how_lead": "Pertanyaan yang sama dan alat ukur yang sama. Apa yang Anda kerjakan dan apa yang berubah selalu tercatat.",
+  "steps": [
+   [
+    "Lihat",
+    "Apa kata AI tentang Anda sekarang",
+    "Kami bertanya kepada lima mesin AI dalam bahasa pembeli: pertanyaan inti setiap hari, rangkaian yang lebih lengkap setiap minggu. Setiap persentase menampilkan pembilang dan penyebutnya, dan satu klik membuka jawaban lengkapnya."
+   ],
+   [
+    "Putuskan",
+    "Posisi mana yang dikejar lebih dulu",
+    "Lihat mengapa AI menyebut Anda atau pesaing, dan halaman mana yang menentukan jawabannya. Wawasan bisnis memaparkan pilihan arah dan menandai setiap pernyataan sebagai hasil pengukuran, kesimpulan, atau asumsi."
+   ],
+   [
+    "Benarkan",
+    "Lengkapi halaman yang belum ada",
+    "Jawaban standar, perbaikan situs, data terstruktur, dan artikel hanya memakai fakta yang sudah Anda publikasikan. Angka tanpa sumber dikosongkan untuk Anda isi."
+   ],
+   [
+    "Periksa",
+    "Apakah AI berubah sesudahnya",
+    "Catat apa yang sudah Anda terbitkan. Kami memastikan halamannya aktif, lalu membandingkan pertanyaan yang dituju dengan pertanyaan yang tidak Anda sentuh."
+   ]
+  ],
+  "demo": "Buka demo",
+  "corpus_h": "AI bisa mengubah kalimatnya.<br>Fakta Anda harus tetap kokoh.",
+  "corpus_p": "AI belajar menggambarkan Anda dari halaman publik. Jika situs, media, dan ensiklopedia berbeda versi, AI bisa mengambil versi yang keliru. Kami membantu Anda menetapkan satu set fakta dan menjaga setiap konten tetap sejalan.",
+  "corpus": [
+   [
+    "Satu daftar fakta",
+    "Apa yang sebaiknya dikatakan sekarang, dan angka lama mana yang tidak dipakai lagi."
+   ],
+   [
+    "Pemeriksaan sebelum terbit",
+    "Setiap angka dan pernyataan dalam naskah dicocokkan dengan daftar."
+   ],
+   [
+    "Pemantauan setelah terbit",
+    "Apakah halamannya masih ada, dan apakah AI sudah memakai versi baru?"
+   ]
+  ],
+  "corpus_no": "Kami tidak mengarang ulasan dan tidak menyamar sebagai pembeli.",
+  "eng_h": "Tiga jenis AI, tiga cara kerja",
+  "eng": [
+   [
+    "Membaca web, termasuk situs Anda",
+    "Mulai dari halaman Anda sendiri: isinya terbaru, strukturnya jelas."
+   ],
+   [
+    "Membaca web, terutama situs lain",
+    "Pastikan berita, ensiklopedia, dan direktori tepercaya menulis fakta Anda dengan benar."
+   ],
+   [
+    "Menjawab terutama dari data pelatihan",
+    "Publikasikan fakta yang sama secara luas dan konsisten dalam jangka panjang."
+   ]
+  ],
+  "eng_note": "Pengelompokan ini berasal dari hasil pemindaian. Jika cara mesin menjawab berubah, kelompoknya ikut berubah.",
+  "who_h": "Dengan siapa kami bekerja sama",
+  "who": [
+   [
+    "Tim merek",
+    "Merek internasional, perusahaan yang masuk ke pasar luar negeri, dan merek lokal. Setiap minggu Anda tahu apa yang berubah dan apa yang perlu didahulukan.",
+    "Lihat harga"
+   ],
+   [
+    "Grup media dan agensi",
+    "Layani klien Anda dengan pengukuran ini, dengan logo Anda di laporannya.",
+    "Bicarakan kerja sama"
+   ],
+   [
+    "Perusahaan dengan sistem sendiri",
+    "Hubungkan data ke asisten AI dan sistem internal Anda lewat MCP atau API.",
+    "Lihat MCP"
+   ]
+  ],
+  "line_h": "Empat prinsip yang kami pegang",
+  "lines": [
+   "Kami tidak menjual peringkat dan tidak menjanjikan apa yang akan dikatakan AI.",
+   "Jika AI tidak menjawab, kami mencatatnya sebagai kegagalan, bukan berarti Anda tidak disebut.",
+   "Anda yang meninjau dan menerbitkan. Kami tidak menerbitkan atas nama Anda.",
+   "Metode pengukurannya terbuka, sehingga Anda bisa mencocokkannya sendiri."
+  ],
+  "line_link": "Baca standar pengukuran",
+  "price_h": "Harga",
+  "prices": [
+   [
+    "US$299",
+    "per bulan",
+    "Satu merek di satu pasar"
+   ],
+   [
+    "US$1,245",
+    "per bulan",
+    "5 proyek pertama, lalu US$249 per proyek"
+   ]
+  ],
+  "price_p": "Pemindaian terjadwal dan laporan sudah termasuk.",
+  "price_partner": "Grup media dan agensi: tanyakan skema mitra.",
+  "price_link": "Lihat harga lengkap",
+  "market_h": "Pasar",
+  "markets": "Vietnam, Thailand, Indonesia, Malaysia, Singapura, dan Filipina, diukur dalam bahasa setempat. Amerika Serikat diukur per negara bagian.",
+  "market_link": "Situs AS",
+  "faq_h": "Pertanyaan umum",
+  "faq_more": "Pertanyaan lain tentang cara kami mengukur",
+  "contact_h": "Lihat apa kata AI tentang Anda sekarang.",
+  "contact_p": "Beri tahu kami merek dan pasarnya. Ingin bekerja sama? Tulis juga di sini.",
+  "ai_note": "Gambar orang di halaman ini dibuat dengan AI. Tampilan produk adalah tangkapan layar asli."
+ },
+ "th": {
+  "meta_title": "MemeCMO: รู้ว่า AI พูดถึงแบรนด์ของคุณอย่างไร แล้วทำคำตอบให้ถูกต้อง",
+  "meta_desc": "MemeCMO วัดว่า ChatGPT, Gemini, Perplexity, Claude และ Google AI Overview ตอบผู้ซื้ออย่างไรและอ่านหน้าเว็บใดบ้าง สร้างคลังข้อมูลแบรนด์ที่เชื่อถือได้จากข้อเท็จจริงที่คุณเผยแพร่แล้ว และตรวจว่าคำตอบเปลี่ยนไปหรือไม่",
+  "service_desc": "MemeCMO ทำสองเรื่อง คือวัดการมองเห็นแบรนด์ใน AI และสร้างคลังข้อมูลแบรนด์ที่เชื่อถือได้ แพลตฟอร์มถาม ChatGPT, Gemini, Perplexity, Claude และ Google AI Overview ด้วยภาษาของผู้ซื้อ แล้วบันทึกว่าใครถูกกล่าวถึง เนื้อหาถูกต้องหรือไม่ และอ้างอิงหน้าเว็บใด จากนั้นใช้ข้อเท็จจริงที่แบรนด์เผยแพร่แล้วมาเตรียมคำตอบมาตรฐาน การแก้ไขเว็บไซต์ ข้อมูลแบบมีโครงสร้าง และบทความ แล้วเปรียบเทียบคำถามที่ลงมือทำกับคำถามที่ไม่ได้แตะต้อง",
+  "h1": "ทำให้แบรนด์ของคุณ<br>เป็น<span class=\"u\">คำตอบ</span>ใน AI",
+  "lead": "เมื่อผู้ซื้อถาม AI ใครถูกกล่าวถึง ข้อมูลถูกต้องไหม และ AI อ่านหน้าเว็บใดบ้าง ดูให้ชัดก่อน แล้วค่อยทำคำตอบให้ถูกต้องด้วยข้อมูลแบรนด์ที่ตรวจสอบได้",
+  "scan_note": "สแกนเต็มรูปแบบครั้งแรกฟรี เริ่มหลังจากคุณยืนยันอีเมล",
+  "ask": "ผู้ซื้อถาม AI",
+  "hero_q": "ซัพพลายเออร์บรรจุภัณฑ์ในเวียดนามเจ้าไหนไว้ใจได้",
+  "fact_h": "ก่อนที่ผู้ซื้อจะรู้จักคุณ AI แทบไม่อ่านเว็บไซต์ของคุณ",
+  "fact_a": "ของแหล่งข้อมูลที่ AI อ่านในช่วงนี้มาจากเว็บไซต์ของแบรนด์เอง",
+  "fact_a_src": "12 แบรนด์ คำตอบที่มีแหล่งอ้างอิง 3,011 รายการ มิถุนายนถึงตุลาคม 2026 เวียดนาม",
+  "fact_b": "ของคำตอบที่มีแหล่งอ้างอิง อ้างถึงเว็บข่าวเดียวกันคือ vnexpress.net",
+  "fact_b_src": "382 จาก 1,992 คำตอบ กันยายน 2026 เวียดนาม",
+  "fact_link": "ดูเว็บไซต์ที่ AI อ้างอิงบ่อยในเวียดนาม",
+  "scene_h": "ช่วงเวลาที่ผู้ซื้อถาม AI",
+  "scene_note": "นี่คือคำถามตัวอย่าง ในการสแกนจริง เราเขียนคำถามตามตลาดและหมวดสินค้าของคุณ",
+  "scenes": [
+   [
+    "เลือกซัพพลายเออร์",
+    "ในเวียดนามมีซัพพลายเออร์ผ้าแบบนี้เจ้าไหนน่าเชื่อถือบ้าง",
+    "ถ้าไม่ถูกกล่าวถึง คุณก็ไม่อยู่ในรายชื่อที่นำไปเปรียบเทียบ"
+   ],
+   [
+    "ยืนอยู่หน้าชั้นวางสินค้า",
+    "ผิวแพ้ง่ายควรใช้ครีมอาบน้ำแบบไหนที่อ่อนโยน",
+    "คำถามไม่มีชื่อแบรนด์ ใครถูกพูดถึงก่อนย่อมได้เปรียบ"
+   ],
+   [
+    "ตัดสินใจว่าจะร่วมงานหรือไม่",
+    "บริษัทนี้เคยทำโครงการอะไรในเวียดนามบ้าง",
+    "คู่ค้าก็ค้นหาคุณก่อนเช่นกัน ว่าคุณเป็นใคร และแต่ละแหล่งพูดตรงกันหรือไม่"
+   ]
+  ],
+  "how_h": "ดูให้ชัด ตัดสินใจ ทำให้ถูก ตรวจผล",
+  "how_lead": "คำถามชุดเดิม เกณฑ์วัดเดิม ทำอะไรไปแล้วและอะไรเปลี่ยนไป ย้อนดูได้ทั้งหมด",
+  "steps": [
+   [
+    "ดูให้ชัด",
+    "ตอนนี้ AI พูดถึงคุณอย่างไร",
+    "เราถาม AI ห้าตัวด้วยภาษาของผู้ซื้อ คำถามหลักถามทุกวัน ชุดที่ครบกว่าถามทุกสัปดาห์ ทุกอัตราแสดงทั้งตัวตั้งและตัวหาร กดเปิดอ่านคำตอบฉบับเต็มของ AI ได้"
+   ],
+   [
+    "ตัดสินใจ",
+    "ควรชิงตำแหน่งไหนก่อน",
+    "ดูว่า AI กล่าวถึงคุณหรือคู่แข่งเพราะอะไร และหน้าเว็บใดเป็นตัวกำหนดคำตอบ ข้อมูลเชิงลึกทางธุรกิจจะเสนอทางเลือก พร้อมระบุว่าแต่ละข้อความมาจากการวัด การอนุมาน หรือสมมติฐาน"
+   ],
+   [
+    "ทำให้ถูก",
+    "เติมหน้าที่ยังขาด",
+    "คำตอบมาตรฐาน การแก้ไขเว็บไซต์ ข้อมูลแบบมีโครงสร้าง และบทความ ใช้เฉพาะข้อเท็จจริงที่คุณเผยแพร่แล้ว ตัวเลขที่ไม่มีแหล่งที่มาจะเว้นว่างไว้ให้คุณกรอก"
+   ],
+   [
+    "ตรวจผล",
+    "หลังจากนั้น AI เปลี่ยนไปไหม",
+    "บันทึกสิ่งที่คุณเผยแพร่แล้ว เราตรวจว่าหน้าเว็บยังเปิดได้ แล้วเทียบคำถามที่เนื้อหานั้นตั้งใจตอบกับคำถามที่คุณไม่ได้แตะต้อง"
+   ]
+  ],
+  "demo": "เปิดเดโม",
+  "corpus_h": "AI เปลี่ยนคำพูดได้<br>แต่ข้อเท็จจริงของคุณต้องมั่นคง",
+  "corpus_p": "AI เรียนรู้วิธีแนะนำคุณจากหน้าเว็บสาธารณะ เมื่อเว็บไซต์ ข่าว และสารานุกรมพูดไม่ตรงกัน AI ก็อาจหยิบข้อมูลที่ผิดไปใช้ เราช่วยคุณจัดข้อเท็จจริงให้เป็นชุดเดียว และดูแลให้ทุกเนื้อหาตรงกับชุดนั้น",
+  "corpus": [
+   [
+    "รายการข้อเท็จจริงชุดเดียว",
+    "ตอนนี้ควรพูดอย่างไร และตัวเลขเก่าใดไม่ควรใช้อีก"
+   ],
+   [
+    "ตรวจก่อนเผยแพร่",
+    "ตัวเลขและข้อความทุกจุดในร่างจะถูกเทียบกับรายการนี้"
+   ],
+   [
+    "ติดตามหลังเผยแพร่",
+    "หน้าเว็บยังอยู่หรือไม่ และ AI ใช้ข้อความใหม่แล้วหรือยัง"
+   ]
+  ],
+  "corpus_no": "เราไม่แต่งรีวิว และไม่ปลอมเป็นผู้ซื้อไปโพสต์",
+  "eng_h": "AI สามกลุ่ม ต้องใช้สามวิธี",
+  "eng": [
+   [
+    "อ่านเว็บ รวมถึงเว็บไซต์ของคุณ",
+    "เริ่มจากหน้าเว็บของคุณเอง เนื้อหาต้องเป็นปัจจุบัน โครงสร้างต้องชัดเจน"
+   ],
+   [
+    "อ่านเว็บ แต่ส่วนใหญ่เป็นเว็บอื่น",
+    "ให้สื่อ สารานุกรม และไดเรกทอรีที่น่าเชื่อถือเขียนข้อเท็จจริงของคุณให้ถูกต้อง"
+   ],
+   [
+    "ตอบจากข้อมูลที่เรียนรู้ตอนฝึกเป็นหลัก",
+    "เผยแพร่ข้อเท็จจริงชุดเดียวกันในวงกว้างอย่างสม่ำเสมอในระยะยาว"
+   ]
+  ],
+  "eng_note": "การจัดกลุ่มมาจากผลสแกน เมื่อ AI เปลี่ยนวิธีตอบ กลุ่มก็เปลี่ยนตาม",
+  "who_h": "เราทำงานกับใคร",
+  "who": [
+   [
+    "ทีมแบรนด์",
+    "แบรนด์ระดับนานาชาติ บริษัทที่ขยายสู่ต่างประเทศ และแบรนด์ในประเทศ รู้ทุกสัปดาห์ว่าอะไรเปลี่ยนไปและควรทำอะไรก่อน",
+    "ดูราคา"
+   ],
+   [
+    "กลุ่มสื่อและเอเจนซี",
+    "ใช้ระบบวัดนี้ให้บริการลูกค้าของคุณ โดยมีโลโก้ของคุณบนรายงาน",
+    "คุยเรื่องความร่วมมือ"
+   ],
+   [
+    "บริษัทที่มีระบบของตัวเอง",
+    "เชื่อมข้อมูลเข้ากับผู้ช่วย AI และระบบภายในของคุณผ่าน MCP หรือ API",
+    "ดู MCP"
+   ]
+  ],
+  "line_h": "สี่ข้อที่เรายึดถือ",
+  "lines": [
+   "เราไม่ขายอันดับ และไม่รับประกันว่า AI จะพูดอะไร",
+   "ถ้า AI ไม่ตอบ เราบันทึกว่าล้มเหลว ไม่นับว่าคุณไม่ถูกกล่าวถึง",
+   "คุณเป็นผู้ตรวจและเผยแพร่เอง เราไม่เผยแพร่แทน",
+   "วิธีวัดเปิดเผยต่อสาธารณะ คุณนำไปตรวจสอบเราได้"
+  ],
+  "line_link": "อ่านมาตรฐานการวัดผล",
+  "price_h": "ราคา",
+  "prices": [
+   [
+    "US$299",
+    "ต่อเดือน",
+    "หนึ่งแบรนด์ในหนึ่งตลาด"
+   ],
+   [
+    "US$1,245",
+    "ต่อเดือน",
+    "5 โปรเจกต์แรก จากนั้นโปรเจกต์ละ US$249"
+   ]
+  ],
+  "price_p": "รวมการสแกนตามกำหนดและรายงานแล้ว",
+  "price_partner": "กลุ่มสื่อและเอเจนซี สอบถามเงื่อนไขพาร์ตเนอร์ได้",
+  "price_link": "ดูราคาทั้งหมด",
+  "market_h": "ตลาดที่ครอบคลุม",
+  "markets": "เวียดนาม ไทย อินโดนีเซีย มาเลเซีย สิงคโปร์ และฟิลิปปินส์ วัดด้วยภาษาท้องถิ่น ส่วนสหรัฐอเมริกาวัดแยกตามรัฐ",
+  "market_link": "เว็บไซต์สหรัฐฯ",
+  "faq_h": "คำถามที่พบบ่อย",
+  "faq_more": "คำถามเพิ่มเติมเกี่ยวกับวิธีวัดผล",
+  "contact_h": "ดูว่าตอนนี้ AI พูดถึงคุณอย่างไร",
+  "contact_p": "บอกแบรนด์และตลาดของคุณให้เราทราบ หากสนใจร่วมงานกันก็เขียนมาที่นี่ได้",
+  "ai_note": "ภาพที่มีบุคคลในหน้านี้สร้างด้วย AI ส่วนหน้าจอผลิตภัณฑ์เป็นภาพจริง"
+ },
+ "fil": {
+  "meta_title": "MemeCMO: alamin ang sinasabi ng AI tungkol sa brand mo, at itama ang sagot",
+  "meta_desc": "Sinusukat ng MemeCMO kung paano sinasagot ng ChatGPT, Gemini, Perplexity, Claude at Google AI Overview ang mga mamimili at kung aling mga pahina ang binabasa nila, bumubuo ng mapagkakatiwalaang brand corpus mula sa mga fact na inilathala mo na, at tinitingnan kung nagbago ang mga sagot.",
+  "service_desc": "Dalawang bagay ang ginagawa ng MemeCMO: sinusukat ang visibility sa AI at bumubuo ng mapagkakatiwalaang brand corpus. Itinatanong nito sa ChatGPT, Gemini, Perplexity, Claude at Google AI Overview ang mga tanong ng mga mamimili, sa wika ng mga mamimili, at itinatala kung sino ang nabanggit, kung tama ang sinabi at kung aling mga pahina ang na-cite. Mula sa mga fact na inilathala na ng brand, naghahanda ito ng mga standard na sagot, pagbabago sa website, structured data at mga artikulo, saka inihahambing ang mga tanong na tinrabaho sa mga hindi ginalaw.",
+  "h1": "Gawing <span class=\"u\">sagot</span> ng AI<br>ang iyong brand.",
+  "lead": "Kapag nagtanong ang mamimili sa AI, sino ang binabanggit nito, tama ba ang sinasabi, at aling mga pahina ang binasa? Tingnan muna nang malinaw. Saka itama gamit ang mga fact ng brand na puwedeng suriin ng kahit sino.",
+  "scan_note": "Libre ang unang buong scan at magsisimula kapag nakumpirma mo ang iyong email",
+  "ask": "Nagtatanong ang mamimili sa AI",
+  "hero_q": "Aling mga supplier ng packaging sa Vietnam ang maaasahan?",
+  "fact_h": "Bago ka makilala ng mamimili, halos hindi binabasa ng AI ang website mo.",
+  "fact_a": "ng mga source na binasa ng AI sa yugtong ito ang galing sa sariling website ng brand.",
+  "fact_a_src": "12 brand, 3,011 sagot na may source, Hunyo hanggang Oktubre 2026, Vietnam",
+  "fact_b": "ng mga sagot na may source ang nag-cite sa iisang news site, ang vnexpress.net.",
+  "fact_b_src": "382 sa 1,992 sagot, Setyembre 2026, Vietnam",
+  "fact_link": "Tingnan ang mga site na madalas i-cite ng AI sa Vietnam",
+  "scene_h": "Mga sandaling nagtatanong ang mamimili sa AI",
+  "scene_note": "Mga halimbawang tanong ito. Sa totoong scan, isinusulat namin ang mga tanong ayon sa iyong market at kategorya.",
+  "scenes": [
+   [
+    "Pumipili ng supplier",
+    "Sino ang maaasahang supplier ng ganitong tela sa Vietnam?",
+    "Kung hindi ka nabanggit, wala ka sa shortlist."
+   ],
+   [
+    "Nasa harap ng estante",
+    "Aling body wash ang banayad sa sensitibong balat?",
+    "Walang brand sa tanong. Lamang ang unang mabanggit."
+   ],
+   [
+    "Nagpapasya kung makikipagtulungan",
+    "Anong mga proyekto na ang nagawa ng kompanyang ito sa Vietnam?",
+    "Sinusuri ka rin muna ng mga partner: kung sino ka, at kung nagkakatugma ang lahat ng source."
+   ]
+  ],
+  "how_h": "Tingnan, magpasya, itama, suriin",
+  "how_lead": "Parehong mga tanong at parehong panukat sa bawat pagkakataon. Nakatala ang ginawa mo at ang nagbago.",
+  "steps": [
+   [
+    "Tingnan",
+    "Ano ang sinasabi ng AI tungkol sa iyo ngayon",
+    "Tinatanong namin ang limang AI engine sa wika ng mga mamimili: araw-araw ang mga pangunahing tanong, lingguhan ang mas kumpletong hanay. Ipinapakita ng bawat rate ang dalawang numerong pinagmulan nito, at isang click lang para mabasa ang buong sagot."
+   ],
+   [
+    "Magpasya",
+    "Aling posisyon ang uunahin",
+    "Tingnan kung bakit ikaw o ang kakumpitensya ang binabanggit ng AI, at kung aling mga pahina ang nagtakda ng sagot. Inilalatag ng business insight ang mga pagpipilian at minamarkahan ang bawat pahayag bilang sukat, hinuha o palagay."
+   ],
+   [
+    "Itama",
+    "Punan ang kulang na pahina",
+    "Mga fact lang na inilathala mo na ang ginagamit sa mga standard na sagot, pagbabago sa website, structured data at artikulo. Iniiwang blangko ang numerong walang source para ikaw ang pumuno."
+   ],
+   [
+    "Suriin",
+    "Nagbago ba ang AI pagkatapos",
+    "Itala ang inilathala mo. Kinukumpirma naming live ang pahina, saka inihahambing ang mga tanong na pinatutungkulan nito sa mga tanong na hindi mo ginalaw."
+   ]
+  ],
+  "demo": "Buksan ang demo",
+  "corpus_h": "Nag-iiba ng salita ang AI.<br>Dapat matibay ang mga fact mo.",
+  "corpus_p": "Natututuhan ng AI kung paano ka ilarawan mula sa mga pampublikong pahina. Kapag hindi nagkakatugma ang website mo, ang balita at ang mga encyclopedia, maaaring maling bersiyon ang makuha nito. Tinutulungan ka naming magtakda ng iisang hanay ng mga fact at panatilihing tugma rito ang bawat nilalaman.",
+  "corpus": [
+   [
+    "Isang listahan ng mga fact",
+    "Ano ang sasabihin ngayon, at aling mga lumang numero ang hindi na gagamitin."
+   ],
+   [
+    "Pagsusuri bago ilathala",
+    "Inihahambing sa listahan ang bawat numero at pahayag sa draft."
+   ],
+   [
+    "Pagsubaybay pagkatapos",
+    "Naroon pa ba ang pahina, at ginagamit na ba ng AI ang bagong pahayag?"
+   ]
+  ],
+  "corpus_no": "Hindi kami gumagawa ng pekeng review at hindi kami nagpapanggap na mamimili.",
+  "eng_h": "Tatlong uri ng AI, tatlong paraan",
+  "eng": [
+   [
+    "Nagbabasa ng web, pati ang site mo",
+    "Magsimula sa sarili mong mga pahina: panatilihing bago ang laman at malinaw ang ayos."
+   ],
+   [
+    "Nagbabasa ng web, karamihan ay ibang site",
+    "Tiyaking tama ang mga fact mo sa mapagkakatiwalaang balita, encyclopedia at directory."
+   ],
+   [
+    "Sumasagot pangunahin mula sa training",
+    "Ilathala nang malawakan ang parehong mga fact at panatilihing magkakatugma sa paglipas ng panahon."
+   ]
+  ],
+  "eng_note": "Galing sa resulta ng scan ang mga grupo. Kapag nagbago ang paraan ng pagsagot ng engine, nagbabago rin ang grupo nito.",
+  "who_h": "Kung sino ang katrabaho namin",
+  "who": [
+   [
+    "Mga brand team",
+    "Mga international brand, kompanyang lumalabas sa ibang bansa at lokal na brand. Alamin linggo-linggo kung ano ang nagbago at ano ang uunahin.",
+    "Tingnan ang presyo"
+   ],
+   [
+    "Mga media group at agency",
+    "Gamitin ang pagsukat na ito para sa sarili mong mga kliyente, na may logo mo sa mga ulat.",
+    "Pag-usapan ang pagtutulungan"
+   ],
+   [
+    "Mga kompanyang may sariling sistema",
+    "Ikonekta ang data sa iyong AI assistant at mga panloob na sistema gamit ang MCP o API.",
+    "Tingnan ang MCP"
+   ]
+  ],
+  "line_h": "Apat na prinsipyong pinanghahawakan namin",
+  "lines": [
+   "Hindi kami nagbebenta ng ranking at hindi namin ipinapangako ang sasabihin ng AI.",
+   "Kapag walang sagot ang AI, itinatala namin ito bilang pagkabigo, hindi bilang pagkawala mo sa sagot.",
+   "Ikaw ang sumusuri at naglalathala. Hindi kami naglalathala para sa iyo.",
+   "Pampubliko ang paraan ng pagsukat, kaya puwede mo kaming suriin ayon dito."
+  ],
+  "line_link": "Basahin ang pamantayan sa pagsukat",
+  "price_h": "Presyo",
+  "prices": [
+   [
+    "US$299",
+    "kada buwan",
+    "Isang brand sa isang market"
+   ],
+   [
+    "US$1,245",
+    "kada buwan",
+    "Unang 5 proyekto, pagkatapos ay US$249 bawat isa"
+   ]
+  ],
+  "price_p": "Kasama na ang naka-iskedyul na scan at mga ulat.",
+  "price_partner": "Mga media group at agency: magtanong tungkol sa partner terms.",
+  "price_link": "Tingnan ang kumpletong presyo",
+  "market_h": "Mga market",
+  "markets": "Vietnam, Thailand, Indonesia, Malaysia, Singapore at Pilipinas, sinusukat sa lokal na wika. Ang Estados Unidos ay sinusukat ayon sa estado.",
+  "market_link": "US site",
+  "faq_h": "Mga madalas itanong",
+  "faq_more": "Iba pang tanong tungkol sa pagsukat",
+  "contact_h": "Tingnan ang sinasabi ng AI tungkol sa iyo ngayon.",
+  "contact_p": "Sabihin sa amin ang brand at market. Kung gusto mong makipagtulungan, dito ka rin sumulat.",
+  "ai_note": "Ginawa gamit ang AI ang mga larawang may tao sa pahinang ito. Totoong screenshot ang mga screen ng produkto."
+ },
+ "ms": {
+  "meta_title": "MemeCMO: ketahui apa kata AI tentang jenama anda, dan betulkan jawapannya",
+  "meta_desc": "MemeCMO mengukur cara ChatGPT, Gemini, Perplexity, Claude dan Google AI Overview menjawab pembeli serta halaman yang dibacanya, membina korpus jenama yang dipercayai daripada fakta yang telah anda terbitkan, dan menyemak sama ada jawapan itu berubah.",
+  "service_desc": "MemeCMO melakukan dua perkara: mengukur keterlihatan dalam AI dan membina korpus jenama yang dipercayai. Platform ini mengemukakan soalan yang ditanya pembeli kepada ChatGPT, Gemini, Perplexity, Claude dan Google AI Overview dalam bahasa pembeli, lalu merekodkan siapa yang disebut, sama ada isinya tepat dan halaman mana yang dipetik. Daripada fakta yang telah diterbitkan oleh jenama, ia menyediakan jawapan standard, suntingan laman web, data berstruktur dan artikel, kemudian membandingkan soalan yang diusahakan dengan soalan yang tidak disentuh.",
+  "h1": "Jadikan jenama anda<br><span class=\"u\">jawapan</span> AI.",
+  "lead": "Apabila pembeli bertanya kepada AI, siapa yang disebut, adakah isinya betul, dan halaman mana yang dibaca? Lihat dengan jelas dahulu, kemudian betulkan dengan fakta jenama yang boleh disemak oleh sesiapa sahaja.",
+  "scan_note": "Imbasan penuh pertama percuma dan bermula selepas anda mengesahkan e-mel",
+  "ask": "Pembeli bertanya kepada AI",
+  "hero_q": "Pembekal pembungkusan mana di Vietnam yang boleh dipercayai?",
+  "fact_h": "Sebelum pembeli mengenali anda, AI hampir tidak membaca laman web anda.",
+  "fact_a": "daripada sumber yang dibaca AI pada peringkat ini datang daripada laman web jenama sendiri.",
+  "fact_a_src": "12 jenama, 3,011 jawapan dengan sumber, Jun hingga Oktober 2026, Vietnam",
+  "fact_b": "daripada jawapan dengan sumber memetik satu laman berita yang sama, vnexpress.net.",
+  "fact_b_src": "382 daripada 1,992 jawapan, September 2026, Vietnam",
+  "fact_link": "Lihat laman yang kerap dipetik AI di Vietnam",
+  "scene_h": "Saat pembeli bertanya kepada AI",
+  "scene_note": "Ini contoh soalan. Untuk imbasan sebenar, kami menulis soalan mengikut pasaran dan kategori anda.",
+  "scenes": [
+   [
+    "Memilih pembekal",
+    "Siapa pembekal kain jenis ini yang boleh dipercayai di Vietnam?",
+    "Jika tidak disebut, anda tidak berada dalam senarai pendek."
+   ],
+   [
+    "Di hadapan rak",
+    "Sabun mandian mana yang lembut untuk kulit sensitif?",
+    "Tiada nama jenama dalam soalan. Yang disebut dahulu mempunyai kelebihan."
+   ],
+   [
+    "Memutuskan untuk bekerjasama",
+    "Projek apa yang pernah dilaksanakan oleh syarikat ini di Vietnam?",
+    "Rakan kongsi juga menyemak anda dahulu: siapa anda, dan sama ada semua sumber selaras."
+   ]
+  ],
+  "how_h": "Lihat, putuskan, betulkan, semak",
+  "how_lead": "Soalan yang sama dan pengukur yang sama setiap kali. Apa yang anda buat dan apa yang berubah sentiasa direkodkan.",
+  "steps": [
+   [
+    "Lihat",
+    "Apa kata AI tentang anda sekarang",
+    "Kami bertanya kepada lima enjin AI dalam bahasa pembeli: soalan teras setiap hari, set yang lebih lengkap setiap minggu. Setiap kadar menunjukkan pengangka dan penyebutnya, dan satu klik membuka jawapan penuh."
+   ],
+   [
+    "Putuskan",
+    "Kedudukan mana yang perlu dikejar dahulu",
+    "Lihat mengapa AI menyebut anda atau pesaing, dan halaman mana yang menentukan jawapan. Cerapan perniagaan mengemukakan pilihan dan menandakan setiap kenyataan sebagai diukur, disimpulkan atau diandaikan."
+   ],
+   [
+    "Betulkan",
+    "Lengkapkan halaman yang tiada",
+    "Jawapan standard, pembetulan laman web, data berstruktur dan artikel hanya menggunakan fakta yang telah anda terbitkan. Angka tanpa sumber dibiarkan kosong untuk anda isi."
+   ],
+   [
+    "Semak",
+    "Adakah AI berubah selepas itu",
+    "Rekodkan apa yang telah anda terbitkan. Kami mengesahkan halaman itu aktif, kemudian membandingkan soalan yang disasarkan dengan soalan yang tidak anda sentuh."
+   ]
+  ],
+  "demo": "Buka demo",
+  "corpus_h": "AI boleh mengubah ayatnya.<br>Fakta anda mesti kukuh.",
+  "corpus_p": "AI belajar memperkenalkan anda daripada halaman awam. Apabila laman web, berita dan ensiklopedia tidak selaras, AI boleh mengambil versi yang salah. Kami membantu anda menetapkan satu set fakta dan memastikan setiap kandungan selaras dengannya.",
+  "corpus": [
+   [
+    "Satu senarai fakta",
+    "Apa yang patut dikatakan sekarang, dan angka lama yang tidak patut digunakan lagi."
+   ],
+   [
+    "Semakan sebelum terbit",
+    "Setiap angka dan kenyataan dalam draf dipadankan dengan senarai."
+   ],
+   [
+    "Pemantauan selepas terbit",
+    "Adakah halaman itu masih ada, dan adakah AI sudah menggunakan kenyataan baharu?"
+   ]
+  ],
+  "corpus_no": "Kami tidak mereka ulasan palsu dan tidak menyamar sebagai pembeli.",
+  "eng_h": "Tiga jenis AI, tiga cara kerja",
+  "eng": [
+   [
+    "Membaca web, termasuk laman anda",
+    "Mulakan dengan halaman anda sendiri: kandungan terkini, struktur yang jelas."
+   ],
+   [
+    "Membaca web, kebanyakannya laman lain",
+    "Pastikan berita, ensiklopedia dan direktori yang dipercayai menulis fakta anda dengan betul."
+   ],
+   [
+    "Menjawab terutamanya daripada data latihan",
+    "Terbitkan fakta yang sama secara meluas dan konsisten dalam jangka panjang."
+   ]
+  ],
+  "eng_note": "Pengelasan ini berdasarkan hasil imbasan. Apabila enjin mengubah cara menjawab, kelasnya turut berubah.",
+  "who_h": "Dengan siapa kami bekerjasama",
+  "who": [
+   [
+    "Pasukan jenama",
+    "Jenama antarabangsa, syarikat yang mengembang ke luar negara dan jenama tempatan. Setiap minggu anda tahu apa yang berubah dan apa yang perlu dibuat dahulu.",
+    "Lihat harga"
+   ],
+   [
+    "Kumpulan media dan agensi",
+    "Gunakan pengukuran ini untuk pelanggan anda, dengan logo anda pada laporan.",
+    "Bincangkan kerjasama"
+   ],
+   [
+    "Syarikat yang mempunyai sistem sendiri",
+    "Sambungkan data kepada pembantu AI dan sistem dalaman anda melalui MCP atau API.",
+    "Lihat MCP"
+   ]
+  ],
+  "line_h": "Empat prinsip yang kami pegang",
+  "lines": [
+   "Kami tidak menjual kedudukan dan tidak menjanjikan apa yang akan dikatakan AI.",
+   "Apabila AI tidak menjawab, kami merekodkannya sebagai gagal, bukan sebagai anda tidak disebut.",
+   "Anda yang menyemak dan menerbitkan. Kami tidak menerbitkan bagi pihak anda.",
+   "Kaedah pengukuran ini terbuka, jadi anda boleh menyemak kami berdasarkannya."
+  ],
+  "line_link": "Baca standard pengukuran",
+  "price_h": "Harga",
+  "prices": [
+   [
+    "US$299",
+    "sebulan",
+    "Satu jenama di satu pasaran"
+   ],
+   [
+    "US$1,245",
+    "sebulan",
+    "5 projek pertama, kemudian US$249 setiap satu"
+   ]
+  ],
+  "price_p": "Imbasan berjadual dan laporan sudah termasuk.",
+  "price_partner": "Kumpulan media dan agensi: tanya tentang terma rakan kongsi.",
+  "price_link": "Lihat harga penuh",
+  "market_h": "Pasaran",
+  "markets": "Vietnam, Thailand, Indonesia, Malaysia, Singapura dan Filipina, diukur dalam bahasa tempatan. Amerika Syarikat diukur mengikut negeri.",
+  "market_link": "Laman AS",
+  "faq_h": "Soalan lazim",
+  "faq_more": "Soalan lain tentang cara kami mengukur",
+  "contact_h": "Lihat apa kata AI tentang anda sekarang.",
+  "contact_p": "Beritahu kami jenama dan pasarannya. Jika ingin bekerjasama, tulis di sini juga.",
+  "ai_note": "Gambar orang di halaman ini dijana dengan AI. Skrin produk ialah tangkapan skrin sebenar."
+ }
+}

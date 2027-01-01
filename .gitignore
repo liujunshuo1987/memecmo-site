@@ -9,3 +9,4 @@ __pycache__/
 # Claude desktop app session files
 _src/.claude/
 .claude/
+_src/scenes/

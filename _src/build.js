@@ -20,6 +20,20 @@ const DEFAULT_LOCALE = 'en';
 // The app's interface languages (2026-11-26: six). fil and ms read as English there.
 const APP_LANGS = { en: 'en', zh: 'zh', 'zh-hant': 'zh-hant', vi: 'vi', id: 'id', th: 'th' };
 const SITE_URL = 'https://memecmo.ai';
+// The 2027 homepage (home3.js, home3.css): used for each locale with a block in i18n/home3.json; the others keep template.html's page.
+const home3 = require('./home3');
+const HOME3 = JSON.parse(fs.readFileSync(path.join(I18N_DIR, 'home3.json'), 'utf8'));
+const HOME3_CSS = fs.readFileSync(path.join(__dirname, 'home3.css'), 'utf8');
+const between = (a, b) => { const i = TPL.indexOf(a), j = TPL.indexOf(b, i); if (i < 0 || j < 0) throw new Error(`template.html: ${a} … ${b} not found`); return TPL.slice(i, j); };
+function home3Template(locale) {
+  const c = HOME3[locale];
+  const form = between('<form class="hero-scan', '</form>').replace(' mc-enter" style="--i:3"', '"').replace('{{HERO_SCAN_NOTE}}', c.scan_note) + '</form>';
+  const card = between('<div class="form-card">', '    </div>\n  </div>\n</section>\n\n<footer>');
+  const body = home3({ c, d: dicts[locale], engines: ENGINE_MARKS, href: (k) => navHref(locale, k), faqIds: [0, 1, 7, 10, 11, 12], form, esc }).replace('{{FORM_CARD}}', () => card.trim());
+  return (between('<!DOCTYPE', '</style>') + HOME3_CSS + between('</style>', '<header class="hero"') + body + TPL.slice(TPL.indexOf('<footer>')))
+    .replace('{{FOOTER_LICENSE}}', () => `{{FOOTER_LICENSE}}<br>${c.ai_note}`)
+    .replace('const contactForm=', () => home3.SCRIPT + 'const contactForm=');
+}
 // The Articles column (built by _src/build_articles.py, which also writes the registry read below).
 // The site navigation: one definition for every page builder (_src/nav.json).
 const NAV = JSON.parse(fs.readFileSync(path.join(__dirname, 'nav.json'), 'utf8'));
@@ -52,6 +66,12 @@ for (const lc of LOCALES) if (lc !== DEFAULT_LOCALE) dicts[lc] = deepMerge(dicts
 // Homepage hero (v2 "Island") copy lives in one file, one block per locale,
 // English filling any gap.
 const HERO = JSON.parse(fs.readFileSync(path.join(I18N_DIR, 'hero.json'), 'utf8'));
+for (const lc of LOCALES) if (HOME3[lc]) {
+  const c = HOME3[lc], d = dicts[lc];
+  d.meta = { ...d.meta, title: c.meta_title, description: c.meta_desc };
+  d.og = { ...d.og, title: c.meta_title, description: c.meta_desc };
+  d.service = { ...d.service, description: c.service_desc };
+}
 for (const lc of LOCALES) dicts[lc].hero2 = deepMerge(HERO[DEFAULT_LOCALE], HERO[lc] || {});
 
 // helper: deep get with dotted path
@@ -501,10 +521,10 @@ function buildLocale(locale) {
     APP_LANG: APP_LANGS[locale] || 'en',
     APP_MARKET: ({ vi: 'Vietnam', id: 'Indonesia', th: 'Thailand', ms: 'Malaysia', fil: 'Philippines' })[locale] || '',
 
-    YEAR: '2026'
+    YEAR: String(new Date().getFullYear())
   };
 
-  let out = TPL;
+  let out = HOME3[locale] ? home3Template(locale) : TPL;
   for (const [k, v] of Object.entries(replacements)) {
     out = out.split('{{' + k + '}}').join(String(v));
   }
