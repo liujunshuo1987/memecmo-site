@@ -43,31 +43,32 @@
   "@context": "https://schema.org",
   "@type": "Organization",
   "@id": "https://memecmo.ai/#org",
-  "name": "MemeCMO.ai",
+  "name": "MemeCMO",
+  "legalName": "MemeCMO Tech Limited",
   "alternateName": [
-    "MemeCMO",
+    "MemeCMO.ai",
     "Meme CMO"
   ],
   "url": "https://memecmo.ai/",
   "logo": "https://memecmo.ai/og.png",
   "description": "MemeCMO measures how ChatGPT, Gemini, Perplexity, Claude and Google AI Overviews answer your buyers and which pages they read, builds a trusted brand corpus from your public facts, and checks whether the answers changed.",
   "areaServed": [
-    "HK",
     "VN",
     "TH",
     "ID",
     "MY",
-    "PH",
     "SG",
-    "CN",
+    "PH",
     "US"
   ],
   "knowsLanguage": [
     "en",
     "zh",
+    "zh-Hant",
     "vi",
-    "fil",
+    "id",
     "th",
+    "fil",
     "ms"
   ],
   "address": {
@@ -83,9 +84,11 @@
       "availableLanguage": [
         "en",
         "zh",
+        "zh-Hant",
         "vi",
-        "fil",
+        "id",
         "th",
+        "fil",
         "ms"
       ]
     }
@@ -98,7 +101,8 @@
   "@type": "WebSite",
   "@id": "https://memecmo.ai/#website",
   "url": "https://memecmo.ai/",
-  "name": "MemeCMO.ai",
+  "name": "MemeCMO",
+  "alternateName": "MemeCMO.ai",
   "publisher": {
     "@id": "https://memecmo.ai/#org"
   },
@@ -123,6 +127,7 @@
   "name": "MemeCMO: see what AI says about your brand, and make the answer right",
   "description": "MemeCMO measures how ChatGPT, Gemini, Perplexity, Claude and Google AI Overviews answer your buyers and which pages they read, builds a trusted brand corpus from your public facts, and checks whether the answers changed.",
   "inLanguage": "en",
+  "dateModified": "2027-01-01",
   "isPartOf": {
     "@id": "https://memecmo.ai/#website"
   },
@@ -145,18 +150,40 @@
     "TH",
     "ID",
     "MY",
-    "PH",
-    "HK",
     "SG",
-    "CN",
+    "PH",
     "US"
   ],
   "description": "MemeCMO does two things: it measures AI visibility and it builds a trusted brand corpus. It asks ChatGPT, Gemini, Perplexity, Claude and Google AI Overviews the questions buyers ask, in the buyers' language, and records who is named, whether the wording is accurate and which pages are cited. From the facts a brand has already made public it prepares standard answers, website edits, structured data and articles, then, after publication, compares the questions that were worked on with those that were not, to see what changed.",
-  "offers": {
-    "@type": "Offer",
-    "name": "Platform plans and credit packs",
-    "description": "Single-brand Plus US$299 per month for one brand in one market. Multi-brand Plus US$1,245 per month for the first 5 projects, then US$249 each. Scheduled scans and reports are included; credits pay only for extra runs you start. Media groups and agencies: partner terms on request."
-  }
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "Single-brand Plus",
+      "url": "https://app.memecmo.ai/pricing",
+      "price": "299.00",
+      "priceCurrency": "USD",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "299.00",
+        "priceCurrency": "USD",
+        "unitText": "MONTH"
+      },
+      "description": "Single-brand Plus US$299 per month for one brand in one market. Multi-brand Plus US$1,245 per month for the first 5 projects, then US$249 each. Scheduled scans and reports are included; credits pay only for extra runs you start. Media groups and agencies: partner terms on request."
+    },
+    {
+      "@type": "Offer",
+      "name": "Multi-brand Plus",
+      "url": "https://app.memecmo.ai/pricing",
+      "price": "1245.00",
+      "priceCurrency": "USD",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "1245.00",
+        "priceCurrency": "USD",
+        "unitText": "MONTH"
+      }
+    }
+  ]
 }
 </script>
 <script type="application/ld+json">
@@ -619,11 +646,22 @@ html[lang^="zh"] .h3-hero h1{letter-spacing:0;line-height:1.26}
 .h3-hero h1{text-wrap:balance}
 html[lang="vi"] .h3-hero h1{font-size:clamp(30px,4.2vw,52px)}
 /* facts */
-.h3-facts{background:var(--surface);border-top:1px solid var(--edge);border-bottom:1px solid var(--edge)}
+.h3-white,.h3-pain{background:var(--surface);border-top:1px solid var(--edge);border-bottom:1px solid var(--edge)}
+.h3-def{font-size:20px;font-weight:600;line-height:1.55;margin-top:var(--s-5);max-width:30em;text-wrap:pretty}
+html[lang^="zh"] :is(.h3-t,.pain-g h3,.draft .dq){word-break:keep-all;overflow-wrap:anywhere}
+/* what clients say */
+.pain-g{display:grid;grid-template-columns:repeat(3,1fr);gap:0 56px;margin-top:48px}
+.pain-g>div{padding:28px 0 32px;border-top:2px solid var(--ink)}
+.pain-g h3{font-size:20px;font-weight:700;line-height:1.5;text-wrap:pretty}
+.pain-g p{font-size:16px;line-height:1.7;color:var(--dim);margin-top:12px}
+.h3-facts{background:#1F1719;color:#fff}
+.h3-facts .fact p,.h3-facts .fact-src{color:#E9DCD5}
+.fact-src{font-size:14px;line-height:1.6;max-width:46em;margin-bottom:var(--s-5)}
+.h3-facts .h3-link{color:#F0A9B5}.h3-facts .h3-link:hover{color:#fff}
 .h3-facts .h3-t{max-width:17em}
 .fact-row{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin:56px 0 40px}
 .fact b{display:block;font-size:clamp(64px,10vw,124px);font-weight:700;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
-.fact:first-child b{color:#9E3F50}
+.fact:last-child b{color:#F0A9B5}
 .fact p{font-size:18px;line-height:1.6;margin-top:var(--s-4);max-width:24em}
 .fact small{display:block;font-size:13px;color:var(--dim);margin-top:var(--s-2)}
 /* moments */
@@ -653,6 +691,40 @@ html[lang="vi"] .h3-hero h1{font-size:clamp(30px,4.2vw,52px)}
 .how-pane .mac-screen,.how-step .mac-screen{aspect-ratio:4/3;position:relative}
 .how-pane .mac-screen img{position:absolute;inset:0;opacity:0;transition:opacity var(--dur-slow) var(--ease-signature)}
 .how-pane .mac-screen img.on{opacity:1}
+.how-step .get{font-size:15px;color:var(--ink);margin-top:14px;padding-left:14px;border-left:3px solid var(--brand)}
+.how-step .get b{display:block;font-size:13px;color:#9E3F50}
+/* gap article */
+.gap{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.draft{background:var(--surface);border:2px solid var(--ink);border-radius:8px;box-shadow:8px 8px 0 var(--ink)}
+.draft .win-bar b{font-size:12px}
+.draft-b{padding:28px 30px 30px}
+.draft .dq{font-size:22px;font-weight:700;line-height:1.45;color:var(--ink);margin-bottom:14px;text-wrap:balance}
+.draft p{font-size:16px;line-height:1.75}
+.draft table{width:100%;border-collapse:collapse;margin-top:20px;font-size:15px;line-height:1.5}
+.draft th,.draft td{text-align:left;padding:12px 0;border-top:1px solid var(--edge);vertical-align:top}
+.draft th{width:34%;font-weight:600;padding-right:14px}
+.draft .blank{color:#9E3F50;font-weight:600}
+/* media reading report */
+.med{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+.tests{margin-top:var(--s-8)}
+.tests>div{display:grid;grid-template-columns:8em 1fr;gap:16px;padding:14px 0;border-top:1px solid var(--edge)}
+.tests dt{font-weight:700;font-size:16px}.tests dd{font-size:16px;line-height:1.55;color:var(--dim)}
+.board figcaption{font-size:17px;font-weight:700;line-height:1.5;padding-bottom:14px;border-bottom:2px solid var(--ink)}
+.board ol{list-style:none}
+.board li{display:grid;grid-template-columns:1fr auto;gap:8px 16px;align-items:baseline;padding:16px 0 14px;font-size:17px}
+.board li b{font-size:22px;font-variant-numeric:tabular-nums}
+.board li i{grid-column:1/3;height:10px;background:var(--brand);border-radius:2px}
+.board .h3-note{margin:12px 0 18px;line-height:1.6}
+.med-own{font-size:17px;font-weight:600;line-height:1.65;margin-top:48px;padding-top:24px;border-top:2px solid var(--ink)}
+/* why, care */
+.why-g{display:grid;grid-template-columns:1fr 1fr;gap:44px 72px;margin-top:48px}
+.why-g h3{font-size:24px;font-weight:700;line-height:1.4}
+.why-g p{font-size:17px;line-height:1.7;color:var(--dim);margin-top:8px}
+.care{display:grid;grid-template-columns:.95fr 1.05fr;gap:72px;align-items:center}
+.care-ph img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:28% 50%;border-radius:8px}
+.care-l{margin-top:var(--s-6)}
+.care-l>div{display:grid;grid-template-columns:9em 1fr;gap:20px;padding:18px 0;border-top:1px solid var(--edge)}
+.care-l dt{font-size:16px;font-weight:700;line-height:1.55}.care-l dd{font-size:16px;line-height:1.65;color:var(--dim)}
 /* corpus */
 .corp{display:grid;grid-template-columns:1.1fr .9fr;gap:72px;align-items:center}
 .corp-ph{position:relative;padding:0 0 88px}
@@ -662,7 +734,7 @@ html[lang="vi"] .h3-hero h1{font-size:clamp(30px,4.2vw,52px)}
 .corp dt{font-size:18px;font-weight:700}
 .corp dd{font-size:16px;line-height:1.65;color:var(--dim);margin:2px 0 var(--s-5)}
 .corp .no{font-size:15px;font-weight:600;padding-top:var(--s-5);border-top:2px solid var(--ink)}
-.corp .h3-t{font-size:clamp(28px,3.2vw,38px)}
+:is(.corp,.gap,.med,.care) .h3-t{font-size:clamp(26px,3vw,36px)}
 /* engines */
 .h3-engs{background:var(--surface);border-top:1px solid var(--edge);border-bottom:1px solid var(--edge)}
 .eng-t{margin-top:var(--s-10);border-top:2px solid var(--ink)}
@@ -695,6 +767,7 @@ html[lang="vi"] .h3-hero h1{font-size:clamp(30px,4.2vw,52px)}
 .fq .faq-list{margin-top:0;max-width:none;gap:0}
 .fq .faq-item{border:0;border-bottom:1px solid var(--edge);border-radius:0;box-shadow:none;padding:0;background:none}
 .fq .faq-item summary{font-size:17px;padding:20px 0}
+.fq .faq-item summary h3{display:inline;font:inherit;letter-spacing:inherit}
 .fq .faq-a{font-size:15.5px;line-height:1.75}
 .fq .faq-a a{color:#9E3F50;text-decoration:underline}
 .fq .more>summary{color:#9E3F50}
@@ -719,7 +792,11 @@ footer{margin-top:0}
 @media(max-width:960px){
   .h3-sec,.h3-contact{padding:72px 0}
   .h3-hero{padding:calc(64px + 32px) 0 56px}
-  .h3-hero .wrap,.fact-row,.how,.corp,.lp,.fq,.h3-contact .wrap{grid-template-columns:minmax(0,1fr);gap:48px}
+  .h3-hero .wrap,.fact-row,.how,.corp,.lp,.fq,.h3-contact .wrap,.gap,.med,.care{grid-template-columns:minmax(0,1fr);gap:48px}
+  .pain-g,.why-g{grid-template-columns:minmax(0,1fr);gap:0}
+  .pain-g{margin-top:32px}.pain-g>div{padding:22px 0 26px}
+  .why-g{gap:32px;margin-top:32px}
+  .care-ph img{aspect-ratio:3/2;object-position:50% 50%}
   .h3-photo>img{aspect-ratio:1/1;object-position:50% 30%}
   .h3-photo .qwin{left:12px;bottom:-22px}
   .fact-row{gap:40px;margin:40px 0}
@@ -740,7 +817,7 @@ footer{margin-top:0}
   .who-g{grid-template-columns:minmax(0,1fr);gap:32px}
 }
 @media(prefers-reduced-motion:reduce){.qwin p::after{animation:none}.how-pane .mac-screen img{transition:none}}
-@media(max-width:480px){.h3-hero h1{font-size:clamp(30px,9vw,36px)}}
+@media(max-width:480px){.tests>div,.care-l>div{grid-template-columns:1fr;gap:2px}.draft-b{padding:22px 20px}.h3-def{font-size:18px}.h3-hero h1{font-size:clamp(30px,9vw,36px)}}
 </style>
 </head>
 <body>
@@ -783,7 +860,8 @@ footer{margin-top:0}
   <div class="wrap">
     <div>
       <h1>Make your brand<br>the <span class="u">answer</span> in AI.</h1>
-      <p class="h3-p">When buyers ask AI, whom does it name, is it right, and which pages did it read? See it first. Then put it right with brand facts anyone can check.</p>
+      <p class="h3-def">MemeCMO is an AI visibility measurement and brand corpus platform for brands in Southeast Asia and the United States.</p>
+      <p class="h3-p">When buyers ask AI, whom does it name, is it right, and which pages did it read? We measure that first, write what is missing from your real facts, then go back and see whether the answer changed.</p>
       <form class="hero-scan" action="https://app.memecmo.ai/onboarding" method="get">
       <label class="hero-scan-label" for="heroUrl">Your brand's website</label>
       <div class="hero-scan-box">
@@ -801,14 +879,29 @@ footer{margin-top:0}
   </div>
 </header>
 
+<section class="h3-sec h3-pain" id="pains">
+  <div class="wrap">
+    <h2 class="h3-t">Have you said any of these?</h2>
+    <div class="pain-g">
+      <div><h3>Customers ask AI whom to hire. Our competitors are on the list. We are not.</h3><p>We find which questions, which AI and which pages put them there.</p></div>
+      <div><h3>AI does mention us, with figures from years ago.</h3><p>We settle what is true today, mark the old figures to retire, and watch whether AI changes its wording.</p></div>
+      <div><h3>We have rewritten our website several times. AI does not seem to notice.</h3><p>Some AI engines read your site, some read mostly third parties, some rely on training. Know which is which, then decide what to change.</p></div>
+      <div><h3>We have published plenty. My boss asks if it worked, and I have no answer.</h3><p>Every piece is logged and compared with the questions you left alone. Change or no change, you can see it.</p></div>
+      <div><h3>The agency gave us a score. I have no idea how it was worked out.</h3><p>Every rate shows both of its numbers, and a click opens what the AI said. The measurement standard is public in full.</p></div>
+      <div><h3>We entered a new market, and AI hardly mentions us in the local language.</h3><p>We ask, measure and write in that language. English results never stand in for it.</p></div>
+    </div>
+  </div>
+</section>
+
 <section class="h3-sec h3-facts" id="facts">
   <div class="wrap">
-    <h2 class="h3-t">Before buyers know you, AI hardly reads your website.</h2>
+    <h2 class="h3-t">Before buyers know you, AI seldom names you and hardly reads your website.</h2>
     <div class="fact-row">
-      <div class="fact"><b>0.7%</b><p>of the sources AI read at this stage came from a brand's own website.</p><small>12 brands, 3,011 answers with sources, June to October 2026, Vietnam</small></div>
-      <div class="fact"><b>19.2%</b><p>of answers with sources cited one news site, vnexpress.net.</p><small>382 of 1,992 answers, September 2026, Vietnam</small></div>
+      <div class="fact"><b>3.9%</b><p>of answers named the brand we were measuring.</p></div>
+      <div class="fact"><b>0.7%</b><p>of the sources were the brand's own website. The rest were third parties.</p></div>
     </div>
-    <a class="h3-link" href="https://app.memecmo.ai/sources/vietnam">See the sites AI cites in Vietnam</a>
+    <p class="fact-src">Stage: buyers just starting to learn about a category. The whole study covers 12 brands and 3,011 answers with sources, June to October 2026, Vietnam</p>
+    <a class="h3-link" href="/geo-vietnam/">Read how we got these two figures</a>
   </div>
 </section>
 
@@ -816,7 +909,7 @@ footer{margin-top:0}
   <div class="wrap">
     <h2 class="h3-t">The moments when buyers ask AI</h2>
     <div class="mom">
-      <figure><div class="ph"><img class="h3-img" src="/scenes/sourcing.webp" width="1200" height="1500" alt="" loading="lazy"></div><div class="qwin"><div class="win-bar"><i></i><b>A buyer asks AI</b></div><p>Who are the reliable suppliers of this type of fabric in Vietnam?</p></div><figcaption><b style="color:var(--ink)">Choosing a supplier</b><br>If AI does not name you, you are not on the shortlist.</figcaption></figure>
+      <figure><div class="ph"><img class="h3-img" src="/scenes/sourcing.webp" width="1200" height="1500" alt="" loading="lazy"></div><div class="qwin"><div class="win-bar"><i></i><b>A buyer asks AI</b></div><p>Who are the reliable suppliers of this type of fabric in Vietnam?</p></div><figcaption><b style="color:var(--ink)">Choosing a supplier</b><br>If AI does not name you, you may well miss the shortlist.</figcaption></figure>
       <figure><div class="ph"><img class="h3-img" src="/scenes/store.webp" width="1200" height="800" alt="" loading="lazy"></div><div class="qwin"><div class="win-bar"><i></i><b>A buyer asks AI</b></div><p>Which body wash is gentle on sensitive skin?</p></div><figcaption><b style="color:var(--ink)">Standing at the shelf</b><br>No brand in the question. The first one named has the advantage.</figcaption></figure>
       <figure><div class="ph"><img class="h3-img" src="/scenes/team.webp" width="1200" height="800" alt="" loading="lazy"></div><div class="qwin"><div class="win-bar"><i></i><b>A buyer asks AI</b></div><p>What projects has this company done in Vietnam?</p></div><figcaption><b style="color:var(--ink)">Deciding whether to work together</b><br>Partners check you first: who you are, and whether every source agrees.</figcaption></figure>
     </div>
@@ -826,14 +919,14 @@ footer{margin-top:0}
 
 <section class="h3-sec h3-how" id="measure">
   <div class="wrap">
-    <h2 class="h3-t">See, decide, put right, check</h2>
+    <h2 class="h3-t">The MemeCMO method: see, decide, put right, check</h2>
     <p class="h3-p">The same questions and the same ruler each time. What you did and what changed stay on record.</p>
     <div class="how">
       <div>
-        <div class="how-step" data-shot="monitor"><span class="k">See</span><h3>What AI says about you now</h3><p>We ask five AI engines in your buyers' language: core questions every day, a fuller set every week. Every rate shows both of its numbers, and a click opens the whole answer.</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-monitor.webp" width="1124" height="843" alt="MemeCMO: What AI says about you now" loading="lazy"></div></div></div>
-        <div class="how-step" data-shot="report"><span class="k">Decide</span><h3>Which position to go for first</h3><p>See why AI names you or a competitor, and which pages settled the answer. Business insight sets out the options and marks each statement as measured, inferred or assumed.</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-report.webp" width="1118" height="838" alt="MemeCMO: Which position to go for first" loading="lazy"></div></div></div>
-        <div class="how-step" data-shot="workspace"><span class="k">Put right</span><h3>Fill in the missing page</h3><p>Standard answers, website edits, structured data and articles use only facts you have made public. A figure without a source stays blank for you to fill in.</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-workspace.webp" width="1118" height="838" alt="MemeCMO: Fill in the missing page" loading="lazy"></div></div></div>
-        <div class="how-step" data-shot="sources"><span class="k">Check</span><h3>Did AI change afterwards?</h3><p>Log what you published. We confirm the page is live, then compare the questions it was written for with the ones you left alone.</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-sources.webp" width="1068" height="801" alt="MemeCMO: Did AI change afterwards?" loading="lazy"></div></div></div>
+        <div class="how-step" data-shot="monitor"><span class="k">See</span><h3>What AI says about you now</h3><p>We ask five AI engines in your buyers' language: core questions every day, a fuller set every week. Every rate shows both of its numbers, and a click opens the whole answer.</p><p class="get"><b>What you get</b>A first baseline, the full answers of five AI engines, the pages each answer cited</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-monitor.webp" width="1124" height="843" alt="MemeCMO: What AI says about you now" loading="lazy"></div></div></div>
+        <div class="how-step" data-shot="report"><span class="k">Decide</span><h3>Which position to go for first</h3><p>See why AI names you or a competitor, and which pages settled the answer. Business insight sets out the options and marks each statement as measured, inferred or assumed.</p><p class="get"><b>What you get</b>A list of gaps, an analysis of cited sources, options with their evidence</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-report.webp" width="1118" height="838" alt="MemeCMO: Which position to go for first" loading="lazy"></div></div></div>
+        <div class="how-step" data-shot="workspace"><span class="k">Put right</span><h3>Write the missing piece</h3><p>We start with the gaps that matter most. Everything uses only facts you have published or uploaded. A figure without a source stays blank for you to fill in.</p><p class="get"><b>What you get</b>Gap articles, standard answers, website edits, structured data</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-workspace.webp" width="1118" height="838" alt="MemeCMO: Write the missing piece" loading="lazy"></div></div></div>
+        <div class="how-step" data-shot="sources"><span class="k">Check</span><h3>Did AI change afterwards?</h3><p>Log what you published. We confirm the page is live, then compare the questions it was written for with the ones you left alone.</p><p class="get"><b>What you get</b>A publishing record, a before-and-after comparison, a weekly summary</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-sources.webp" width="1068" height="801" alt="MemeCMO: Did AI change afterwards?" loading="lazy"></div></div></div>
         <a class="btn-primary mc-bloom" style="background:var(--brand-press)" href="https://app.memecmo.ai/demo">Open the live demo</a>
       </div>
       <div class="how-pane" aria-hidden="true"><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-monitor.webp" width="1124" height="843" alt="" loading="lazy" data-shot="monitor" class="on"><img src="/shots/home-report.webp" width="1118" height="838" alt="" loading="lazy" data-shot="report"><img src="/shots/home-workspace.webp" width="1118" height="838" alt="" loading="lazy" data-shot="workspace"><img src="/shots/home-sources.webp" width="1068" height="801" alt="" loading="lazy" data-shot="sources"></div></div></div>
@@ -841,7 +934,22 @@ footer{margin-top:0}
   </div>
 </section>
 
-<section class="h3-sec" id="corpus">
+<section class="h3-sec" id="gap">
+  <div class="wrap gap">
+    <div>
+      <h2 class="h3-t">Gap articles:<br>buyers ask, and your answer is not there yet.</h2>
+      <p class="h3-p">When AI names a competitor and not you, that question is a gap. We write an article for it, ready for you to review and publish.</p>
+      <dl class="care-l"><div><dt>Answers first</dt><dd>The first paragraph answers the buyer's question. The reasons follow.</dd></div><div><dt>Real facts only</dt><dd>Every figure has a source. Without one, the space stays blank for you.</dd></div><div><dt>Written for local buyers</dt><dd>In their words and their way of comparing, not a translation.</dd></div><div><dt>Comes with Q&A and markup</dt><dd>Common questions and structured data are included, ready for your web team.</dd></div></dl>
+    </div>
+    <div class="draft"><div class="win-bar"><i></i><b>Example</b></div><div class="draft-b">
+      <p class="dq">Choosing a packaging supplier in Vietnam: what are the three things to check?</p>
+      <p>Check three things: whether they can make your specification, whether the lead time goes into the contract, and whether a similar client can vouch for them.</p>
+      <table><tr><th scope="row">Yearly capacity</th><td class="blank">To fill in: no source in your documents</td></tr><tr><th scope="row">Lead time</th><td>14 days, source: product handbook, page 6</td></tr></table>
+    </div></div>
+  </div>
+</section>
+
+<section class="h3-sec h3-white" id="corpus">
   <div class="wrap corp">
     <div class="corp-ph"><img class="" src="/scenes/facts.webp" width="1200" height="800" alt="" loading="lazy"><img class="" src="/scenes/newsroom.webp" width="1200" height="800" alt="" loading="lazy"></div>
     <div>
@@ -850,6 +958,25 @@ footer{margin-top:0}
       <dl><dt>One list of facts</dt><dd>What to say today, and which old figures to stop using.</dd><dt>A check before publishing</dt><dd>Every figure and statement in a draft is held against the list.</dd><dt>Ongoing checks after publishing</dt><dd>Is the page still up, and has AI picked up the new wording?</dd></dl>
       <p class="no">We do not invent reviews, and we never post as if we were a buyer.</p>
     </div>
+  </div>
+</section>
+
+<section class="h3-sec" id="media">
+  <div class="wrap">
+    <div class="med">
+      <div>
+        <h2 class="h3-t">The T1 media reading report:<br>who is AI reading?</h2>
+        <p class="h3-p">AI builds its answers from the pages it reads. We record every source it cites, then use three tests to pick out the ones worth winning first.</p>
+        <dl class="tests"><div><dt>Often</dt><dd>cited in at least 40 answers</dd></div><div><dt>Widely</dt><dd>cited by at least two AI engines</dd></div><div><dt>Steadily</dt><dd>seen in both 30-day halves</dd></div></dl>
+      </div>
+      <figure class="board">
+        <figcaption>News and industry media AI cites most in Vietnam</figcaption>
+        <ol><li><span>vnexpress.net</span><b>19.2%</b><i style="width:96.0%"></i></li><li><span>brandsvietnam.com</span><b>12.1%</b><i style="width:60.5%"></i></li><li><span>vietnam.vn</span><b>11.3%</b><i style="width:56.5%"></i></li><li><span>cafef.vn</span><b>10.4%</b><i style="width:52.0%"></i></li></ol>
+        <p class="h3-note">Share of 1,992 answers with sources, 10 brand question sets, 6 industries, September 2026. Ranks are worked out by rule. A place cannot be bought.</p>
+        <a class="h3-link" href="https://app.memecmo.ai/sources/vietnam">See the full Vietnam source list</a>
+      </figure>
+    </div>
+    <p class="med-own">In your project you see the sources for your own category, with the structure and update date of the pages AI cited.</p>
   </div>
 </section>
 
@@ -862,6 +989,29 @@ footer{margin-top:0}
       <div class="eng-r"><div class="eng-chips"><span class="eng-chip"><i style="background:#4F8A8B"><svg width="16" height="12" viewBox="0 0 9 7" shape-rendering="crispEdges" aria-hidden="true"><path fill="#FFFFFF" d="M1 0h7v1h-7zM0 1h9v1h-9zM0 2h2v1h-2zM3 2h1v1h-1zM5 2h1v1h-1zM7 2h2v1h-2zM0 3h9v1h-9zM1 4h7v1h-7zM2 5h2v1h-2zM2 6h1v1h-1z"/></svg></i>ChatGPT</span><span class="eng-chip"><i style="background:#5B7FA6"><svg width="16" height="16" viewBox="0 0 9 9" shape-rendering="crispEdges" aria-hidden="true"><path fill="#FFFFFF" d="M4 0h1v2h-1zM3 2h3v1h-3zM2 3h5v1h-5zM0 4h9v1h-9zM2 5h5v1h-5zM3 6h3v1h-3zM4 7h1v2h-1z"/></svg></i>Gemini</span></div><h3>Answers mainly from training</h3><p>Publish the same facts widely, and keep them consistent over time.</p></div>
     </div>
     <p class="h3-note">The groups come from scan results. When an engine changes how it answers, its group changes too.</p>
+  </div>
+</section>
+
+<section class="h3-sec" id="why">
+  <div class="wrap">
+    <h2 class="h3-t">Why you can trust MemeCMO</h2>
+    <div class="why-g">
+      <div><h3>The ruler is public</h3><p>Questions are fixed first and the standard is public in full. Scores follow rules, and nobody can edit them by hand.</p></div>
+      <div><h3>The record keeps growing</h3><p>What you did, when it went live and whether the answer changed all stay in your project. That history cannot be recreated later.</p></div>
+      <div><h3>Every answer is kept</h3><p>Each verdict leads back to the full AI answer. By 28 December 2026 the platform had stored 17,051 of them.</p></div>
+      <div><h3>No change is reported too</h3><p>If a measurement goes wrong, we say so. If an action had no effect, the report shows it.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="h3-sec h3-white" id="care">
+  <div class="wrap care">
+    <div class="care-ph"><img class="" src="/scenes/care.webp" width="1200" height="800" alt="" loading="lazy"></div>
+    <div>
+      <h2 class="h3-t">More than a dashboard.<br>Help with the next step.</h2>
+      <p class="h3-p">GEO is not done once. Wherever you are, we tell you what to do now.</p>
+      <dl class="care-l"><div><dt>At the start</dt><dd>We set up your brand facts and question set and take the first baseline. You confirm which statements are right.</dd></div><div><dt>Every week</dt><dd>A summary in plain words: what changed, why it matters, what to do first.</dd></div><div><dt>After each correction</dt><dd>The competitors, questions and wording you correct are kept and used next time.</dd></div><div><dt>When you need hands</dt><dd>A local partner can help with content, media placement and a monthly review. Scope and price are agreed separately.</dd></div></dl>
+    </div>
   </div>
 </section>
 
@@ -901,21 +1051,21 @@ footer{margin-top:0}
       <p class="mk" id="market"><b>Markets</b>Vietnam, Thailand, Indonesia, Malaysia, Singapore and the Philippines, each measured in the local language. The United States, state by state. <a class="h3-link" href="https://us.memecmo.ai/">US site</a></p>
     </div>
     <div class="faq-list">
-      <details class="faq-item"><summary>What is GEO (Generative Engine Optimization)?</summary><div class="faq-a">GEO is the practice of optimizing how a brand is represented inside generative AI engines such as ChatGPT, Gemini, Perplexity, Claude and Google AI Overview. Where SEO targets a ranked list of links, GEO targets the answer itself — whether your brand is mentioned, how prominently, how accurately, and which sources the engine cites.</div></details>
-      <details class="faq-item"><summary>How is GEO different from SEO?</summary><div class="faq-a">SEO optimizes for ranking in a list of blue links; GEO optimizes for inclusion, accuracy and prominence inside a generated answer. The levers differ: structured data, authoritative third-party citations, canonical answers to buyer questions, and content written to be cited — not backlinks and keyword density.</div></details>
-      <details class="faq-item"><summary>How do you stop the AI from inventing facts?</summary><div class="faq-a">Content agents may only use figures from your brand profile and the documents you upload; any number without a source becomes a placeholder for you to fill. Competitor and vendor domains are excluded from placement targets, calques are rewritten into market phrasing, unsourced claims are flagged, and nothing is published by us — you publish, then log the action and we verify it.</div></details>
-      <details class="faq-item"><summary>How does pricing work?</summary><div class="faq-a">A project is one brand in one market. Single-brand Plus is US$299 per project per month. Multi-brand Plus is US$1,245 per month for the first 5 projects, then US$249 for each one after. Scheduled scans and reports are included; credits pay only for extra runs you start yourself. Media groups and agencies use partner terms. <a href="https://app.memecmo.ai/pricing">Plans and credits →</a></div></details>
-      <details class="faq-item"><summary>Who owns the data — and the feedback?</summary><div class="faq-a">Your brand facts, marks and documents stay yours; the platform, prompt method and scoring rules are ours. Every correction your team makes — a re-tagged competitor, a reworded prompt, a logged action — is recorded with its reason and reused, so the feedback becomes your project's asset. After a subscription ends we keep your data for at least 90 days, so you can export it or come back, and any figure we publish comes from at least 5 brands, de-identified.</div></details>
-      <details class="faq-item"><summary>Who is MemeCMO for?</summary><div class="faq-a">Brands entering Southeast Asia — especially Chinese companies going global — regional brands defending their home market, US brands in regulated verticals where answers differ by state, and the agencies and media groups that serve them as channel partners.</div></details>
+      <details class="faq-item"><summary><h3>What is GEO (Generative Engine Optimization)?</h3></summary><div class="faq-a">GEO is the practice of optimizing how a brand is represented inside generative AI engines such as ChatGPT, Gemini, Perplexity, Claude and Google AI Overview. Where SEO targets a ranked list of links, GEO targets the answer itself — whether your brand is mentioned, how prominently, how accurately, and which sources the engine cites.</div></details>
+      <details class="faq-item"><summary><h3>How is GEO different from SEO?</h3></summary><div class="faq-a">SEO optimizes for ranking in a list of blue links; GEO optimizes for inclusion, accuracy and prominence inside a generated answer. The levers differ: structured data, authoritative third-party citations, canonical answers to buyer questions, and content written to be cited — not backlinks and keyword density.</div></details>
+      <details class="faq-item"><summary><h3>How do you stop the AI from inventing facts?</h3></summary><div class="faq-a">Content agents may only use figures from your brand profile and the documents you upload; any number without a source becomes a placeholder for you to fill. Competitor and vendor domains are excluded from placement targets, calques are rewritten into market phrasing, unsourced claims are flagged, and nothing is published by us — you publish, then log the action and we verify it.</div></details>
+      <details class="faq-item"><summary><h3>How does pricing work?</h3></summary><div class="faq-a">A project is one brand in one market. Single-brand Plus is US$299 per project per month. Multi-brand Plus is US$1,245 per month for the first 5 projects, then US$249 for each one after. Scheduled scans and reports are included; credits pay only for extra runs you start yourself. Media groups and agencies use partner terms. <a href="https://app.memecmo.ai/pricing">Plans and credits →</a></div></details>
+      <details class="faq-item"><summary><h3>Who owns the data — and the feedback?</h3></summary><div class="faq-a">Your brand facts, marks and documents stay yours; the platform, prompt method and scoring rules are ours. Every correction your team makes — a re-tagged competitor, a reworded prompt, a logged action — is recorded with its reason and reused, so the feedback becomes your project's asset. After a subscription ends we keep your data for at least 90 days, so you can export it or come back, and any figure we publish comes from at least 5 brands, de-identified.</div></details>
+      <details class="faq-item"><summary><h3>Who is MemeCMO for?</h3></summary><div class="faq-a">Brands entering Southeast Asia — especially Chinese companies going global — regional brands defending their home market, US brands in regulated verticals where answers differ by state, and the agencies and media groups that serve them as channel partners.</div></details>
       <details class="faq-item more"><summary>More about how we measure</summary><div class="faq-list">
-      <details class="faq-item"><summary>What does MemeCMO measure, and how?</summary><div class="faq-a">Five standard metrics per engine, each with its numerator and denominator: presence (answers mentioning you ÷ all answers), share of voice (your mentions ÷ all tracked-brand mentions, sums to 100%), prominence, sentiment when present, and citation (answers citing your own domain). Plus top-of-mind rate and a high-intent gap list. Everything is measured on a frozen prompt panel per market and defined in the public AI Visibility Measurement Standard v1.1.</div></details>
-      <details class="faq-item"><summary>Different AI accounts have different memory and personalization. Why trust the scan data?</summary><div class="faq-a">In one line: scans ask in a clean session with nobody's memory, so the reading is a floor that never overstates. Scans use nobody's account. Every question goes to the engine through its interface in a clean session: no chat history, no memory, no personalization, temperature 0, wording locked word for word; each scan puts the same set of questions to 5 engines on a fixed cadence, and the full answers and cited sources are stored (by design). A reading represents a user with no history asking that question for the first time in the local language, the baseline every personalized answer grows from (by design). Same-day repeat scans: engines that answer from training memory (ChatGPT, Gemini) flip 0 to 1 of 24 questions, engines that read the web (Claude, Perplexity, Google AI Overview) flip 0 to 4 of 24, and the total score moves 1 to 5 points within a day, with the movement sitting in the search-based engines (measured, 11 repeats on two panels, July to November 2026). We also put the same 20 questions to the logged-out ChatGPT web app: the 10 branded questions scored 10/10 on both sides; on the 10 unbranded ones the web app, which searches the web, named the brand 5 times against 1 in the interface reading, and never the other way round. The clean reading is a floor, never an overstatement (measured, 2 November 2026). We then ran the same 20 questions in the founder's own logged-in accounts with memory on: the 10 branded questions were 10/10 on all four; on the 10 unbranded questions Gemini, Claude and Perplexity each named the brand 4 times, the same order as the API's 1 to 4, and only one unbranded question was named by the API but by none of those three accounts; logged-in ChatGPT scored 10/10 because account memory carried the brand asked about earlier into every later answer; the same account re-run with memory off fell to 3/10 on the unbranded questions, back in the API's range (measured, 2 November 2026). Only scheduled scans enter the trend, manual scans are spot checks; engine model swaps and failed fetches are recorded per answer and flagged in the report (by design).</div></details>
-      <details class="faq-item"><summary>What AIGVR score or presence rate counts as good?</summary><div class="faq-a">In one line: there is no pass mark; three rulers, and being named on category questions is what counts. There is no universal pass mark; the report gives three rulers side by side (by design). First, against your own Day-0 baseline: contract targets are written as improvement over the first reading. Second, against the competitors measured in the same scan: share of voice uses every named brand as the denominator and sums to 100%, so who the AI recommends is plain. Third, branded and unbranded questions are kept apart: on every panel we have measured, presence when the user types your name is almost always near 100% and proves little; the real battlefield is whether you are named when the user asks only about the category, a rate that usually sits between one and two in ten and is where the growth lies (measured). Industry benchmarks are published only once five or more clients share a category, so for now the benchmark is your competitors in your market (by design). Every rate shows its numerator and denominator (by design).</div></details>
-      <details class="faq-item"><summary>If the numbers rise, how do we know it was GEO rather than PR, advertising or the AI's own drift?</summary><div class="faq-a">In one line: log, verify, control questions, engine changes flagged separately; a net effect counts only above the noise ceiling. Four methods, layered (by design). One, every publication is logged as an action: URL, date, channel, the questions it targets; the platform fetches the page and verifies it is live. Two, after the next scheduled scan the report shows the reading before and after, per targeted question and per engine; the questions nobody targeted serve as the control, which is where the platform's own drift shows. Three, changes on the engine's side (a model swap, a switch to web search) are caught by the daily patrol, marked in the report as a methodology change and treated as a new baseline, never credited to an action. Four, the most direct evidence is a citation: when an engine cites the piece you logged, attribution needs no inference. We have run this once on a client's panel: after the site published articles titled like 8 of its core questions, presence on those 8 questions rose by a net 37 points on the web-reading engine (after subtracting the movement of the 12 control questions) and by 0 on the training-based engines; 2,000 placebo draws of random control questions put the noise ceiling on the search-based engines at about 17 points, which a net effect must clear to count (measured, August to September 2026). On a fixed panel the training-based engines' overall presence did not move in 12 weeks; what moves is the search-based engines (measured). As for PR and advertising: AI engines see no screens and no placements, only web pages, so they can enter an answer only through coverage pages, and logging by channel keeps them apart (by design). The treated-minus-control figure is computed by hand today; putting it in the report automatically is on the roadmap (roadmap).</div></details>
-      <details class="faq-item"><summary>AI platforms are starting to sell ads. Is GEO still necessary?</summary><div class="faq-a">In one line: paid slots buy the space beside the answer, GEO works on the answer itself; our readings contain organic visibility only. Yes, and more so once paid slots appear. Where things stand: ChatGPT has been testing sponsored slots below answers for US Free and Go users since February 2026, and OpenAI says they do not influence the answer; ads in Google AI Overviews are live in 12 English-language countries (including Indonesia, Malaysia, the Philippines and Singapore, not Vietnam or Thailand), with no opt-out and no targeting for advertisers; Perplexity withdrew from advertising in February 2026; Claude has pledged to stay ad-free; the Gemini app has no ads yet (vendor documentation, as of November 2026). A paid slot is labelled sponsored content, billed per impression, gone when the budget stops, and it does not change whom the AI recommends or cites in the body of its answer (vendor documentation and by design). GEO works on that body: being named, described correctly and cited, accumulating across several engines and independent of spend. The relationship is the same as SEO and SEM in search; paid slots are sold next to the organic answer. On measurement, our scans read answers through the engines' interfaces, which carry no consumer ad units, so our readings are organic visibility by construction (by design); if a platform ever exposes paid placements to measurement, we will report them as a separate column and never blend them into the organic reading (roadmap). Today the report contains organic visibility only, and says so.</div></details>
-      <details class="faq-item"><summary>What is the Measurement Standard?</summary><div class="faq-a">A public document (v1.1, September 2026) that defines every metric, the sampling design, confidence labels, citation coverage (4/5 engines), comparison against the client's own public pages, verification of logged actions and the rule for publishing source lists. Every number the platform shows can be traced to it. <a href="https://app.memecmo.ai/standard/MemeCMO_AI_Visibility_Measurement_Standard_v1.1.pdf">Read the standard →</a></div></details>
-      <details class="faq-item"><summary>Which AI engines and markets are covered?</summary><div class="faq-a">ChatGPT, Gemini, Perplexity, Claude and the real Google AI Overview page, location-targeted. Markets: Vietnam, Thailand, Indonesia, Malaysia, Singapore and the Philippines in their local languages, and the United States state by state (Tier-1: California, Texas, Florida, New York), with state-law frames for regulated verticals.</div></details>
-      <details class="faq-item"><summary>How is MemeCMO different from Semrush, Profound or other GEO tools?</summary><div class="faq-a">Most GEO tools stop at a dashboard. MemeCMO goes three steps further. Its ten agents produce the deliverables — standard answers, JSON-LD, gap content, placements, encyclopedia drafts — from your public facts only. Its analysis goes past the score: engines sorted by whether they read the web, the cited pages fetched and profiled, AI's answers checked against your own site, and every action measured against questions you didn't touch. And every number follows a public measurement standard, in Southeast Asian languages and US state by state. <a href="/compare/">Full comparison with sources →</a></div></details>
+      <details class="faq-item"><summary><h3>What does MemeCMO measure, and how?</h3></summary><div class="faq-a">Five standard metrics per engine, each with its numerator and denominator: presence (answers mentioning you ÷ all answers), share of voice (your mentions ÷ all tracked-brand mentions, sums to 100%), prominence, sentiment when present, and citation (answers citing your own domain). Plus top-of-mind rate and a high-intent gap list. Everything is measured on a frozen prompt panel per market and defined in the public AI Visibility Measurement Standard v1.1.</div></details>
+      <details class="faq-item"><summary><h3>Different AI accounts have different memory and personalization. Why trust the scan data?</h3></summary><div class="faq-a">In one line: scans ask in a clean session with nobody's memory, so the reading is a floor that never overstates. Scans use nobody's account. Every question goes to the engine through its interface in a clean session: no chat history, no memory, no personalization, temperature 0, wording locked word for word; each scan puts the same set of questions to 5 engines on a fixed cadence, and the full answers and cited sources are stored (by design). A reading represents a user with no history asking that question for the first time in the local language, the baseline every personalized answer grows from (by design). Same-day repeat scans: engines that answer from training memory (ChatGPT, Gemini) flip 0 to 1 of 24 questions, engines that read the web (Claude, Perplexity, Google AI Overview) flip 0 to 4 of 24, and the total score moves 1 to 5 points within a day, with the movement sitting in the search-based engines (measured, 11 repeats on two panels, July to November 2026). We also put the same 20 questions to the logged-out ChatGPT web app: the 10 branded questions scored 10/10 on both sides; on the 10 unbranded ones the web app, which searches the web, named the brand 5 times against 1 in the interface reading, and never the other way round. The clean reading is a floor, never an overstatement (measured, 2 November 2026). We then ran the same 20 questions in the founder's own logged-in accounts with memory on: the 10 branded questions were 10/10 on all four; on the 10 unbranded questions Gemini, Claude and Perplexity each named the brand 4 times, the same order as the API's 1 to 4, and only one unbranded question was named by the API but by none of those three accounts; logged-in ChatGPT scored 10/10 because account memory carried the brand asked about earlier into every later answer; the same account re-run with memory off fell to 3/10 on the unbranded questions, back in the API's range (measured, 2 November 2026). Only scheduled scans enter the trend, manual scans are spot checks; engine model swaps and failed fetches are recorded per answer and flagged in the report (by design).</div></details>
+      <details class="faq-item"><summary><h3>What AIGVR score or presence rate counts as good?</h3></summary><div class="faq-a">In one line: there is no pass mark; three rulers, and being named on category questions is what counts. There is no universal pass mark; the report gives three rulers side by side (by design). First, against your own Day-0 baseline: contract targets are written as improvement over the first reading. Second, against the competitors measured in the same scan: share of voice uses every named brand as the denominator and sums to 100%, so who the AI recommends is plain. Third, branded and unbranded questions are kept apart: on every panel we have measured, presence when the user types your name is almost always near 100% and proves little; the real battlefield is whether you are named when the user asks only about the category, a rate that usually sits between one and two in ten and is where the growth lies (measured). Industry benchmarks are published only once five or more clients share a category, so for now the benchmark is your competitors in your market (by design). Every rate shows its numerator and denominator (by design).</div></details>
+      <details class="faq-item"><summary><h3>If the numbers rise, how do we know it was GEO rather than PR, advertising or the AI's own drift?</h3></summary><div class="faq-a">In one line: log, verify, control questions, engine changes flagged separately; a net effect counts only above the noise ceiling. Four methods, layered (by design). One, every publication is logged as an action: URL, date, channel, the questions it targets; the platform fetches the page and verifies it is live. Two, after the next scheduled scan the report shows the reading before and after, per targeted question and per engine; the questions nobody targeted serve as the control, which is where the platform's own drift shows. Three, changes on the engine's side (a model swap, a switch to web search) are caught by the daily patrol, marked in the report as a methodology change and treated as a new baseline, never credited to an action. Four, the most direct evidence is a citation: when an engine cites the piece you logged, attribution needs no inference. We have run this once on a client's panel: after the site published articles titled like 8 of its core questions, presence on those 8 questions rose by a net 37 points on the web-reading engine (after subtracting the movement of the 12 control questions) and by 0 on the training-based engines; 2,000 placebo draws of random control questions put the noise ceiling on the search-based engines at about 17 points, which a net effect must clear to count (measured, August to September 2026). On a fixed panel the training-based engines' overall presence did not move in 12 weeks; what moves is the search-based engines (measured). As for PR and advertising: AI engines see no screens and no placements, only web pages, so they can enter an answer only through coverage pages, and logging by channel keeps them apart (by design). The treated-minus-control figure is computed by hand today; putting it in the report automatically is on the roadmap (roadmap).</div></details>
+      <details class="faq-item"><summary><h3>AI platforms are starting to sell ads. Is GEO still necessary?</h3></summary><div class="faq-a">In one line: paid slots buy the space beside the answer, GEO works on the answer itself; our readings contain organic visibility only. Yes, and more so once paid slots appear. Where things stand: ChatGPT has been testing sponsored slots below answers for US Free and Go users since February 2026, and OpenAI says they do not influence the answer; ads in Google AI Overviews are live in 12 English-language countries (including Indonesia, Malaysia, the Philippines and Singapore, not Vietnam or Thailand), with no opt-out and no targeting for advertisers; Perplexity withdrew from advertising in February 2026; Claude has pledged to stay ad-free; the Gemini app has no ads yet (vendor documentation, as of November 2026). A paid slot is labelled sponsored content, billed per impression, gone when the budget stops, and it does not change whom the AI recommends or cites in the body of its answer (vendor documentation and by design). GEO works on that body: being named, described correctly and cited, accumulating across several engines and independent of spend. The relationship is the same as SEO and SEM in search; paid slots are sold next to the organic answer. On measurement, our scans read answers through the engines' interfaces, which carry no consumer ad units, so our readings are organic visibility by construction (by design); if a platform ever exposes paid placements to measurement, we will report them as a separate column and never blend them into the organic reading (roadmap). Today the report contains organic visibility only, and says so.</div></details>
+      <details class="faq-item"><summary><h3>What is the Measurement Standard?</h3></summary><div class="faq-a">A public document (v1.1, September 2026) that defines every metric, the sampling design, confidence labels, citation coverage (4/5 engines), comparison against the client's own public pages, verification of logged actions and the rule for publishing source lists. Every number the platform shows can be traced to it. <a href="https://app.memecmo.ai/standard/MemeCMO_AI_Visibility_Measurement_Standard_v1.1.pdf">Read the standard →</a></div></details>
+      <details class="faq-item"><summary><h3>Which AI engines and markets are covered?</h3></summary><div class="faq-a">ChatGPT, Gemini, Perplexity, Claude and the real Google AI Overview page, location-targeted. Markets: Vietnam, Thailand, Indonesia, Malaysia, Singapore and the Philippines in their local languages, and the United States state by state (Tier-1: California, Texas, Florida, New York), with state-law frames for regulated verticals.</div></details>
+      <details class="faq-item"><summary><h3>How is MemeCMO different from Semrush, Profound or other GEO tools?</h3></summary><div class="faq-a">Most GEO tools stop at a dashboard. MemeCMO goes three steps further. Its ten agents produce the deliverables — standard answers, JSON-LD, gap content, placements, encyclopedia drafts — from your public facts only. Its analysis goes past the score: engines sorted by whether they read the web, the cited pages fetched and profiled, AI's answers checked against your own site, and every action measured against questions you didn't touch. And every number follows a public measurement standard, in Southeast Asian languages and US state by state. <a href="/compare/">Full comparison with sources →</a></div></details>
       </div></details>
     </div>
   </div>
@@ -953,7 +1103,7 @@ footer{margin-top:0}
   <div class="wrap foot">
     <span>© 2027 MemeCMO.ai</span>
     <span><a href="/about/">About</a> · <a href="/articles/">Articles</a> · <a href="https://app.memecmo.ai/pricing?lang=en">Pricing</a> · <a href="https://app.memecmo.ai/mcp?lang=en">MCP</a> · <a href="https://app.memecmo.ai/api-reference?lang=en">API</a> · <a href="https://app.memecmo.ai/guide">Guide</a> · <a href="https://app.memecmo.ai/demo">Demo</a> · <a href="/compare/">Compare</a> · <a href="/geo-vietnam/">GEO in Vietnam</a> · <a href="https://us.memecmo.ai/">US line</a> · <a href="#contact">Contact</a> · <a href="https://app.memecmo.ai/privacy">Privacy</a> · <a href="https://app.memecmo.ai/terms">Terms</a> · <a href="/llms.txt">llms.txt</a> · <a href="#hero">Back to top ↑</a></span>
-    <span class="legal">MemeCMO Tech Limited · Hong Kong CR No. 80218619<br>The scenes with people on this page were made with AI. Product screens are real screenshots.</span>
+    <span class="legal">MemeCMO Tech Limited · Hong Kong CR No. 80218619<br><time datetime="2027-01-01">Updated 1 January 2027</time><br>The scenes with people on this page were made with AI. Product screens are real screenshots.</span>
   </div>
 </footer>
 

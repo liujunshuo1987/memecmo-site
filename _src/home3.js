@@ -5,6 +5,9 @@ const SHOT = { monitor: [1124, 843], report: [1118, 838], workspace: [1118, 838]
 const MOMENTS = ['sourcing', 'store', 'team'];
 const STEPS = ['monitor', 'report', 'workspace', 'sources'];
 const GROUPS = [['perplexity', 'aio'], ['claude'], ['chatgpt', 'gemini']];
+// News and industry media on the public Vietnam list of September 2026 (app.memecmo.ai/sources/vietnam): share of 1,992 answers with sources.
+const MEDIA = [['vnexpress.net', 19.2], ['brandsvietnam.com', 12.1], ['vietnam.vn', 11.3], ['cafef.vn', 10.4]];
+const UPDATED = '2027-01-01';
 const WHO = [['brand', 'pricing'], ['agency', '#contact'], ['systems', 'mcp']];
 module.exports = function home3({ c, d, engines, href, faqIds, form, esc, lang }) {
   const qwin = (q) => `<div class="qwin"><div class="win-bar"><i></i><b>${c.ask}</b></div><p>${q}</p></div>`;
@@ -13,13 +16,16 @@ module.exports = function home3({ c, d, engines, href, faqIds, form, esc, lang }
   const shot = (k, alt, cls = '') => `<img src="/shots/home-${k}.webp" width="${SHOT[k][0]}" height="${SHOT[k][1]}" alt="${esc(alt)}" loading="lazy"${cls}>`;
   const chip = (id) => { const [name, color, svg] = engines[id]; return `<span class="eng-chip"><i style="background:${color}">${svg}</i>${id === 'aio' ? d.hero2.aio : name}</span>`; };
   const engine = (id) => { const [name, color, svg] = engines[id]; return `<span class="engine"><i style="background:${color}">${svg}</i>${id === 'aio' ? d.hero2.aio : name}</span>`; };
-  const faq = (i) => { const it = d.faq.items[i]; return `<details class="faq-item"><summary>${it.q}</summary><div class="faq-a">${it.a}</div></details>`; };
+  const faq = (i) => { const it = d.faq.items[i]; return `<details class="faq-item"><summary><h3>${it.q}</h3></summary><div class="faq-a">${it.a}</div></details>`; };
   const rest = d.faq.items.map((_, i) => i).filter((i) => !faqIds.includes(i));
+  const pct = (n) => (['vi', 'id'].includes(lang) ? String(n).replace('.', ',') : n) + '%';
+  const geoVn = lang === 'vi' ? '/vi/geo-viet-nam/' : lang.startsWith('zh') ? '/zh/geo-vietnam/' : '/geo-vietnam/';
   const to = (k) => (k.startsWith('#') ? k : href(k));
   return `<header class="h3-hero" id="hero">
   <div class="wrap">
     <div>
       <h1>${c.h1}</h1>
+      <p class="h3-def">${c.defn}</p>
       <p class="h3-p">${c.lead}</p>
       ${form}
       <div class="h3-eng">${['chatgpt', 'gemini', 'perplexity', 'claude', 'aio'].map(engine).join('')}</div>
@@ -28,14 +34,24 @@ module.exports = function home3({ c, d, engines, href, faqIds, form, esc, lang }
   </div>
 </header>
 
+<section class="h3-sec h3-pain" id="pains">
+  <div class="wrap">
+    <h2 class="h3-t">${c.pain_h}</h2>
+    <div class="pain-g">
+${c.pains.map(([q, a]) => `      <div><h3>${q}</h3><p>${a}</p></div>`).join('\n')}
+    </div>
+  </div>
+</section>
+
 <section class="h3-sec h3-facts" id="facts">
   <div class="wrap">
     <h2 class="h3-t">${c.fact_h}</h2>
     <div class="fact-row">
-      <div class="fact"><b>0.7%</b><p>${c.fact_a}</p><small>${c.fact_a_src}</small></div>
-      <div class="fact"><b>19.2%</b><p>${c.fact_b}</p><small>${c.fact_b_src}</small></div>
+      <div class="fact"><b>${pct(3.9)}</b><p>${c.fact_a}</p></div>
+      <div class="fact"><b>${pct(0.7)}</b><p>${c.fact_b}</p></div>
     </div>
-    <a class="h3-link" href="${d.hero2.src_href}">${c.fact_link}</a>
+    <p class="fact-src">${c.fact_src}</p>
+    <a class="h3-link" href="${geoVn}">${c.fact_link}</a>
   </div>
 </section>
 
@@ -55,7 +71,7 @@ ${c.scenes.map(([t, q, p], i) => `      <figure><div class="ph">${img(MOMENTS[i]
     <p class="h3-p">${c.how_lead}</p>
     <div class="how">
       <div>
-${c.steps.map(([s, t, p], i) => `        <div class="how-step" data-shot="${STEPS[i]}"><span class="k">${s}</span><h3>${t}</h3><p>${p}</p>${mac(shot(STEPS[i], `MemeCMO: ${t}`))}</div>`).join('\n')}
+${c.steps.map(([s, t, p, g], i) => `        <div class="how-step" data-shot="${STEPS[i]}"><span class="k">${s}</span><h3>${t}</h3><p>${p}</p><p class="get"><b>${c.get}</b>${g}</p>${mac(shot(STEPS[i], `MemeCMO: ${t}`))}</div>`).join('\n')}
         <a class="btn-primary mc-bloom" style="background:var(--brand-press)" href="https://app.memecmo.ai/demo">${c.demo}</a>
       </div>
       <div class="how-pane" aria-hidden="true">${mac(STEPS.map((k, i) => shot(k, '', ` data-shot="${k}"${i ? '' : ' class="on"'}`)).join(''))}</div>
@@ -63,7 +79,22 @@ ${c.steps.map(([s, t, p], i) => `        <div class="how-step" data-shot="${STEP
   </div>
 </section>
 
-<section class="h3-sec" id="corpus">
+<section class="h3-sec" id="gap">
+  <div class="wrap gap">
+    <div>
+      <h2 class="h3-t">${c.gap_h}</h2>
+      <p class="h3-p">${c.gap_p}</p>
+      <dl class="care-l">${c.gap.map(([t, p]) => `<div><dt>${t}</dt><dd>${p}</dd></div>`).join('')}</dl>
+    </div>
+    <div class="draft"><div class="win-bar"><i></i><b>${c.sample[0]}</b></div><div class="draft-b">
+      <p class="dq">${c.sample[1]}</p>
+      <p>${c.sample[2]}</p>
+      <table><tr><th scope="row">${c.sample[3]}</th><td class="blank">${c.sample[4]}</td></tr><tr><th scope="row">${c.sample[5]}</th><td>${c.sample[6]}</td></tr></table>
+    </div></div>
+  </div>
+</section>
+
+<section class="h3-sec h3-white" id="corpus">
   <div class="wrap corp">
     <div class="corp-ph">${img('facts', 1200, 800, '')}${img('newsroom', 1200, 800, '')}</div>
     <div>
@@ -75,6 +106,25 @@ ${c.steps.map(([s, t, p], i) => `        <div class="how-step" data-shot="${STEP
   </div>
 </section>
 
+<section class="h3-sec" id="media">
+  <div class="wrap">
+    <div class="med">
+      <div>
+        <h2 class="h3-t">${c.media_h}</h2>
+        <p class="h3-p">${c.media_p}</p>
+        <dl class="tests">${c.tests.map(([t, p]) => `<div><dt>${t}</dt><dd>${p}</dd></div>`).join('')}</dl>
+      </div>
+      <figure class="board">
+        <figcaption>${c.media_t}</figcaption>
+        <ol>${MEDIA.map(([n, v]) => `<li><span>${n}</span><b>${pct(v)}</b><i style="width:${(v / 20 * 100).toFixed(1)}%"></i></li>`).join('')}</ol>
+        <p class="h3-note">${c.media_src}</p>
+        <a class="h3-link" href="${d.hero2.src_href}">${c.media_link}</a>
+      </figure>
+    </div>
+    <p class="med-own">${c.media_own}</p>
+  </div>
+</section>
+
 <section class="h3-sec h3-engs" id="engines">
   <div class="wrap">
     <h2 class="h3-t">${c.eng_h}</h2>
@@ -82,6 +132,26 @@ ${c.steps.map(([s, t, p], i) => `        <div class="how-step" data-shot="${STEP
 ${c.eng.map(([t, p], i) => `      <div class="eng-r"><div class="eng-chips">${GROUPS[i].map(chip).join('')}</div><h3>${t}</h3><p>${p}</p></div>`).join('\n')}
     </div>
     <p class="h3-note">${c.eng_note}</p>
+  </div>
+</section>
+
+<section class="h3-sec" id="why">
+  <div class="wrap">
+    <h2 class="h3-t">${c.why_h}</h2>
+    <div class="why-g">
+${c.why.map(([t, p]) => `      <div><h3>${t}</h3><p>${p}</p></div>`).join('\n')}
+    </div>
+  </div>
+</section>
+
+<section class="h3-sec h3-white" id="care">
+  <div class="wrap care">
+    <div class="care-ph">${img('care', 1200, 800, '')}</div>
+    <div>
+      <h2 class="h3-t">${c.care_h}</h2>
+      <p class="h3-p">${c.care_p}</p>
+      <dl class="care-l">${c.care.map(([t, p]) => `<div><dt>${t}</dt><dd>${p}</dd></div>`).join('')}</dl>
+    </div>
   </div>
 </section>
 
@@ -141,6 +211,7 @@ ${c.prices.map(([n, u, p]) => `      <div class="price"><b>${n}</b><span>${u}</s
 
 `;
 };
+module.exports.UPDATED = UPDATED;
 module.exports.SCRIPT = `
 // The product window shows the screen of the step in view.
 const steps=[...document.querySelectorAll('.how-step')],panes=[...document.querySelectorAll('.how-pane img')];

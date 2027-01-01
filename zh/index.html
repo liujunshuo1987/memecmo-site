@@ -43,31 +43,32 @@
   "@context": "https://schema.org",
   "@type": "Organization",
   "@id": "https://memecmo.ai/#org",
-  "name": "MemeCMO.ai",
+  "name": "MemeCMO",
+  "legalName": "MemeCMO Tech Limited",
   "alternateName": [
-    "MemeCMO",
+    "MemeCMO.ai",
     "Meme CMO"
   ],
   "url": "https://memecmo.ai/",
   "logo": "https://memecmo.ai/og.png",
   "description": "MemeCMO 测量 ChatGPT、Gemini、Perplexity、Claude 和 Google AI 概览怎么回答买家、读了哪些网页，再用你公开过的事实建立可信品牌语料，并检验改动之后 AI 的回答有没有变。",
   "areaServed": [
-    "HK",
     "VN",
     "TH",
     "ID",
     "MY",
-    "PH",
     "SG",
-    "CN",
+    "PH",
     "US"
   ],
   "knowsLanguage": [
     "en",
     "zh",
+    "zh-Hant",
     "vi",
-    "fil",
+    "id",
     "th",
+    "fil",
     "ms"
   ],
   "address": {
@@ -83,9 +84,11 @@
       "availableLanguage": [
         "en",
         "zh",
+        "zh-Hant",
         "vi",
-        "fil",
+        "id",
         "th",
+        "fil",
         "ms"
       ]
     }
@@ -98,7 +101,8 @@
   "@type": "WebSite",
   "@id": "https://memecmo.ai/#website",
   "url": "https://memecmo.ai/",
-  "name": "MemeCMO.ai",
+  "name": "MemeCMO",
+  "alternateName": "MemeCMO.ai",
   "publisher": {
     "@id": "https://memecmo.ai/#org"
   },
@@ -123,6 +127,7 @@
   "name": "MemeCMO：看清 AI 怎么说你的品牌，把答案做对",
   "description": "MemeCMO 测量 ChatGPT、Gemini、Perplexity、Claude 和 Google AI 概览怎么回答买家、读了哪些网页，再用你公开过的事实建立可信品牌语料，并检验改动之后 AI 的回答有没有变。",
   "inLanguage": "zh",
+  "dateModified": "2027-01-01",
   "isPartOf": {
     "@id": "https://memecmo.ai/#website"
   },
@@ -145,18 +150,40 @@
     "TH",
     "ID",
     "MY",
-    "PH",
-    "HK",
     "SG",
-    "CN",
+    "PH",
     "US"
   ],
   "description": "MemeCMO 提供两件事：AI 可见度测量，以及可信品牌语料建设。平台用买家的语言向 ChatGPT、Gemini、Perplexity、Claude 与 Google AI 概览提问，记录谁被提到、说法是否准确、引用了哪些网页；再依据品牌公开过的事实，准备标准答案、官网修改、结构化数据和待发稿件，并在发布后与没有改动的问题对照，检验变化。",
-  "offers": {
-    "@type": "Offer",
-    "name": "平台套餐与 Credit 包",
-    "description": "单品牌 Plus：一个品牌、一个市场，每月 US$299。多品牌 Plus：前 5 个项目每月 US$1,245，第 6 个起每个 US$249。定期扫描与报告包含在内，Credit 只用于你自己加跑的扫描。媒体集团与代理商另有合作方案。"
-  }
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "Single-brand Plus",
+      "url": "https://app.memecmo.ai/pricing",
+      "price": "299.00",
+      "priceCurrency": "USD",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "299.00",
+        "priceCurrency": "USD",
+        "unitText": "MONTH"
+      },
+      "description": "单品牌 Plus：一个品牌、一个市场，每月 US$299。多品牌 Plus：前 5 个项目每月 US$1,245，第 6 个起每个 US$249。定期扫描与报告包含在内，Credit 只用于你自己加跑的扫描。媒体集团与代理商另有合作方案。"
+    },
+    {
+      "@type": "Offer",
+      "name": "Multi-brand Plus",
+      "url": "https://app.memecmo.ai/pricing",
+      "price": "1245.00",
+      "priceCurrency": "USD",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "1245.00",
+        "priceCurrency": "USD",
+        "unitText": "MONTH"
+      }
+    }
+  ]
 }
 </script>
 <script type="application/ld+json">
@@ -619,11 +646,22 @@ html[lang^="zh"] .h3-hero h1{letter-spacing:0;line-height:1.26}
 .h3-hero h1{text-wrap:balance}
 html[lang="vi"] .h3-hero h1{font-size:clamp(30px,4.2vw,52px)}
 /* facts */
-.h3-facts{background:var(--surface);border-top:1px solid var(--edge);border-bottom:1px solid var(--edge)}
+.h3-white,.h3-pain{background:var(--surface);border-top:1px solid var(--edge);border-bottom:1px solid var(--edge)}
+.h3-def{font-size:20px;font-weight:600;line-height:1.55;margin-top:var(--s-5);max-width:30em;text-wrap:pretty}
+html[lang^="zh"] :is(.h3-t,.pain-g h3,.draft .dq){word-break:keep-all;overflow-wrap:anywhere}
+/* what clients say */
+.pain-g{display:grid;grid-template-columns:repeat(3,1fr);gap:0 56px;margin-top:48px}
+.pain-g>div{padding:28px 0 32px;border-top:2px solid var(--ink)}
+.pain-g h3{font-size:20px;font-weight:700;line-height:1.5;text-wrap:pretty}
+.pain-g p{font-size:16px;line-height:1.7;color:var(--dim);margin-top:12px}
+.h3-facts{background:#1F1719;color:#fff}
+.h3-facts .fact p,.h3-facts .fact-src{color:#E9DCD5}
+.fact-src{font-size:14px;line-height:1.6;max-width:46em;margin-bottom:var(--s-5)}
+.h3-facts .h3-link{color:#F0A9B5}.h3-facts .h3-link:hover{color:#fff}
 .h3-facts .h3-t{max-width:17em}
 .fact-row{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin:56px 0 40px}
 .fact b{display:block;font-size:clamp(64px,10vw,124px);font-weight:700;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
-.fact:first-child b{color:#9E3F50}
+.fact:last-child b{color:#F0A9B5}
 .fact p{font-size:18px;line-height:1.6;margin-top:var(--s-4);max-width:24em}
 .fact small{display:block;font-size:13px;color:var(--dim);margin-top:var(--s-2)}
 /* moments */
@@ -653,6 +691,40 @@ html[lang="vi"] .h3-hero h1{font-size:clamp(30px,4.2vw,52px)}
 .how-pane .mac-screen,.how-step .mac-screen{aspect-ratio:4/3;position:relative}
 .how-pane .mac-screen img{position:absolute;inset:0;opacity:0;transition:opacity var(--dur-slow) var(--ease-signature)}
 .how-pane .mac-screen img.on{opacity:1}
+.how-step .get{font-size:15px;color:var(--ink);margin-top:14px;padding-left:14px;border-left:3px solid var(--brand)}
+.how-step .get b{display:block;font-size:13px;color:#9E3F50}
+/* gap article */
+.gap{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.draft{background:var(--surface);border:2px solid var(--ink);border-radius:8px;box-shadow:8px 8px 0 var(--ink)}
+.draft .win-bar b{font-size:12px}
+.draft-b{padding:28px 30px 30px}
+.draft .dq{font-size:22px;font-weight:700;line-height:1.45;color:var(--ink);margin-bottom:14px;text-wrap:balance}
+.draft p{font-size:16px;line-height:1.75}
+.draft table{width:100%;border-collapse:collapse;margin-top:20px;font-size:15px;line-height:1.5}
+.draft th,.draft td{text-align:left;padding:12px 0;border-top:1px solid var(--edge);vertical-align:top}
+.draft th{width:34%;font-weight:600;padding-right:14px}
+.draft .blank{color:#9E3F50;font-weight:600}
+/* media reading report */
+.med{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+.tests{margin-top:var(--s-8)}
+.tests>div{display:grid;grid-template-columns:8em 1fr;gap:16px;padding:14px 0;border-top:1px solid var(--edge)}
+.tests dt{font-weight:700;font-size:16px}.tests dd{font-size:16px;line-height:1.55;color:var(--dim)}
+.board figcaption{font-size:17px;font-weight:700;line-height:1.5;padding-bottom:14px;border-bottom:2px solid var(--ink)}
+.board ol{list-style:none}
+.board li{display:grid;grid-template-columns:1fr auto;gap:8px 16px;align-items:baseline;padding:16px 0 14px;font-size:17px}
+.board li b{font-size:22px;font-variant-numeric:tabular-nums}
+.board li i{grid-column:1/3;height:10px;background:var(--brand);border-radius:2px}
+.board .h3-note{margin:12px 0 18px;line-height:1.6}
+.med-own{font-size:17px;font-weight:600;line-height:1.65;margin-top:48px;padding-top:24px;border-top:2px solid var(--ink)}
+/* why, care */
+.why-g{display:grid;grid-template-columns:1fr 1fr;gap:44px 72px;margin-top:48px}
+.why-g h3{font-size:24px;font-weight:700;line-height:1.4}
+.why-g p{font-size:17px;line-height:1.7;color:var(--dim);margin-top:8px}
+.care{display:grid;grid-template-columns:.95fr 1.05fr;gap:72px;align-items:center}
+.care-ph img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:28% 50%;border-radius:8px}
+.care-l{margin-top:var(--s-6)}
+.care-l>div{display:grid;grid-template-columns:9em 1fr;gap:20px;padding:18px 0;border-top:1px solid var(--edge)}
+.care-l dt{font-size:16px;font-weight:700;line-height:1.55}.care-l dd{font-size:16px;line-height:1.65;color:var(--dim)}
 /* corpus */
 .corp{display:grid;grid-template-columns:1.1fr .9fr;gap:72px;align-items:center}
 .corp-ph{position:relative;padding:0 0 88px}
@@ -662,7 +734,7 @@ html[lang="vi"] .h3-hero h1{font-size:clamp(30px,4.2vw,52px)}
 .corp dt{font-size:18px;font-weight:700}
 .corp dd{font-size:16px;line-height:1.65;color:var(--dim);margin:2px 0 var(--s-5)}
 .corp .no{font-size:15px;font-weight:600;padding-top:var(--s-5);border-top:2px solid var(--ink)}
-.corp .h3-t{font-size:clamp(28px,3.2vw,38px)}
+:is(.corp,.gap,.med,.care) .h3-t{font-size:clamp(26px,3vw,36px)}
 /* engines */
 .h3-engs{background:var(--surface);border-top:1px solid var(--edge);border-bottom:1px solid var(--edge)}
 .eng-t{margin-top:var(--s-10);border-top:2px solid var(--ink)}
@@ -695,6 +767,7 @@ html[lang="vi"] .h3-hero h1{font-size:clamp(30px,4.2vw,52px)}
 .fq .faq-list{margin-top:0;max-width:none;gap:0}
 .fq .faq-item{border:0;border-bottom:1px solid var(--edge);border-radius:0;box-shadow:none;padding:0;background:none}
 .fq .faq-item summary{font-size:17px;padding:20px 0}
+.fq .faq-item summary h3{display:inline;font:inherit;letter-spacing:inherit}
 .fq .faq-a{font-size:15.5px;line-height:1.75}
 .fq .faq-a a{color:#9E3F50;text-decoration:underline}
 .fq .more>summary{color:#9E3F50}
@@ -719,7 +792,11 @@ footer{margin-top:0}
 @media(max-width:960px){
   .h3-sec,.h3-contact{padding:72px 0}
   .h3-hero{padding:calc(64px + 32px) 0 56px}
-  .h3-hero .wrap,.fact-row,.how,.corp,.lp,.fq,.h3-contact .wrap{grid-template-columns:minmax(0,1fr);gap:48px}
+  .h3-hero .wrap,.fact-row,.how,.corp,.lp,.fq,.h3-contact .wrap,.gap,.med,.care{grid-template-columns:minmax(0,1fr);gap:48px}
+  .pain-g,.why-g{grid-template-columns:minmax(0,1fr);gap:0}
+  .pain-g{margin-top:32px}.pain-g>div{padding:22px 0 26px}
+  .why-g{gap:32px;margin-top:32px}
+  .care-ph img{aspect-ratio:3/2;object-position:50% 50%}
   .h3-photo>img{aspect-ratio:1/1;object-position:50% 30%}
   .h3-photo .qwin{left:12px;bottom:-22px}
   .fact-row{gap:40px;margin:40px 0}
@@ -740,7 +817,7 @@ footer{margin-top:0}
   .who-g{grid-template-columns:minmax(0,1fr);gap:32px}
 }
 @media(prefers-reduced-motion:reduce){.qwin p::after{animation:none}.how-pane .mac-screen img{transition:none}}
-@media(max-width:480px){.h3-hero h1{font-size:clamp(30px,9vw,36px)}}
+@media(max-width:480px){.tests>div,.care-l>div{grid-template-columns:1fr;gap:2px}.draft-b{padding:22px 20px}.h3-def{font-size:18px}.h3-hero h1{font-size:clamp(30px,9vw,36px)}}
 </style>
 </head>
 <body>
@@ -783,7 +860,8 @@ footer{margin-top:0}
   <div class="wrap">
     <div>
       <h1>让你的品牌，<br>成为 AI 给出的<span class="u">答案</span>。</h1>
-      <p class="h3-p">买家问 AI 的时候，它提到谁、说得对不对、读了哪些网页？先看清楚，再用可核实的品牌资料，把答案一步步做对。</p>
+      <p class="h3-def">MemeCMO 是 AI 可见度测量与品牌语料平台，服务东南亚和美国市场的品牌。</p>
+      <p class="h3-p">买家问 AI 的时候，它提到谁、说得对不对、读了哪些网页？我们先测清楚，再用你的真实资料补上缺的内容，然后回头看答案变了没有。</p>
       <form class="hero-scan" action="https://app.memecmo.ai/onboarding" method="get">
       <label class="hero-scan-label" for="heroUrl">你的品牌官网</label>
       <div class="hero-scan-box">
@@ -801,14 +879,29 @@ footer{margin-top:0}
   </div>
 </header>
 
+<section class="h3-sec h3-pain" id="pains">
+  <div class="wrap">
+    <h2 class="h3-t">这些话，你是不是也说过？</h2>
+    <div class="pain-g">
+      <div><h3>客户问 AI 该找谁，名单里有对手，没有我们。</h3><p>我们找出是哪些问题、哪个 AI、哪些网页，把对手带进了答案。</p></div>
+      <div><h3>AI 提到了我们，说的却是几年前的数字。</h3><p>我们理出一份现行说法，标明哪些旧数字该停用，再看 AI 有没有改口。</p></div>
+      <div><h3>官网改了好几版，AI 好像没看见。</h3><p>有的 AI 会读官网，有的多读第三方，有的主要靠训练。先分清楚，再决定改哪里。</p></div>
+      <div><h3>文章发了不少，老板问有没有用，我答不上来。</h3><p>每篇都登记，再和没动过的问题对照。变了还是没变，都看得见。</p></div>
+      <div><h3>服务商给了一个分数，我不知道是怎么算的。</h3><p>每个比例都附分子和分母，点开就是 AI 的原文。测量标准全文公开。</p></div>
+      <div><h3>进了新市场，当地的 AI 回答里几乎没有我们。</h3><p>我们用当地语言出题、测量和写内容，不拿英文结果代替。</p></div>
+    </div>
+  </div>
+</section>
+
 <section class="h3-sec h3-facts" id="facts">
   <div class="wrap">
-    <h2 class="h3-t">买家还不认识你时，AI 几乎不读你的官网。</h2>
+    <h2 class="h3-t">买家还不认识你时，AI 很少提到你，也几乎不读你的官网。</h2>
     <div class="fact-row">
-      <div class="fact"><b>0.7%</b><p>AI 在这个阶段读到的来源里，只有这么多来自品牌自己的官网。</p><small>12 个品牌，3,011 条带引用的回答，2026 年 6 至 10 月，越南</small></div>
-      <div class="fact"><b>19.2%</b><p>的带引用回答，引用了同一家新闻网站 vnexpress.net。</p><small>1,992 条中的 382 条，2026 年 9 月，越南</small></div>
+      <div class="fact"><b>3.9%</b><p>的回答提到了被测的品牌。</p></div>
+      <div class="fact"><b>0.7%</b><p>的来源是品牌自己的官网，其余都来自第三方。</p></div>
     </div>
-    <a class="h3-link" href="https://app.memecmo.ai/sources/vietnam">看越南 AI 常引用的网站</a>
+    <p class="fact-src">买家刚开始了解品类的阶段。整项研究覆盖 12 个品牌、3,011 条带引用的回答，2026 年 6 至 10 月，越南</p>
+    <a class="h3-link" href="/zh/geo-vietnam/">看这两个数字的完整说明</a>
   </div>
 </section>
 
@@ -816,7 +909,7 @@ footer{margin-top:0}
   <div class="wrap">
     <h2 class="h3-t">买家在这些时候问 AI</h2>
     <div class="mom">
-      <figure><div class="ph"><img class="h3-img" src="/scenes/sourcing.webp" width="1200" height="1500" alt="" loading="lazy"></div><div class="qwin"><div class="win-bar"><i></i><b>买家在问 AI</b></div><p>这种面料，越南有哪些可靠的供应商？</p></div><figcaption><b style="color:var(--ink)">挑选供应商</b><br>没被提到，就进不了比较名单。</figcaption></figure>
+      <figure><div class="ph"><img class="h3-img" src="/scenes/sourcing.webp" width="1200" height="1500" alt="" loading="lazy"></div><div class="qwin"><div class="win-bar"><i></i><b>买家在问 AI</b></div><p>这种面料，越南有哪些可靠的供应商？</p></div><figcaption><b style="color:var(--ink)">挑选供应商</b><br>没被提到，很可能进不了比较名单。</figcaption></figure>
       <figure><div class="ph"><img class="h3-img" src="/scenes/store.webp" width="1200" height="800" alt="" loading="lazy"></div><div class="qwin"><div class="win-bar"><i></i><b>买家在问 AI</b></div><p>敏感肌用哪种沐浴露比较温和？</p></div><figcaption><b style="color:var(--ink)">站在货架前</b><br>问题里没有品牌名，先被说出来的占了先机。</figcaption></figure>
       <figure><div class="ph"><img class="h3-img" src="/scenes/team.webp" width="1200" height="800" alt="" loading="lazy"></div><div class="qwin"><div class="win-bar"><i></i><b>买家在问 AI</b></div><p>这家公司在越南做过哪些项目？</p></div><figcaption><b style="color:var(--ink)">决定要不要合作</b><br>伙伴也会先查你：你是谁，各处说法是否一致。</figcaption></figure>
     </div>
@@ -826,14 +919,14 @@ footer{margin-top:0}
 
 <section class="h3-sec h3-how" id="measure">
   <div class="wrap">
-    <h2 class="h3-t">看清、判断、做对、检验</h2>
+    <h2 class="h3-t">MemeCMO 四步法：看清、判断、做对、检验</h2>
     <p class="h3-p">同一组题，同一把尺。做了什么、变了什么，都能翻出来看。</p>
     <div class="how">
       <div>
-        <div class="how-step" data-shot="monitor"><span class="k">看清</span><h3>AI 现在怎么说你</h3><p>用买家的语言，向五个 AI 提问。核心题每天问，更完整的题库每周问。每个比例都列出分子和分母，点开就是 AI 的完整回答。</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-monitor.webp" width="1124" height="843" alt="MemeCMO: AI 现在怎么说你" loading="lazy"></div></div></div>
-        <div class="how-step" data-shot="report"><span class="k">判断</span><h3>该先争哪个位置</h3><p>看 AI 因为什么提到你和对手，又是哪些网页决定了答案。商业洞察会给出可选的方向，并标明每句话是实测、推断还是假设。</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-report.webp" width="1118" height="838" alt="MemeCMO: 该先争哪个位置" loading="lazy"></div></div></div>
-        <div class="how-step" data-shot="workspace"><span class="k">做对</span><h3>补上缺的那一页</h3><p>标准答案、官网修改、结构化数据、待发稿件，都只用你公开过的事实。找不到出处的数字会留空，由你来填。</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-workspace.webp" width="1118" height="838" alt="MemeCMO: 补上缺的那一页" loading="lazy"></div></div></div>
-        <div class="how-step" data-shot="sources"><span class="k">检验</span><h3>改动之后，AI 变了没有</h3><p>登记已经发布的内容。平台核对网页是否在线，再把它针对的问题，和你没动过的问题放在一起比。</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-sources.webp" width="1068" height="801" alt="MemeCMO: 改动之后，AI 变了没有" loading="lazy"></div></div></div>
+        <div class="how-step" data-shot="monitor"><span class="k">看清</span><h3>AI 现在怎么说你</h3><p>用买家的语言，向五个 AI 提问。核心题每天问，更完整的题库每周问。每个比例都列出分子和分母，点开就是 AI 的完整回答。</p><p class="get"><b>你会拿到</b>首次基线、五个 AI 的完整回答、每条回答引用的网页</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-monitor.webp" width="1124" height="843" alt="MemeCMO: AI 现在怎么说你" loading="lazy"></div></div></div>
+        <div class="how-step" data-shot="report"><span class="k">判断</span><h3>该先争哪个位置</h3><p>看 AI 因为什么提到你和对手，又是哪些网页决定了答案。商业洞察会给出可选的方向，并标明每句话是实测、推断还是假设。</p><p class="get"><b>你会拿到</b>缺口清单、引用来源分析、附依据的方向建议</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-report.webp" width="1118" height="838" alt="MemeCMO: 该先争哪个位置" loading="lazy"></div></div></div>
+        <div class="how-step" data-shot="workspace"><span class="k">做对</span><h3>写出缺的那一篇</h3><p>从缺口清单里最要紧的问题开始写。所有内容只用你公开过或上传的资料，找不到出处的数字会留空，由你来填。</p><p class="get"><b>你会拿到</b>缺口文章、标准答案、官网修改稿、结构化数据</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-workspace.webp" width="1118" height="838" alt="MemeCMO: 写出缺的那一篇" loading="lazy"></div></div></div>
+        <div class="how-step" data-shot="sources"><span class="k">检验</span><h3>改动之后，AI 变了没有</h3><p>登记已经发布的内容。平台核对网页是否在线，再把它针对的问题，和你没动过的问题放在一起比。</p><p class="get"><b>你会拿到</b>发布记录、前后对照、每周摘要</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-sources.webp" width="1068" height="801" alt="MemeCMO: 改动之后，AI 变了没有" loading="lazy"></div></div></div>
         <a class="btn-primary mc-bloom" style="background:var(--brand-press)" href="https://app.memecmo.ai/demo">打开在线演示</a>
       </div>
       <div class="how-pane" aria-hidden="true"><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-monitor.webp" width="1124" height="843" alt="" loading="lazy" data-shot="monitor" class="on"><img src="/shots/home-report.webp" width="1118" height="838" alt="" loading="lazy" data-shot="report"><img src="/shots/home-workspace.webp" width="1118" height="838" alt="" loading="lazy" data-shot="workspace"><img src="/shots/home-sources.webp" width="1068" height="801" alt="" loading="lazy" data-shot="sources"></div></div></div>
@@ -841,7 +934,22 @@ footer{margin-top:0}
   </div>
 </section>
 
-<section class="h3-sec" id="corpus">
+<section class="h3-sec" id="gap">
+  <div class="wrap gap">
+    <div>
+      <h2 class="h3-t">缺口文章：<br>买家在问，网上还没有你的答案。</h2>
+      <p class="h3-p">AI 提到了对手，却没提到你，这道题就是一个缺口。我们为它写一篇可以审阅发布的文章。</p>
+      <dl class="care-l"><div><dt>开头就回答</dt><dd>第一段直接回答买家的问题，再讲理由。</dd></div><div><dt>只用真实资料</dt><dd>数字都有出处。没有出处，就留空等你补。</dd></div><div><dt>写给当地买家</dt><dd>用他们的说法和比较方式写，不是翻译稿。</dd></div><div><dt>连问答和标记一起给</dt><dd>附上常见问题和结构化数据，网站团队可以直接用。</dd></div></dl>
+    </div>
+    <div class="draft"><div class="win-bar"><i></i><b>示例</b></div><div class="draft-b">
+      <p class="dq">在越南找包装供应商，先看哪三点？</p>
+      <p>先看三点：能不能做你要的规格，交期能不能写进合同，有没有同类客户可以查证。</p>
+      <table><tr><th scope="row">年产能</th><td class="blank">待填：资料里没有出处</td></tr><tr><th scope="row">交期</th><td>14 天，来源：公司产品手册第 6 页</td></tr></table>
+    </div></div>
+  </div>
+</section>
+
+<section class="h3-sec h3-white" id="corpus">
   <div class="wrap corp">
     <div class="corp-ph"><img class="" src="/scenes/facts.webp" width="1200" height="800" alt="" loading="lazy"><img class="" src="/scenes/newsroom.webp" width="1200" height="800" alt="" loading="lazy"></div>
     <div>
@@ -850,6 +958,25 @@ footer{margin-top:0}
       <dl><dt>一份事实清单</dt><dd>现在该怎么说，哪些旧数字不能再用。</dd><dt>发布前核对</dt><dd>稿件里的数字和说法，逐条对照清单。</dd><dt>发布后追踪</dt><dd>网页还在不在，AI 有没有采用新的说法？</dd></dl>
       <p class="no">我们不编造用户评价，也不假扮买家发帖。</p>
     </div>
+  </div>
+</section>
+
+<section class="h3-sec" id="media">
+  <div class="wrap">
+    <div class="med">
+      <div>
+        <h2 class="h3-t">T1 媒体阅读报告：<br>AI 在读谁？</h2>
+        <p class="h3-p">AI 的回答来自它读到的网页。我们逐条记下它引用了谁，再用三道测试，挑出最值得先争取的来源。</p>
+        <dl class="tests"><div><dt>够多</dt><dd>至少 40 条回答引用过</dd></div><div><dt>够广</dt><dd>至少两个 AI 引用过</dd></div><div><dt>够稳</dt><dd>前后两个 30 天都出现</dd></div></dl>
+      </div>
+      <figure class="board">
+        <figcaption>AI 在越南最常引用的新闻与行业媒体</figcaption>
+        <ol><li><span>vnexpress.net</span><b>19.2%</b><i style="width:96.0%"></i></li><li><span>brandsvietnam.com</span><b>12.1%</b><i style="width:60.5%"></i></li><li><span>vietnam.vn</span><b>11.3%</b><i style="width:56.5%"></i></li><li><span>cafef.vn</span><b>10.4%</b><i style="width:52.0%"></i></li></ol>
+        <p class="h3-note">占 1,992 条带引用回答的比例，10 个品牌题组，6 个行业，2026 年 9 月。名次由规则算出，不能花钱上榜。</p>
+        <a class="h3-link" href="https://app.memecmo.ai/sources/vietnam">看完整的越南来源榜</a>
+      </figure>
+    </div>
+    <p class="med-own">在你的项目里，看到的是你这个品类的来源，以及被引用网页的结构和更新日期。</p>
   </div>
 </section>
 
@@ -862,6 +989,29 @@ footer{margin-top:0}
       <div class="eng-r"><div class="eng-chips"><span class="eng-chip"><i style="background:#4F8A8B"><svg width="16" height="12" viewBox="0 0 9 7" shape-rendering="crispEdges" aria-hidden="true"><path fill="#FFFFFF" d="M1 0h7v1h-7zM0 1h9v1h-9zM0 2h2v1h-2zM3 2h1v1h-1zM5 2h1v1h-1zM7 2h2v1h-2zM0 3h9v1h-9zM1 4h7v1h-7zM2 5h2v1h-2zM2 6h1v1h-1z"/></svg></i>ChatGPT</span><span class="eng-chip"><i style="background:#5B7FA6"><svg width="16" height="16" viewBox="0 0 9 9" shape-rendering="crispEdges" aria-hidden="true"><path fill="#FFFFFF" d="M4 0h1v2h-1zM3 2h3v1h-3zM2 3h5v1h-5zM0 4h9v1h-9zM2 5h5v1h-5zM3 6h3v1h-3zM4 7h1v2h-1z"/></svg></i>Gemini</span></div><h3>主要凭训练时学到的内容</h3><p>同一套事实，长期、一致地公开发布。</p></div>
     </div>
     <p class="h3-note">分类来自扫描结果。AI 改了回答方式，分类也会跟着改。</p>
+  </div>
+</section>
+
+<section class="h3-sec" id="why">
+  <div class="wrap">
+    <h2 class="h3-t">凭什么相信 MemeCMO</h2>
+    <div class="why-g">
+      <div><h3>尺子公开</h3><p>题目先固定，标准全文公开。分数按规则计算，谁都不能手改。</p></div>
+      <div><h3>账本越记越厚</h3><p>做了什么、哪天发布、答案有没有变，都记在你的项目里。这段历史，以后补不回来。</p></div>
+      <div><h3>原文都留着</h3><p>每个判定都能查到 AI 的完整回答。截至 2026 年 12 月 28 日，平台已存下 17,051 条。</p></div>
+      <div><h3>没变化也照写</h3><p>测量出了错，我们会说明。做了没有效果，报告里也看得到。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="h3-sec h3-white" id="care">
+  <div class="wrap care">
+    <div class="care-ph"><img class="" src="/scenes/care.webp" width="1200" height="800" alt="" loading="lazy"></div>
+    <div>
+      <h2 class="h3-t">不只给你一个看板，<br>还陪你走下一步。</h2>
+      <p class="h3-p">GEO 不是一次做完的事。你走到哪一步，我们就告诉你现在该做什么。</p>
+      <dl class="care-l"><div><dt>开始时</dt><dd>建好品牌资料和题库，测出第一份基线。哪些说法是对的，由你确认。</dd></div><div><dt>每周</dt><dd>一份看得懂的摘要：什么变了、为什么重要、先做哪一件。</dd></div><div><dt>每次纠正之后</dt><dd>你改过的竞品、题目和文案都会留下，下次继续用。</dd></div><div><dt>需要人手时</dt><dd>当地伙伴可以协助内容、媒体投放和月度复盘。范围和报价单独商定。</dd></div></dl>
+    </div>
   </div>
 </section>
 
@@ -901,21 +1051,21 @@ footer{margin-top:0}
       <p class="mk" id="market"><b>覆盖的市场</b>越南、泰国、印度尼西亚、马来西亚、新加坡、菲律宾，都用当地语言测量。美国按州测量。 <a class="h3-link" href="https://us.memecmo.ai/">美国站</a></p>
     </div>
     <div class="faq-list">
-      <details class="faq-item"><summary>什么是 GEO（生成式引擎优化)?</summary><div class="faq-a">GEO 是优化品牌在 ChatGPT、Gemini、Perplexity、Claude、Google AI Overview 等生成式 AI 引擎中如何被呈现的实践。SEO 针对排序的链接列表，GEO 针对答案本身——你的品牌是否被提及、有多显著、是否准确、引擎引用了哪些信源。</div></details>
-      <details class="faq-item"><summary>GEO 和 SEO 有何不同？</summary><div class="faq-a">SEO 优化在蓝色链接列表中的排名；GEO 优化在生成答案中的收录、准确性与显著度。杠杆不同：结构化数据、权威第三方引用、对买家问题的标准答案、为被引用而写的内容——而不是外链与关键词密度。</div></details>
-      <details class="faq-item"><summary>怎样防止 AI 编造事实？</summary><div class="faq-a">内容智能体只能使用品牌档案与你上传资料里的数字；找不到出处的数字一律变成占位符，由你填入。竞品与其供应商域名被排除出投放目标，生硬直译会被改写成市场用语，无出处的宣称会被标旗，而且我们不替你发布任何内容——你发布，然后记录行动，我们核验。</div></details>
-      <details class="faq-item"><summary>如何计费？</summary><div class="faq-a">一个项目就是一个品牌加一个市场。单品牌 Plus 每个项目每月 US$299。多品牌 Plus 前 5 个项目每月 US$1,245，第 6 个起每个 US$249。定期扫描与报告包含在内，Credit 只用于你自己加跑的扫描。媒体集团与代理商另有合作方案。 <a href="https://app.memecmo.ai/pricing">套餐与 Credit →</a></div></details>
-      <details class="faq-item"><summary>数据归谁——反馈归谁？</summary><div class="faq-a">你的品牌事实、商标与资料归你；平台、题库方法与评分规则归我们。你的团队做的每一次纠正——重标竞品、改写提示词、记录行动——都连同理由被记录并复用，反馈成为项目的资产。订阅结束后，数据至少保留 90 天，供你导出或恢复订阅；我们公开的任何数字都来自不少于 5 个品牌并去标识化。</div></details>
-      <details class="faq-item"><summary>MemeCMO 适合谁？</summary><div class="faq-a">进入东南亚的品牌——尤其是出海的中国企业；守卫本土市场的区域品牌；答案因州而异的美国规制行业品牌；以及作为渠道伙伴服务他们的代理商与媒体集团。</div></details>
+      <details class="faq-item"><summary><h3>什么是 GEO（生成式引擎优化)?</h3></summary><div class="faq-a">GEO 是优化品牌在 ChatGPT、Gemini、Perplexity、Claude、Google AI Overview 等生成式 AI 引擎中如何被呈现的实践。SEO 针对排序的链接列表，GEO 针对答案本身——你的品牌是否被提及、有多显著、是否准确、引擎引用了哪些信源。</div></details>
+      <details class="faq-item"><summary><h3>GEO 和 SEO 有何不同？</h3></summary><div class="faq-a">SEO 优化在蓝色链接列表中的排名；GEO 优化在生成答案中的收录、准确性与显著度。杠杆不同：结构化数据、权威第三方引用、对买家问题的标准答案、为被引用而写的内容——而不是外链与关键词密度。</div></details>
+      <details class="faq-item"><summary><h3>怎样防止 AI 编造事实？</h3></summary><div class="faq-a">内容智能体只能使用品牌档案与你上传资料里的数字；找不到出处的数字一律变成占位符，由你填入。竞品与其供应商域名被排除出投放目标，生硬直译会被改写成市场用语，无出处的宣称会被标旗，而且我们不替你发布任何内容——你发布，然后记录行动，我们核验。</div></details>
+      <details class="faq-item"><summary><h3>如何计费？</h3></summary><div class="faq-a">一个项目就是一个品牌加一个市场。单品牌 Plus 每个项目每月 US$299。多品牌 Plus 前 5 个项目每月 US$1,245，第 6 个起每个 US$249。定期扫描与报告包含在内，Credit 只用于你自己加跑的扫描。媒体集团与代理商另有合作方案。 <a href="https://app.memecmo.ai/pricing">套餐与 Credit →</a></div></details>
+      <details class="faq-item"><summary><h3>数据归谁——反馈归谁？</h3></summary><div class="faq-a">你的品牌事实、商标与资料归你；平台、题库方法与评分规则归我们。你的团队做的每一次纠正——重标竞品、改写提示词、记录行动——都连同理由被记录并复用，反馈成为项目的资产。订阅结束后，数据至少保留 90 天，供你导出或恢复订阅；我们公开的任何数字都来自不少于 5 个品牌并去标识化。</div></details>
+      <details class="faq-item"><summary><h3>MemeCMO 适合谁？</h3></summary><div class="faq-a">进入东南亚的品牌——尤其是出海的中国企业；守卫本土市场的区域品牌；答案因州而异的美国规制行业品牌；以及作为渠道伙伴服务他们的代理商与媒体集团。</div></details>
       <details class="faq-item more"><summary>更多关于测量方法的问题</summary><div class="faq-list">
-      <details class="faq-item"><summary>MemeCMO 测量什么，怎么测？</summary><div class="faq-a">逐引擎的五个标准指标，每个都带分子分母：出现率（提到你的回答 ÷ 全部回答）、声量份额（你的提及 ÷ 所有被追踪品牌的提及，合计 100%）、显著度、出现时情感、引用（引用你自有域名的回答）。另有首位推荐率与高意图缺口清单。全部在每个市场的冻结提示词面板上测量，定义写在公开的《AI 可见度测量标准》v1.1 里。</div></details>
-      <details class="faq-item"><summary>不同 AI 账户的记忆和个性化各不相同，扫描数据凭什么可信？</summary><div class="faq-a">一句话：扫描在干净会话里问，没有任何账户的记忆，读数是不会高估的下限。 扫描不用任何人的账户。每个问题都通过引擎的接口在干净会话里提问：没有历史对话、没有记忆、没有个性化，温度设为 0，措辞逐字锁定；每次扫描用同一组题问 5 个引擎，按固定节奏重复，完整回答和引用来源全部存档（设计）。读数代表「一个没有历史的用户用当地语言第一次问这个问题」，任何个性化回答都从这条基线长出来（设计）。同日重复扫描：靠训练记忆回答的引擎（ChatGPT、Gemini）24 题里 0 到 1 题翻转，联网检索的引擎（Claude、Perplexity、Google AI 概览）0 到 4 题翻转，总分同日相差 1 到 5 分，差异集中在检索型引擎（实测，2026 年 7 至 11 月两个面板共 11 次重复）。我们还把同一组 20 题拿到免登录的 ChatGPT 网页上对照：含品牌名的 10 题两边都是 10/10；不含品牌名的 10 题，联网的网页版点到品牌 5 次，接口读数 1 次，网页没点名时接口从不点名。干净读数是下限，不会高估（实测，2026-11-02）。 再用创始人本人登录、开着记忆的四个账户跑同一组 20 题：含品牌名的 10 题四边都是 10/10；不含品牌名的 10 题，Gemini、Claude、Perplexity 各点到品牌 4 次，与接口的 1 到 4 次同量级，无品牌题里只有 1 题是接口点名而这三个账户都没点名；ChatGPT 登录版 10/10，是账户记忆把前面问过的品牌带进了后面每个回答；同一账户关掉记忆重跑，无品牌题降到 3/10，回到接口的量级（实测，2026-11-02）。 只有定时扫描进入趋势，手动扫描只做抽查；引擎换模型、抓取失败逐条记录并在报告里标注（设计）。</div></details>
-      <details class="faq-item"><summary>AIGVR 或出现率达到多少才算好？</summary><div class="faq-a">一句话：没有及格线，看三把尺，品类题上被点到才算真本事。 没有放之四海的及格线，报告里同时给三把尺（设计）。一，与你自己的 Day-0 基线比：合同目标写成相对首轮读数的改善幅度。二，与同一次扫描里测到的竞争对手比：声量份额以所有被点名品牌为分母、合计 100%，谁被 AI 推荐一目了然。三，把品牌词问题和无品牌的品类问题分开看：在我们量过的所有面板上，问到你名字时的出现率几乎总是接近 100%，说明不了什么；真正的战场是用户只问品类、不提品牌时你是否被点到，这个比率通常只有一到两成，也是增长空间所在（实测）。行业基准只在同一品类有 5 家以上客户时才发布，现阶段的基准就是你市场里的对手（设计）。所有比率都带分子和分母（设计）。</div></details>
-      <details class="faq-item"><summary>指标涨了，怎么知道是 GEO、PR 还是广告的功劳，而不是 AI 自己的波动？</summary><div class="faq-a">一句话：登记、核验、对照题、引擎变化单独标注；净效应要越过噪声上限才算数。 四个办法叠加（设计）。一，每一次发布都登记为行动：网址、日期、渠道、针对的问题，平台抓取核验页面是否在线。二，下一次定时扫描后，按被针对的问题、按引擎给出发布前后的读数；没有被针对的问题同时作为对照，平台整体的涨落由此看出来。三，引擎自身的变化（换模型、开始联网搜索）由每日巡检发现，在报告里标为方法变更并视为新基线，不记在任何行动头上。四，最直接的证据是引用：引擎在回答里引用了你登记的那篇稿子，归因不需要推断。这套办法在一个客户的面板上算过一次：官网发布与 8 道核心问题同名的文章后，联网检索引擎上这 8 题的出现率净升 37 分（已扣除 12 道对照题的变化），训练型引擎为 0；用随机抽取的对照题做 2000 次安慰剂检验，检索型引擎的噪声上限约 17 分，净效应要越过这条线才算数（实测，2026 年 8 至 9 月）。固定面板上，训练型引擎的整体出现率 12 周内没有变化，会动的是检索型引擎（实测）。至于 PR 与广告：AI 引擎看不到屏幕和投放，只看得到网页，它们只能通过报道页面进入回答，登记时按渠道分类即可区分（设计）。「处理组减对照组」的净效应数字目前由人工计算，自动进报告在路线图上（路线图）。</div></details>
-      <details class="faq-item"><summary>AI 平台开始卖广告了，还需要做 GEO 吗？</summary><div class="faq-a">一句话：付费位买的是旁边的位置，GEO 做的是回答正文；我们的读数只含自然可见度。 需要，付费位出现后更需要。现状：ChatGPT 自 2026 年 2 月起在美国 Free 与 Go 档测试回答底部的赞助位，OpenAI 称它不影响回答；Google AI 概览的广告已在 12 个英语国家上线（含印尼、马来西亚、菲律宾、新加坡，不含越南与泰国），广告主不可退出、不可定向；Perplexity 于 2026 年 2 月退出广告；Claude 承诺无广告；Gemini 应用暂无（厂商文档，截至 2026 年 11 月）。付费位是标注出来的赞助内容，按展示计费，预算一停就消失，它不改变 AI 在回答正文里推荐谁、引用谁（厂商 + 设计）。GEO 做的是正文本身：被点名、被说对、被引用，而且在多个引擎上累积，不随预算起伏。两者的关系和搜索里的 SEO 与 SEM 一样，付费位正是放在自然答案旁边卖的。测量上，我们的扫描通过接口读取回答，接口里没有面向消费者的广告位，所以读数天然是自然可见度（设计）；哪天某个平台把付费展示开放给测量，我们会作为单独一列报告，绝不混进自然读数（路线图）。现在报告里只有自然可见度，并且明确写明。</div></details>
-      <details class="faq-item"><summary>什么是《测量标准》？</summary><div class="faq-a">一份公开文档（v1.1,2026 年 9 月），定义每个指标、采样设计、置信标注、引用覆盖（4/5 引擎）、与客户自有公开页面的比对、已记录行动的核验，以及信源清单的公开规则。平台展示的每个数字都能追溯到它。<a href="https://app.memecmo.ai/standard/MemeCMO_AI_Visibility_Measurement_Standard_v1.1.pdf">阅读标准 →</a></div></details>
-      <details class="faq-item"><summary>覆盖哪些 AI 引擎与市场？</summary><div class="faq-a">ChatGPT、Gemini、Perplexity、Claude 与真实的 Google AI Overview 页面（带地区定位）。市场：越南、泰国、印尼、马来西亚、新加坡、菲律宾（本地语言），以及美国逐州（一线：加州、德州、佛州、纽约州），规制行业附州级法规框架。</div></details>
-      <details class="faq-item"><summary>MemeCMO 和 Semrush、Profound 等 GEO 工具有何不同？</summary><div class="faq-a">多数 GEO 工具止步于一块看板。MemeCMO 多走了三步。第一，十个智能体直接产出交付物——标准答案、JSON-LD、缺口内容、投放、百科草稿——只以你的公开事实为依据。第二，分析不止于分数：按是否读网页给引擎归类，抓取被引页面并做画像，把 AI 的回答与你自己的官网对照，并把每个行动与你没有动过的问题对比测量。第三，每个数字都遵循一份公开的测量标准，并用东南亚各国语言测量、在美国逐州测量。<a href="/compare/">完整对比表（含来源）→</a></div></details>
+      <details class="faq-item"><summary><h3>MemeCMO 测量什么，怎么测？</h3></summary><div class="faq-a">逐引擎的五个标准指标，每个都带分子分母：出现率（提到你的回答 ÷ 全部回答）、声量份额（你的提及 ÷ 所有被追踪品牌的提及，合计 100%）、显著度、出现时情感、引用（引用你自有域名的回答）。另有首位推荐率与高意图缺口清单。全部在每个市场的冻结提示词面板上测量，定义写在公开的《AI 可见度测量标准》v1.1 里。</div></details>
+      <details class="faq-item"><summary><h3>不同 AI 账户的记忆和个性化各不相同，扫描数据凭什么可信？</h3></summary><div class="faq-a">一句话：扫描在干净会话里问，没有任何账户的记忆，读数是不会高估的下限。 扫描不用任何人的账户。每个问题都通过引擎的接口在干净会话里提问：没有历史对话、没有记忆、没有个性化，温度设为 0，措辞逐字锁定；每次扫描用同一组题问 5 个引擎，按固定节奏重复，完整回答和引用来源全部存档（设计）。读数代表「一个没有历史的用户用当地语言第一次问这个问题」，任何个性化回答都从这条基线长出来（设计）。同日重复扫描：靠训练记忆回答的引擎（ChatGPT、Gemini）24 题里 0 到 1 题翻转，联网检索的引擎（Claude、Perplexity、Google AI 概览）0 到 4 题翻转，总分同日相差 1 到 5 分，差异集中在检索型引擎（实测，2026 年 7 至 11 月两个面板共 11 次重复）。我们还把同一组 20 题拿到免登录的 ChatGPT 网页上对照：含品牌名的 10 题两边都是 10/10；不含品牌名的 10 题，联网的网页版点到品牌 5 次，接口读数 1 次，网页没点名时接口从不点名。干净读数是下限，不会高估（实测，2026-11-02）。 再用创始人本人登录、开着记忆的四个账户跑同一组 20 题：含品牌名的 10 题四边都是 10/10；不含品牌名的 10 题，Gemini、Claude、Perplexity 各点到品牌 4 次，与接口的 1 到 4 次同量级，无品牌题里只有 1 题是接口点名而这三个账户都没点名；ChatGPT 登录版 10/10，是账户记忆把前面问过的品牌带进了后面每个回答；同一账户关掉记忆重跑，无品牌题降到 3/10，回到接口的量级（实测，2026-11-02）。 只有定时扫描进入趋势，手动扫描只做抽查；引擎换模型、抓取失败逐条记录并在报告里标注（设计）。</div></details>
+      <details class="faq-item"><summary><h3>AIGVR 或出现率达到多少才算好？</h3></summary><div class="faq-a">一句话：没有及格线，看三把尺，品类题上被点到才算真本事。 没有放之四海的及格线，报告里同时给三把尺（设计）。一，与你自己的 Day-0 基线比：合同目标写成相对首轮读数的改善幅度。二，与同一次扫描里测到的竞争对手比：声量份额以所有被点名品牌为分母、合计 100%，谁被 AI 推荐一目了然。三，把品牌词问题和无品牌的品类问题分开看：在我们量过的所有面板上，问到你名字时的出现率几乎总是接近 100%，说明不了什么；真正的战场是用户只问品类、不提品牌时你是否被点到，这个比率通常只有一到两成，也是增长空间所在（实测）。行业基准只在同一品类有 5 家以上客户时才发布，现阶段的基准就是你市场里的对手（设计）。所有比率都带分子和分母（设计）。</div></details>
+      <details class="faq-item"><summary><h3>指标涨了，怎么知道是 GEO、PR 还是广告的功劳，而不是 AI 自己的波动？</h3></summary><div class="faq-a">一句话：登记、核验、对照题、引擎变化单独标注；净效应要越过噪声上限才算数。 四个办法叠加（设计）。一，每一次发布都登记为行动：网址、日期、渠道、针对的问题，平台抓取核验页面是否在线。二，下一次定时扫描后，按被针对的问题、按引擎给出发布前后的读数；没有被针对的问题同时作为对照，平台整体的涨落由此看出来。三，引擎自身的变化（换模型、开始联网搜索）由每日巡检发现，在报告里标为方法变更并视为新基线，不记在任何行动头上。四，最直接的证据是引用：引擎在回答里引用了你登记的那篇稿子，归因不需要推断。这套办法在一个客户的面板上算过一次：官网发布与 8 道核心问题同名的文章后，联网检索引擎上这 8 题的出现率净升 37 分（已扣除 12 道对照题的变化），训练型引擎为 0；用随机抽取的对照题做 2000 次安慰剂检验，检索型引擎的噪声上限约 17 分，净效应要越过这条线才算数（实测，2026 年 8 至 9 月）。固定面板上，训练型引擎的整体出现率 12 周内没有变化，会动的是检索型引擎（实测）。至于 PR 与广告：AI 引擎看不到屏幕和投放，只看得到网页，它们只能通过报道页面进入回答，登记时按渠道分类即可区分（设计）。「处理组减对照组」的净效应数字目前由人工计算，自动进报告在路线图上（路线图）。</div></details>
+      <details class="faq-item"><summary><h3>AI 平台开始卖广告了，还需要做 GEO 吗？</h3></summary><div class="faq-a">一句话：付费位买的是旁边的位置，GEO 做的是回答正文；我们的读数只含自然可见度。 需要，付费位出现后更需要。现状：ChatGPT 自 2026 年 2 月起在美国 Free 与 Go 档测试回答底部的赞助位，OpenAI 称它不影响回答；Google AI 概览的广告已在 12 个英语国家上线（含印尼、马来西亚、菲律宾、新加坡，不含越南与泰国），广告主不可退出、不可定向；Perplexity 于 2026 年 2 月退出广告；Claude 承诺无广告；Gemini 应用暂无（厂商文档，截至 2026 年 11 月）。付费位是标注出来的赞助内容，按展示计费，预算一停就消失，它不改变 AI 在回答正文里推荐谁、引用谁（厂商 + 设计）。GEO 做的是正文本身：被点名、被说对、被引用，而且在多个引擎上累积，不随预算起伏。两者的关系和搜索里的 SEO 与 SEM 一样，付费位正是放在自然答案旁边卖的。测量上，我们的扫描通过接口读取回答，接口里没有面向消费者的广告位，所以读数天然是自然可见度（设计）；哪天某个平台把付费展示开放给测量，我们会作为单独一列报告，绝不混进自然读数（路线图）。现在报告里只有自然可见度，并且明确写明。</div></details>
+      <details class="faq-item"><summary><h3>什么是《测量标准》？</h3></summary><div class="faq-a">一份公开文档（v1.1,2026 年 9 月），定义每个指标、采样设计、置信标注、引用覆盖（4/5 引擎）、与客户自有公开页面的比对、已记录行动的核验，以及信源清单的公开规则。平台展示的每个数字都能追溯到它。<a href="https://app.memecmo.ai/standard/MemeCMO_AI_Visibility_Measurement_Standard_v1.1.pdf">阅读标准 →</a></div></details>
+      <details class="faq-item"><summary><h3>覆盖哪些 AI 引擎与市场？</h3></summary><div class="faq-a">ChatGPT、Gemini、Perplexity、Claude 与真实的 Google AI Overview 页面（带地区定位）。市场：越南、泰国、印尼、马来西亚、新加坡、菲律宾（本地语言），以及美国逐州（一线：加州、德州、佛州、纽约州），规制行业附州级法规框架。</div></details>
+      <details class="faq-item"><summary><h3>MemeCMO 和 Semrush、Profound 等 GEO 工具有何不同？</h3></summary><div class="faq-a">多数 GEO 工具止步于一块看板。MemeCMO 多走了三步。第一，十个智能体直接产出交付物——标准答案、JSON-LD、缺口内容、投放、百科草稿——只以你的公开事实为依据。第二，分析不止于分数：按是否读网页给引擎归类，抓取被引页面并做画像，把 AI 的回答与你自己的官网对照，并把每个行动与你没有动过的问题对比测量。第三，每个数字都遵循一份公开的测量标准，并用东南亚各国语言测量、在美国逐州测量。<a href="/compare/">完整对比表（含来源）→</a></div></details>
       </div></details>
     </div>
   </div>
@@ -953,7 +1103,7 @@ footer{margin-top:0}
   <div class="wrap foot">
     <span>© 2027 MemeCMO.ai</span>
     <span><a href="/zh/about/">关于我们</a> · <a href="/zh/articles/">文章</a> · <a href="https://app.memecmo.ai/pricing?lang=zh">定价</a> · <a href="https://app.memecmo.ai/mcp?lang=zh">MCP</a> · <a href="https://app.memecmo.ai/api-reference?lang=zh">API</a> · <a href="https://app.memecmo.ai/guide">使用说明</a> · <a href="https://app.memecmo.ai/demo">Demo</a> · <a href="/compare/">Compare</a> · <a href="/zh/geo-vietnam/">越南 GEO</a> · <a href="https://us.memecmo.ai/">美国线</a> · <a href="#contact">联系</a> · <a href="https://app.memecmo.ai/privacy">Privacy</a> · <a href="https://app.memecmo.ai/terms">Terms</a> · <a href="/llms.txt">llms.txt</a> · <a href="#hero">回到顶部 ↑</a></span>
-    <span class="legal">MemeCMO Tech Limited · Hong Kong CR No. 80218619<br>页面中的人物场景图由 AI 生成。产品画面为真实截图。</span>
+    <span class="legal">MemeCMO Tech Limited · Hong Kong CR No. 80218619<br><time datetime="2027-01-01">更新于 2027 年 1 月 1 日</time><br>页面中的人物场景图由 AI 生成。产品画面为真实截图。</span>
   </div>
 </footer>
 

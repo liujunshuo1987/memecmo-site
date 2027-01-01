@@ -29,9 +29,9 @@ function home3Template(locale) {
   const c = HOME3[locale];
   const form = between('<form class="hero-scan', '</form>').replace(' mc-enter" style="--i:3"', '"').replace('{{HERO_SCAN_NOTE}}', c.scan_note) + '</form>';
   const card = between('<div class="form-card">', '    </div>\n  </div>\n</section>\n\n<footer>');
-  const body = home3({ c, d: dicts[locale], engines: ENGINE_MARKS, href: (k) => navHref(locale, k), faqIds: [0, 1, 7, 10, 11, 12], form, esc }).replace('{{FORM_CARD}}', () => card.trim());
+  const body = home3({ c, d: dicts[locale], engines: ENGINE_MARKS, href: (k) => navHref(locale, k), faqIds: [0, 1, 7, 10, 11, 12], form, esc, lang: locale }).replace('{{FORM_CARD}}', () => card.trim());
   return (between('<!DOCTYPE', '</style>') + HOME3_CSS + between('</style>', '<header class="hero"') + body + TPL.slice(TPL.indexOf('<footer>')))
-    .replace('{{FOOTER_LICENSE}}', () => `{{FOOTER_LICENSE}}<br>${c.ai_note}`)
+    .replace('{{FOOTER_LICENSE}}', () => `{{FOOTER_LICENSE}}<br><time datetime="${home3.UPDATED}">${c.updated}</time><br>${c.ai_note}`)
     .replace('const contactForm=', () => home3.SCRIPT + 'const contactForm=');
 }
 // The Articles column (built by _src/build_articles.py, which also writes the registry read below).
@@ -114,13 +114,14 @@ function jsonLd(locale) {
       "@context": "https://schema.org",
       "@type": "Organization",
       "@id": SITE_URL + '/#org',
-      "name": "MemeCMO.ai",
-      "alternateName": ["MemeCMO", "Meme CMO"],
+      "name": "MemeCMO",
+      "legalName": "MemeCMO Tech Limited",
+      "alternateName": ["MemeCMO.ai", "Meme CMO"],
       "url": SITE_URL + '/',
       "logo": SITE_URL + '/og.png',
       "description": d.meta.description,
-      "areaServed": ["HK", "VN", "TH", "ID", "MY", "PH", "SG", "CN", "US"],
-      "knowsLanguage": ["en", "zh", "vi", "fil", "th", "ms"],
+      "areaServed": ["VN", "TH", "ID", "MY", "SG", "PH", "US"],
+      "knowsLanguage": ["en", "zh", "zh-Hant", "vi", "id", "th", "fil", "ms"],
       "address": {
         "@type": "PostalAddress",
         "addressRegion": "Hong Kong",
@@ -130,7 +131,7 @@ function jsonLd(locale) {
         "@type": "ContactPoint",
         "contactType": "sales",
         "email": "samchan@memecmo.ai",
-        "availableLanguage": ["en", "zh", "vi", "fil", "th", "ms"]
+        "availableLanguage": ["en", "zh", "zh-Hant", "vi", "id", "th", "fil", "ms"]
       }]
     },
     {
@@ -138,7 +139,8 @@ function jsonLd(locale) {
       "@type": "WebSite",
       "@id": SITE_URL + '/#website',
       "url": SITE_URL + '/',
-      "name": "MemeCMO.ai",
+      "name": "MemeCMO",
+      "alternateName": "MemeCMO.ai",
       "publisher": { "@id": SITE_URL + '/#org' },
       "inLanguage": LOCALES.map(lc => dicts[lc].hreflang)
     },
@@ -150,6 +152,7 @@ function jsonLd(locale) {
       "name": d.meta.title,
       "description": d.meta.description,
       "inLanguage": d.hreflang,
+      "dateModified": home3.UPDATED,
       "isPartOf": { "@id": SITE_URL + '/#website' },
       "about": { "@id": SITE_URL + '/#org' }
     },
@@ -159,13 +162,17 @@ function jsonLd(locale) {
       "name": d.service.name,
       "serviceType": "Generative Engine Optimization",
       "provider": { "@id": SITE_URL + '/#org' },
-      "areaServed": ["VN", "TH", "ID", "MY", "PH", "HK", "SG", "CN", "US"],
+      "areaServed": ["VN", "TH", "ID", "MY", "SG", "PH", "US"],
       "description": d.service.description,
-      "offers": {
+      "offers": [["Single-brand Plus", "299.00"], ["Multi-brand Plus", "1245.00"]].map(([name, price], i) => ({
         "@type": "Offer",
-        "name": d.service.offer_name,
-        "description": d.service.offer_desc
-      }
+        "name": name,
+        "url": "https://app.memecmo.ai/pricing",
+        "price": price,
+        "priceCurrency": "USD",
+        "priceSpecification": { "@type": "UnitPriceSpecification", "price": price, "priceCurrency": "USD", "unitText": "MONTH" },
+        ...(i ? {} : { "description": d.service.offer_desc })
+      }))
     },
     {
       "@context": "https://schema.org",

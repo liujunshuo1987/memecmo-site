@@ -43,31 +43,32 @@
   "@context": "https://schema.org",
   "@type": "Organization",
   "@id": "https://memecmo.ai/#org",
-  "name": "MemeCMO.ai",
+  "name": "MemeCMO",
+  "legalName": "MemeCMO Tech Limited",
   "alternateName": [
-    "MemeCMO",
+    "MemeCMO.ai",
     "Meme CMO"
   ],
   "url": "https://memecmo.ai/",
   "logo": "https://memecmo.ai/og.png",
   "description": "MemeCMO mengukur cara ChatGPT, Gemini, Perplexity, Claude dan Google AI Overview menjawab pembeli serta halaman yang dibacanya, membina korpus jenama yang dipercayai daripada fakta yang telah anda terbitkan, dan menyemak sama ada jawapan itu berubah.",
   "areaServed": [
-    "HK",
     "VN",
     "TH",
     "ID",
     "MY",
-    "PH",
     "SG",
-    "CN",
+    "PH",
     "US"
   ],
   "knowsLanguage": [
     "en",
     "zh",
+    "zh-Hant",
     "vi",
-    "fil",
+    "id",
     "th",
+    "fil",
     "ms"
   ],
   "address": {
@@ -83,9 +84,11 @@
       "availableLanguage": [
         "en",
         "zh",
+        "zh-Hant",
         "vi",
-        "fil",
+        "id",
         "th",
+        "fil",
         "ms"
       ]
     }
@@ -98,7 +101,8 @@
   "@type": "WebSite",
   "@id": "https://memecmo.ai/#website",
   "url": "https://memecmo.ai/",
-  "name": "MemeCMO.ai",
+  "name": "MemeCMO",
+  "alternateName": "MemeCMO.ai",
   "publisher": {
     "@id": "https://memecmo.ai/#org"
   },
@@ -123,6 +127,7 @@
   "name": "MemeCMO: ketahui apa kata AI tentang jenama anda, dan betulkan jawapannya",
   "description": "MemeCMO mengukur cara ChatGPT, Gemini, Perplexity, Claude dan Google AI Overview menjawab pembeli serta halaman yang dibacanya, membina korpus jenama yang dipercayai daripada fakta yang telah anda terbitkan, dan menyemak sama ada jawapan itu berubah.",
   "inLanguage": "ms",
+  "dateModified": "2027-01-01",
   "isPartOf": {
     "@id": "https://memecmo.ai/#website"
   },
@@ -145,18 +150,40 @@
     "TH",
     "ID",
     "MY",
-    "PH",
-    "HK",
     "SG",
-    "CN",
+    "PH",
     "US"
   ],
   "description": "MemeCMO melakukan dua perkara: mengukur keterlihatan dalam AI dan membina korpus jenama yang dipercayai. Platform ini mengemukakan soalan yang ditanya pembeli kepada ChatGPT, Gemini, Perplexity, Claude dan Google AI Overview dalam bahasa pembeli, lalu merekodkan siapa yang disebut, sama ada isinya tepat dan halaman mana yang dipetik. Daripada fakta yang telah diterbitkan oleh jenama, ia menyediakan jawapan standard, suntingan laman web, data berstruktur dan artikel, kemudian membandingkan soalan yang diusahakan dengan soalan yang tidak disentuh.",
-  "offers": {
-    "@type": "Offer",
-    "name": "Pelan platform dan pek kredit",
-    "description": "Single-brand Plus US$299 sebulan untuk satu jenama di satu pasaran. Multi-brand Plus US$1,245 sebulan untuk 5 projek pertama, kemudian US$249 setiap satu. Imbasan berjadual dan laporan sudah termasuk; kredit hanya untuk imbasan tambahan yang anda jalankan sendiri. Kumpulan media dan agensi: terma rakan kongsi disediakan atas permintaan."
-  }
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "Single-brand Plus",
+      "url": "https://app.memecmo.ai/pricing",
+      "price": "299.00",
+      "priceCurrency": "USD",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "299.00",
+        "priceCurrency": "USD",
+        "unitText": "MONTH"
+      },
+      "description": "Single-brand Plus US$299 sebulan untuk satu jenama di satu pasaran. Multi-brand Plus US$1,245 sebulan untuk 5 projek pertama, kemudian US$249 setiap satu. Imbasan berjadual dan laporan sudah termasuk; kredit hanya untuk imbasan tambahan yang anda jalankan sendiri. Kumpulan media dan agensi: terma rakan kongsi disediakan atas permintaan."
+    },
+    {
+      "@type": "Offer",
+      "name": "Multi-brand Plus",
+      "url": "https://app.memecmo.ai/pricing",
+      "price": "1245.00",
+      "priceCurrency": "USD",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "1245.00",
+        "priceCurrency": "USD",
+        "unitText": "MONTH"
+      }
+    }
+  ]
 }
 </script>
 <script type="application/ld+json">
@@ -619,11 +646,22 @@ html[lang^="zh"] .h3-hero h1{letter-spacing:0;line-height:1.26}
 .h3-hero h1{text-wrap:balance}
 html[lang="vi"] .h3-hero h1{font-size:clamp(30px,4.2vw,52px)}
 /* facts */
-.h3-facts{background:var(--surface);border-top:1px solid var(--edge);border-bottom:1px solid var(--edge)}
+.h3-white,.h3-pain{background:var(--surface);border-top:1px solid var(--edge);border-bottom:1px solid var(--edge)}
+.h3-def{font-size:20px;font-weight:600;line-height:1.55;margin-top:var(--s-5);max-width:30em;text-wrap:pretty}
+html[lang^="zh"] :is(.h3-t,.pain-g h3,.draft .dq){word-break:keep-all;overflow-wrap:anywhere}
+/* what clients say */
+.pain-g{display:grid;grid-template-columns:repeat(3,1fr);gap:0 56px;margin-top:48px}
+.pain-g>div{padding:28px 0 32px;border-top:2px solid var(--ink)}
+.pain-g h3{font-size:20px;font-weight:700;line-height:1.5;text-wrap:pretty}
+.pain-g p{font-size:16px;line-height:1.7;color:var(--dim);margin-top:12px}
+.h3-facts{background:#1F1719;color:#fff}
+.h3-facts .fact p,.h3-facts .fact-src{color:#E9DCD5}
+.fact-src{font-size:14px;line-height:1.6;max-width:46em;margin-bottom:var(--s-5)}
+.h3-facts .h3-link{color:#F0A9B5}.h3-facts .h3-link:hover{color:#fff}
 .h3-facts .h3-t{max-width:17em}
 .fact-row{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin:56px 0 40px}
 .fact b{display:block;font-size:clamp(64px,10vw,124px);font-weight:700;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
-.fact:first-child b{color:#9E3F50}
+.fact:last-child b{color:#F0A9B5}
 .fact p{font-size:18px;line-height:1.6;margin-top:var(--s-4);max-width:24em}
 .fact small{display:block;font-size:13px;color:var(--dim);margin-top:var(--s-2)}
 /* moments */
@@ -653,6 +691,40 @@ html[lang="vi"] .h3-hero h1{font-size:clamp(30px,4.2vw,52px)}
 .how-pane .mac-screen,.how-step .mac-screen{aspect-ratio:4/3;position:relative}
 .how-pane .mac-screen img{position:absolute;inset:0;opacity:0;transition:opacity var(--dur-slow) var(--ease-signature)}
 .how-pane .mac-screen img.on{opacity:1}
+.how-step .get{font-size:15px;color:var(--ink);margin-top:14px;padding-left:14px;border-left:3px solid var(--brand)}
+.how-step .get b{display:block;font-size:13px;color:#9E3F50}
+/* gap article */
+.gap{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.draft{background:var(--surface);border:2px solid var(--ink);border-radius:8px;box-shadow:8px 8px 0 var(--ink)}
+.draft .win-bar b{font-size:12px}
+.draft-b{padding:28px 30px 30px}
+.draft .dq{font-size:22px;font-weight:700;line-height:1.45;color:var(--ink);margin-bottom:14px;text-wrap:balance}
+.draft p{font-size:16px;line-height:1.75}
+.draft table{width:100%;border-collapse:collapse;margin-top:20px;font-size:15px;line-height:1.5}
+.draft th,.draft td{text-align:left;padding:12px 0;border-top:1px solid var(--edge);vertical-align:top}
+.draft th{width:34%;font-weight:600;padding-right:14px}
+.draft .blank{color:#9E3F50;font-weight:600}
+/* media reading report */
+.med{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+.tests{margin-top:var(--s-8)}
+.tests>div{display:grid;grid-template-columns:8em 1fr;gap:16px;padding:14px 0;border-top:1px solid var(--edge)}
+.tests dt{font-weight:700;font-size:16px}.tests dd{font-size:16px;line-height:1.55;color:var(--dim)}
+.board figcaption{font-size:17px;font-weight:700;line-height:1.5;padding-bottom:14px;border-bottom:2px solid var(--ink)}
+.board ol{list-style:none}
+.board li{display:grid;grid-template-columns:1fr auto;gap:8px 16px;align-items:baseline;padding:16px 0 14px;font-size:17px}
+.board li b{font-size:22px;font-variant-numeric:tabular-nums}
+.board li i{grid-column:1/3;height:10px;background:var(--brand);border-radius:2px}
+.board .h3-note{margin:12px 0 18px;line-height:1.6}
+.med-own{font-size:17px;font-weight:600;line-height:1.65;margin-top:48px;padding-top:24px;border-top:2px solid var(--ink)}
+/* why, care */
+.why-g{display:grid;grid-template-columns:1fr 1fr;gap:44px 72px;margin-top:48px}
+.why-g h3{font-size:24px;font-weight:700;line-height:1.4}
+.why-g p{font-size:17px;line-height:1.7;color:var(--dim);margin-top:8px}
+.care{display:grid;grid-template-columns:.95fr 1.05fr;gap:72px;align-items:center}
+.care-ph img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:28% 50%;border-radius:8px}
+.care-l{margin-top:var(--s-6)}
+.care-l>div{display:grid;grid-template-columns:9em 1fr;gap:20px;padding:18px 0;border-top:1px solid var(--edge)}
+.care-l dt{font-size:16px;font-weight:700;line-height:1.55}.care-l dd{font-size:16px;line-height:1.65;color:var(--dim)}
 /* corpus */
 .corp{display:grid;grid-template-columns:1.1fr .9fr;gap:72px;align-items:center}
 .corp-ph{position:relative;padding:0 0 88px}
@@ -662,7 +734,7 @@ html[lang="vi"] .h3-hero h1{font-size:clamp(30px,4.2vw,52px)}
 .corp dt{font-size:18px;font-weight:700}
 .corp dd{font-size:16px;line-height:1.65;color:var(--dim);margin:2px 0 var(--s-5)}
 .corp .no{font-size:15px;font-weight:600;padding-top:var(--s-5);border-top:2px solid var(--ink)}
-.corp .h3-t{font-size:clamp(28px,3.2vw,38px)}
+:is(.corp,.gap,.med,.care) .h3-t{font-size:clamp(26px,3vw,36px)}
 /* engines */
 .h3-engs{background:var(--surface);border-top:1px solid var(--edge);border-bottom:1px solid var(--edge)}
 .eng-t{margin-top:var(--s-10);border-top:2px solid var(--ink)}
@@ -695,6 +767,7 @@ html[lang="vi"] .h3-hero h1{font-size:clamp(30px,4.2vw,52px)}
 .fq .faq-list{margin-top:0;max-width:none;gap:0}
 .fq .faq-item{border:0;border-bottom:1px solid var(--edge);border-radius:0;box-shadow:none;padding:0;background:none}
 .fq .faq-item summary{font-size:17px;padding:20px 0}
+.fq .faq-item summary h3{display:inline;font:inherit;letter-spacing:inherit}
 .fq .faq-a{font-size:15.5px;line-height:1.75}
 .fq .faq-a a{color:#9E3F50;text-decoration:underline}
 .fq .more>summary{color:#9E3F50}
@@ -719,7 +792,11 @@ footer{margin-top:0}
 @media(max-width:960px){
   .h3-sec,.h3-contact{padding:72px 0}
   .h3-hero{padding:calc(64px + 32px) 0 56px}
-  .h3-hero .wrap,.fact-row,.how,.corp,.lp,.fq,.h3-contact .wrap{grid-template-columns:minmax(0,1fr);gap:48px}
+  .h3-hero .wrap,.fact-row,.how,.corp,.lp,.fq,.h3-contact .wrap,.gap,.med,.care{grid-template-columns:minmax(0,1fr);gap:48px}
+  .pain-g,.why-g{grid-template-columns:minmax(0,1fr);gap:0}
+  .pain-g{margin-top:32px}.pain-g>div{padding:22px 0 26px}
+  .why-g{gap:32px;margin-top:32px}
+  .care-ph img{aspect-ratio:3/2;object-position:50% 50%}
   .h3-photo>img{aspect-ratio:1/1;object-position:50% 30%}
   .h3-photo .qwin{left:12px;bottom:-22px}
   .fact-row{gap:40px;margin:40px 0}
@@ -740,7 +817,7 @@ footer{margin-top:0}
   .who-g{grid-template-columns:minmax(0,1fr);gap:32px}
 }
 @media(prefers-reduced-motion:reduce){.qwin p::after{animation:none}.how-pane .mac-screen img{transition:none}}
-@media(max-width:480px){.h3-hero h1{font-size:clamp(30px,9vw,36px)}}
+@media(max-width:480px){.tests>div,.care-l>div{grid-template-columns:1fr;gap:2px}.draft-b{padding:22px 20px}.h3-def{font-size:18px}.h3-hero h1{font-size:clamp(30px,9vw,36px)}}
 </style>
 </head>
 <body>
@@ -783,7 +860,8 @@ footer{margin-top:0}
   <div class="wrap">
     <div>
       <h1>Jadikan jenama anda<br><span class="u">jawapan</span> AI.</h1>
-      <p class="h3-p">Apabila pembeli bertanya kepada AI, siapa yang disebut, adakah isinya betul, dan halaman mana yang dibaca? Lihat dengan jelas dahulu, kemudian betulkan dengan fakta jenama yang boleh disemak oleh sesiapa sahaja.</p>
+      <p class="h3-def">MemeCMO ialah platform pengukuran keterlihatan AI dan korpus jenama untuk jenama di Asia Tenggara dan Amerika Syarikat.</p>
+      <p class="h3-p">Apabila pembeli bertanya kepada AI, siapa yang disebut, adakah isinya betul, dan halaman mana yang dibaca? Kami mengukurnya dahulu, menggunakan fakta sebenar anda untuk menulis apa yang belum ada, kemudian menyemak semula sama ada jawapannya berubah.</p>
       <form class="hero-scan" action="https://app.memecmo.ai/onboarding" method="get">
       <label class="hero-scan-label" for="heroUrl">Laman web jenama anda</label>
       <div class="hero-scan-box">
@@ -801,14 +879,29 @@ footer{margin-top:0}
   </div>
 </header>
 
+<section class="h3-sec h3-pain" id="pains">
+  <div class="wrap">
+    <h2 class="h3-t">Pernahkah anda berkata begini?</h2>
+    <div class="pain-g">
+      <div><h3>Pelanggan bertanya kepada AI siapa yang patut dipilih. Pesaing ada dalam senarai, kami tiada.</h3><p>Kami mencari soalan mana, enjin AI mana dan halaman mana yang membawa pesaing ke dalam jawapan.</p></div>
+      <div><h3>AI ada menyebut kami, tetapi dengan angka beberapa tahun lalu.</h3><p>Kami menyusun fakta yang terpakai hari ini, menandakan angka lama yang perlu ditinggalkan, kemudian memantau sama ada AI mengubah ayatnya.</p></div>
+      <div><h3>Laman web sudah beberapa kali diubah, tetapi AI seolah-olah tidak nampak.</h3><p>Ada AI yang membaca laman anda, ada yang lebih banyak membaca pihak ketiga, ada yang bergantung pada data latihan. Bezakan dahulu, kemudian putuskan apa yang perlu diubah.</p></div>
+      <div><h3>Banyak artikel sudah diterbitkan. Bos bertanya sama ada ia berkesan, saya tiada jawapan.</h3><p>Setiap artikel direkodkan dan dibandingkan dengan soalan yang anda tidak sentuh. Berubah atau tidak, semuanya dapat dilihat.</p></div>
+      <div><h3>Agensi memberi kami satu skor. Saya tidak tahu cara ia dikira.</h3><p>Setiap peratusan menunjukkan pengangka dan penyebutnya, dan satu klik membuka jawapan asal AI. Standard pengukurannya terbuka sepenuhnya.</p></div>
+      <div><h3>Kami memasuki pasaran baharu, dan AI hampir tidak menyebut kami dalam bahasa tempatan.</h3><p>Kami bertanya, mengukur dan menulis dalam bahasa itu. Hasil bahasa Inggeris tidak dijadikan pengganti.</p></div>
+    </div>
+  </div>
+</section>
+
 <section class="h3-sec h3-facts" id="facts">
   <div class="wrap">
-    <h2 class="h3-t">Sebelum pembeli mengenali anda, AI hampir tidak membaca laman web anda.</h2>
+    <h2 class="h3-t">Sebelum pembeli mengenali anda, AI jarang menyebut anda dan hampir tidak membaca laman web anda.</h2>
     <div class="fact-row">
-      <div class="fact"><b>0.7%</b><p>daripada sumber yang dibaca AI pada peringkat ini datang daripada laman web jenama sendiri.</p><small>12 jenama, 3,011 jawapan dengan sumber, Jun hingga Oktober 2026, Vietnam</small></div>
-      <div class="fact"><b>19.2%</b><p>daripada jawapan dengan sumber memetik satu laman berita yang sama, vnexpress.net.</p><small>382 daripada 1,992 jawapan, September 2026, Vietnam</small></div>
+      <div class="fact"><b>3.9%</b><p>jawapan menyebut jenama yang diukur.</p></div>
+      <div class="fact"><b>0.7%</b><p>sumber ialah laman web jenama itu sendiri. Selebihnya pihak ketiga.</p></div>
     </div>
-    <a class="h3-link" href="https://app.memecmo.ai/sources/vietnam">Lihat laman yang kerap dipetik AI di Vietnam</a>
+    <p class="fact-src">Peringkat pembeli baru mula mengenali kategori produk. Keseluruhan kajian meliputi 12 jenama dan 3,011 jawapan bersumber, Jun hingga Oktober 2026, Vietnam</p>
+    <a class="h3-link" href="/geo-vietnam/">Baca penjelasan penuh tentang dua angka ini</a>
   </div>
 </section>
 
@@ -816,7 +909,7 @@ footer{margin-top:0}
   <div class="wrap">
     <h2 class="h3-t">Saat pembeli bertanya kepada AI</h2>
     <div class="mom">
-      <figure><div class="ph"><img class="h3-img" src="/scenes/sourcing.webp" width="1200" height="1500" alt="" loading="lazy"></div><div class="qwin"><div class="win-bar"><i></i><b>Pembeli bertanya kepada AI</b></div><p>Siapa pembekal kain jenis ini yang boleh dipercayai di Vietnam?</p></div><figcaption><b style="color:var(--ink)">Memilih pembekal</b><br>Jika tidak disebut, anda tidak berada dalam senarai pendek.</figcaption></figure>
+      <figure><div class="ph"><img class="h3-img" src="/scenes/sourcing.webp" width="1200" height="1500" alt="" loading="lazy"></div><div class="qwin"><div class="win-bar"><i></i><b>Pembeli bertanya kepada AI</b></div><p>Siapa pembekal kain jenis ini yang boleh dipercayai di Vietnam?</p></div><figcaption><b style="color:var(--ink)">Memilih pembekal</b><br>Jika AI tidak menyebut anda, besar kemungkinan anda tercicir daripada senarai pilihan.</figcaption></figure>
       <figure><div class="ph"><img class="h3-img" src="/scenes/store.webp" width="1200" height="800" alt="" loading="lazy"></div><div class="qwin"><div class="win-bar"><i></i><b>Pembeli bertanya kepada AI</b></div><p>Sabun mandian mana yang lembut untuk kulit sensitif?</p></div><figcaption><b style="color:var(--ink)">Di hadapan rak</b><br>Tiada nama jenama dalam soalan. Yang disebut dahulu mempunyai kelebihan.</figcaption></figure>
       <figure><div class="ph"><img class="h3-img" src="/scenes/team.webp" width="1200" height="800" alt="" loading="lazy"></div><div class="qwin"><div class="win-bar"><i></i><b>Pembeli bertanya kepada AI</b></div><p>Projek apa yang pernah dilaksanakan oleh syarikat ini di Vietnam?</p></div><figcaption><b style="color:var(--ink)">Memutuskan untuk bekerjasama</b><br>Rakan kongsi juga menyemak anda dahulu: siapa anda, dan sama ada semua sumber selaras.</figcaption></figure>
     </div>
@@ -826,14 +919,14 @@ footer{margin-top:0}
 
 <section class="h3-sec h3-how" id="measure">
   <div class="wrap">
-    <h2 class="h3-t">Lihat, putuskan, betulkan, semak</h2>
+    <h2 class="h3-t">Kaedah MemeCMO: lihat, putuskan, betulkan, semak</h2>
     <p class="h3-p">Soalan yang sama dan pengukur yang sama setiap kali. Apa yang anda buat dan apa yang berubah sentiasa direkodkan.</p>
     <div class="how">
       <div>
-        <div class="how-step" data-shot="monitor"><span class="k">Lihat</span><h3>Apa kata AI tentang anda sekarang</h3><p>Kami bertanya kepada lima enjin AI dalam bahasa pembeli: soalan teras setiap hari, set yang lebih lengkap setiap minggu. Setiap kadar menunjukkan pengangka dan penyebutnya, dan satu klik membuka jawapan penuh.</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-monitor.webp" width="1124" height="843" alt="MemeCMO: Apa kata AI tentang anda sekarang" loading="lazy"></div></div></div>
-        <div class="how-step" data-shot="report"><span class="k">Putuskan</span><h3>Kedudukan mana yang perlu dikejar dahulu</h3><p>Lihat mengapa AI menyebut anda atau pesaing, dan halaman mana yang menentukan jawapan. Cerapan perniagaan mengemukakan pilihan dan menandakan setiap kenyataan sebagai diukur, disimpulkan atau diandaikan.</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-report.webp" width="1118" height="838" alt="MemeCMO: Kedudukan mana yang perlu dikejar dahulu" loading="lazy"></div></div></div>
-        <div class="how-step" data-shot="workspace"><span class="k">Betulkan</span><h3>Lengkapkan halaman yang tiada</h3><p>Jawapan standard, pembetulan laman web, data berstruktur dan artikel hanya menggunakan fakta yang telah anda terbitkan. Angka tanpa sumber dibiarkan kosong untuk anda isi.</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-workspace.webp" width="1118" height="838" alt="MemeCMO: Lengkapkan halaman yang tiada" loading="lazy"></div></div></div>
-        <div class="how-step" data-shot="sources"><span class="k">Semak</span><h3>Adakah AI berubah selepas itu</h3><p>Rekodkan apa yang telah anda terbitkan. Kami mengesahkan halaman itu aktif, kemudian membandingkan soalan yang disasarkan dengan soalan yang tidak anda sentuh.</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-sources.webp" width="1068" height="801" alt="MemeCMO: Adakah AI berubah selepas itu" loading="lazy"></div></div></div>
+        <div class="how-step" data-shot="monitor"><span class="k">Lihat</span><h3>Apa kata AI tentang anda sekarang</h3><p>Kami bertanya kepada lima enjin AI dalam bahasa pembeli: soalan teras setiap hari, set yang lebih lengkap setiap minggu. Setiap kadar menunjukkan pengangka dan penyebutnya, dan satu klik membuka jawapan penuh.</p><p class="get"><b>Apa yang anda terima</b>Garis dasar pertama, jawapan penuh lima enjin AI, halaman yang dipetik setiap jawapan</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-monitor.webp" width="1124" height="843" alt="MemeCMO: Apa kata AI tentang anda sekarang" loading="lazy"></div></div></div>
+        <div class="how-step" data-shot="report"><span class="k">Putuskan</span><h3>Kedudukan mana yang perlu dikejar dahulu</h3><p>Lihat mengapa AI menyebut anda atau pesaing, dan halaman mana yang menentukan jawapan. Cerapan perniagaan mengemukakan pilihan dan menandakan setiap kenyataan sebagai diukur, disimpulkan atau diandaikan.</p><p class="get"><b>Apa yang anda terima</b>Senarai jurang, analisis sumber yang dipetik, pilihan hala tuju berserta buktinya</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-report.webp" width="1118" height="838" alt="MemeCMO: Kedudukan mana yang perlu dikejar dahulu" loading="lazy"></div></div></div>
+        <div class="how-step" data-shot="workspace"><span class="k">Betulkan</span><h3>Tulis bahagian yang belum ada</h3><p>Kami mulakan dengan jurang yang paling penting. Semua kandungan hanya menggunakan fakta yang telah anda terbitkan atau muat naik. Angka tanpa sumber dibiarkan kosong untuk anda isi.</p><p class="get"><b>Apa yang anda terima</b>Artikel pengisi jurang, jawapan standard, suntingan laman web, data berstruktur</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-workspace.webp" width="1118" height="838" alt="MemeCMO: Tulis bahagian yang belum ada" loading="lazy"></div></div></div>
+        <div class="how-step" data-shot="sources"><span class="k">Semak</span><h3>Adakah AI berubah selepas itu</h3><p>Rekodkan apa yang telah anda terbitkan. Kami mengesahkan halaman itu aktif, kemudian membandingkan soalan yang disasarkan dengan soalan yang tidak anda sentuh.</p><p class="get"><b>Apa yang anda terima</b>Rekod penerbitan, perbandingan sebelum dan selepas, ringkasan mingguan</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-sources.webp" width="1068" height="801" alt="MemeCMO: Adakah AI berubah selepas itu" loading="lazy"></div></div></div>
         <a class="btn-primary mc-bloom" style="background:var(--brand-press)" href="https://app.memecmo.ai/demo">Buka demo</a>
       </div>
       <div class="how-pane" aria-hidden="true"><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-monitor.webp" width="1124" height="843" alt="" loading="lazy" data-shot="monitor" class="on"><img src="/shots/home-report.webp" width="1118" height="838" alt="" loading="lazy" data-shot="report"><img src="/shots/home-workspace.webp" width="1118" height="838" alt="" loading="lazy" data-shot="workspace"><img src="/shots/home-sources.webp" width="1068" height="801" alt="" loading="lazy" data-shot="sources"></div></div></div>
@@ -841,7 +934,22 @@ footer{margin-top:0}
   </div>
 </section>
 
-<section class="h3-sec" id="corpus">
+<section class="h3-sec" id="gap">
+  <div class="wrap gap">
+    <div>
+      <h2 class="h3-t">Artikel pengisi jurang:<br>pembeli bertanya, jawapan anda belum ada.</h2>
+      <p class="h3-p">Apabila AI menyebut pesaing tetapi tidak menyebut anda, soalan itu ialah satu jurang. Kami menulis artikel untuk menjawabnya, sedia untuk anda semak dan terbitkan.</p>
+      <dl class="care-l"><div><dt>Terus menjawab</dt><dd>Perenggan pertama menjawab soalan pembeli, kemudian barulah sebabnya.</dd></div><div><dt>Fakta sebenar sahaja</dt><dd>Setiap angka ada sumber. Jika belum ada, ruangnya dibiarkan kosong untuk anda.</dd></div><div><dt>Ditulis untuk pembeli tempatan</dt><dd>Dengan istilah dan cara mereka membandingkan, bukan terjemahan.</dd></div><div><dt>Disertakan soal jawab dan data berstruktur</dt><dd>Soalan lazim dan data berstruktur disertakan, sedia digunakan oleh pasukan laman web anda.</dd></div></dl>
+    </div>
+    <div class="draft"><div class="win-bar"><i></i><b>Contoh</b></div><div class="draft-b">
+      <p class="dq">Memilih pembekal pembungkusan di Vietnam: apakah tiga perkara yang perlu disemak?</p>
+      <p>Semak tiga perkara: sama ada mereka boleh memenuhi spesifikasi anda, sama ada tempoh penghantaran dimasukkan dalam kontrak, dan sama ada terdapat pelanggan serupa yang boleh mengesahkannya.</p>
+      <table><tr><th scope="row">Kapasiti setahun</th><td class="blank">Perlu diisi: tiada sumber dalam dokumen anda</td></tr><tr><th scope="row">Tempoh penghantaran</th><td>14 hari, sumber: buku panduan produk, halaman 6</td></tr></table>
+    </div></div>
+  </div>
+</section>
+
+<section class="h3-sec h3-white" id="corpus">
   <div class="wrap corp">
     <div class="corp-ph"><img class="" src="/scenes/facts.webp" width="1200" height="800" alt="" loading="lazy"><img class="" src="/scenes/newsroom.webp" width="1200" height="800" alt="" loading="lazy"></div>
     <div>
@@ -850,6 +958,25 @@ footer{margin-top:0}
       <dl><dt>Satu senarai fakta</dt><dd>Apa yang patut dikatakan sekarang, dan angka lama yang tidak patut digunakan lagi.</dd><dt>Semakan sebelum terbit</dt><dd>Setiap angka dan kenyataan dalam draf dipadankan dengan senarai.</dd><dt>Pemantauan selepas terbit</dt><dd>Adakah halaman itu masih ada, dan adakah AI sudah menggunakan kenyataan baharu?</dd></dl>
       <p class="no">Kami tidak mereka ulasan palsu dan tidak menyamar sebagai pembeli.</p>
     </div>
+  </div>
+</section>
+
+<section class="h3-sec" id="media">
+  <div class="wrap">
+    <div class="med">
+      <div>
+        <h2 class="h3-t">Laporan media T1:<br>siapa yang dibaca AI?</h2>
+        <p class="h3-p">AI membina jawapan daripada halaman yang dibacanya. Kami merekodkan setiap sumber yang dipetik, kemudian menggunakan tiga ujian untuk memilih sumber yang wajar didahulukan.</p>
+        <dl class="tests"><div><dt>Cukup kerap</dt><dd>dipetik dalam sekurang-kurangnya 40 jawapan</dd></div><div><dt>Cukup luas</dt><dd>dipetik oleh sekurang-kurangnya dua enjin AI</dd></div><div><dt>Cukup stabil</dt><dd>muncul dalam kedua-dua separuh tempoh, 30 hari setiap satu</dd></div></dl>
+      </div>
+      <figure class="board">
+        <figcaption>Media berita dan industri yang paling kerap dipetik AI di Vietnam</figcaption>
+        <ol><li><span>vnexpress.net</span><b>19.2%</b><i style="width:96.0%"></i></li><li><span>brandsvietnam.com</span><b>12.1%</b><i style="width:60.5%"></i></li><li><span>vietnam.vn</span><b>11.3%</b><i style="width:56.5%"></i></li><li><span>cafef.vn</span><b>10.4%</b><i style="width:52.0%"></i></li></ol>
+        <p class="h3-note">Peratusan daripada 1,992 jawapan bersumber, 10 set soalan jenama, 6 industri, September 2026. Kedudukan dikira mengikut peraturan dan tidak boleh dibeli.</p>
+        <a class="h3-link" href="https://app.memecmo.ai/sources/vietnam">Lihat senarai penuh sumber di Vietnam</a>
+      </figure>
+    </div>
+    <p class="med-own">Dalam projek anda, yang dipaparkan ialah sumber bagi kategori anda sendiri, berserta struktur dan tarikh kemas kini halaman yang dipetik.</p>
   </div>
 </section>
 
@@ -862,6 +989,29 @@ footer{margin-top:0}
       <div class="eng-r"><div class="eng-chips"><span class="eng-chip"><i style="background:#4F8A8B"><svg width="16" height="12" viewBox="0 0 9 7" shape-rendering="crispEdges" aria-hidden="true"><path fill="#FFFFFF" d="M1 0h7v1h-7zM0 1h9v1h-9zM0 2h2v1h-2zM3 2h1v1h-1zM5 2h1v1h-1zM7 2h2v1h-2zM0 3h9v1h-9zM1 4h7v1h-7zM2 5h2v1h-2zM2 6h1v1h-1z"/></svg></i>ChatGPT</span><span class="eng-chip"><i style="background:#5B7FA6"><svg width="16" height="16" viewBox="0 0 9 9" shape-rendering="crispEdges" aria-hidden="true"><path fill="#FFFFFF" d="M4 0h1v2h-1zM3 2h3v1h-3zM2 3h5v1h-5zM0 4h9v1h-9zM2 5h5v1h-5zM3 6h3v1h-3zM4 7h1v2h-1z"/></svg></i>Gemini</span></div><h3>Menjawab terutamanya daripada data latihan</h3><p>Terbitkan fakta yang sama secara meluas dan konsisten dalam jangka panjang.</p></div>
     </div>
     <p class="h3-note">Pengelasan ini berdasarkan hasil imbasan. Apabila enjin mengubah cara menjawab, kelasnya turut berubah.</p>
+  </div>
+</section>
+
+<section class="h3-sec" id="why">
+  <div class="wrap">
+    <h2 class="h3-t">Mengapa MemeCMO boleh dipercayai</h2>
+    <div class="why-g">
+      <div><h3>Alat ukurnya terbuka</h3><p>Soalan ditetapkan dahulu dan standardnya terbuka sepenuhnya. Skor mengikut peraturan, dan tiada sesiapa boleh mengubahnya secara manual.</p></div>
+      <div><h3>Rekodnya semakin banyak</h3><p>Apa yang anda lakukan, bila ia diterbitkan dan sama ada jawapannya berubah, semuanya kekal dalam projek anda. Sejarah ini tidak dapat dibina semula kemudian.</p></div>
+      <div><h3>Setiap jawapan disimpan</h3><p>Setiap penilaian boleh dijejaki kepada jawapan penuh AI. Sehingga 28 Disember 2026, platform telah menyimpan 17,051 jawapan.</p></div>
+      <div><h3>Jika tiada perubahan, tetap dilaporkan</h3><p>Jika pengukuran tersilap, kami menyatakannya. Jika sesuatu tindakan tidak memberi kesan, laporan juga menunjukkannya.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="h3-sec h3-white" id="care">
+  <div class="wrap care">
+    <div class="care-ph"><img class="" src="/scenes/care.webp" width="1200" height="800" alt="" loading="lazy"></div>
+    <div>
+      <h2 class="h3-t">Bukan sekadar papan pemuka.<br>Kami bantu langkah seterusnya.</h2>
+      <p class="h3-p">GEO bukan kerja sekali siap. Di peringkat mana pun anda berada, kami memberitahu apa yang perlu dibuat sekarang.</p>
+      <dl class="care-l"><div><dt>Pada permulaan</dt><dd>Kami menyediakan profil jenama dan set soalan, kemudian mengukur garis dasar pertama. Anda mengesahkan kenyataan mana yang betul.</dd></div><div><dt>Setiap minggu</dt><dd>Ringkasan yang mudah difahami: apa yang berubah, mengapa penting, apa yang perlu dibuat dahulu.</dd></div><div><dt>Selepas setiap pembetulan</dt><dd>Pesaing, soalan dan ayat yang anda betulkan disimpan dan digunakan lagi pada kali seterusnya.</dd></div><div><dt>Apabila perlukan tenaga tambahan</dt><dd>Rakan kongsi tempatan boleh membantu dari segi kandungan, penempatan media dan semakan bulanan. Skop dan harga dipersetujui secara berasingan.</dd></div></dl>
+    </div>
   </div>
 </section>
 
@@ -901,21 +1051,21 @@ footer{margin-top:0}
       <p class="mk" id="market"><b>Pasaran</b>Vietnam, Thailand, Indonesia, Malaysia, Singapura dan Filipina, diukur dalam bahasa tempatan. Amerika Syarikat diukur mengikut negeri. <a class="h3-link" href="https://us.memecmo.ai/">Laman AS</a></p>
     </div>
     <div class="faq-list">
-      <details class="faq-item"><summary>Apakah GEO (Generative Engine Optimization)?</summary><div class="faq-a">GEO ialah amalan mengoptimumkan bagaimana jenama diwakili dalam enjin AI generatif seperti ChatGPT, Gemini, Perplexity, Claude dan Google AI Overview. Jika SEO menyasarkan senarai pautan berperingkat, GEO menyasarkan jawapan itu sendiri — sama ada jenama anda disebut, sejauh mana menonjol, sejauh mana tepat, dan sumber mana yang dipetik enjin.</div></details>
-      <details class="faq-item"><summary>Bagaimana GEO berbeza daripada SEO?</summary><div class="faq-a">SEO mengoptimumkan kedudukan dalam senarai pautan biru; GEO mengoptimumkan kemasukan, ketepatan dan penonjolan dalam jawapan yang dijana. Pemacunya berbeza: data berstruktur, petikan pihak ketiga berwibawa, jawapan kanonik kepada soalan pembeli, dan kandungan yang ditulis untuk dipetik — bukan pautan balik dan ketumpatan kata kunci.</div></details>
-      <details class="faq-item"><summary>Bagaimana anda menghalang AI daripada mereka-reka fakta?</summary><div class="faq-a">Ejen kandungan hanya boleh menggunakan angka daripada profil jenama dan dokumen yang anda muat naik; angka tanpa sumber menjadi ruang letak untuk anda isi. Domain pesaing dan vendor mereka dikecualikan daripada sasaran penempatan, terjemahan harfiah ditulis semula mengikut frasa pasaran, dakwaan tanpa sumber ditandakan, dan kami tidak menerbitkan apa-apa bagi pihak anda: anda menerbitkan dan merekodkan tindakan itu, kemudian kami mengesahkannya.</div></details>
-      <details class="faq-item"><summary>Bagaimana harga dikira?</summary><div class="faq-a">Satu projek ialah satu jenama di satu pasaran. Single-brand Plus US$299 setiap projek sebulan. Multi-brand Plus US$1,245 sebulan untuk 5 projek pertama, kemudian US$249 untuk setiap projek seterusnya. Imbasan berjadual dan laporan sudah termasuk; kredit hanya untuk imbasan tambahan yang anda jalankan sendiri. Kumpulan media dan agensi menggunakan terma rakan kongsi. <a href="https://app.memecmo.ai/pricing">Pelan dan kredit →</a></div></details>
-      <details class="faq-item"><summary>Siapa pemilik data dan maklum balasnya?</summary><div class="faq-a">Fakta, tanda dagangan dan dokumen jenama kekal milik anda; platform, kaedah soalan dan peraturan pemarkahan milik kami. Setiap pembetulan pasukan anda — pesaing yang ditag semula, soalan yang diubah ayatnya, tindakan yang direkodkan — disimpan bersama sebabnya dan digunakan semula, jadi maklum balas itu menjadi aset projek anda. Selepas langganan tamat, kami menyimpan data anda sekurang-kurangnya 90 hari supaya anda boleh mengeksportnya atau kembali. Sebarang angka yang kami terbitkan datang daripada sekurang-kurangnya 5 jenama dan tidak mengenal pasti sesiapa.</div></details>
-      <details class="faq-item"><summary>Untuk siapa MemeCMO?</summary><div class="faq-a">Jenama yang memasuki Asia Tenggara — terutamanya syarikat China yang berkembang ke pasaran global — jenama serantau yang mempertahankan pasaran sendiri, jenama AS dalam sektor terkawal yang jawapannya berbeza mengikut negeri, dan agensi serta kumpulan media yang melayani mereka sebagai rakan saluran.</div></details>
+      <details class="faq-item"><summary><h3>Apakah GEO (Generative Engine Optimization)?</h3></summary><div class="faq-a">GEO ialah amalan mengoptimumkan bagaimana jenama diwakili dalam enjin AI generatif seperti ChatGPT, Gemini, Perplexity, Claude dan Google AI Overview. Jika SEO menyasarkan senarai pautan berperingkat, GEO menyasarkan jawapan itu sendiri — sama ada jenama anda disebut, sejauh mana menonjol, sejauh mana tepat, dan sumber mana yang dipetik enjin.</div></details>
+      <details class="faq-item"><summary><h3>Bagaimana GEO berbeza daripada SEO?</h3></summary><div class="faq-a">SEO mengoptimumkan kedudukan dalam senarai pautan biru; GEO mengoptimumkan kemasukan, ketepatan dan penonjolan dalam jawapan yang dijana. Pemacunya berbeza: data berstruktur, petikan pihak ketiga berwibawa, jawapan kanonik kepada soalan pembeli, dan kandungan yang ditulis untuk dipetik — bukan pautan balik dan ketumpatan kata kunci.</div></details>
+      <details class="faq-item"><summary><h3>Bagaimana anda menghalang AI daripada mereka-reka fakta?</h3></summary><div class="faq-a">Ejen kandungan hanya boleh menggunakan angka daripada profil jenama dan dokumen yang anda muat naik; angka tanpa sumber menjadi ruang letak untuk anda isi. Domain pesaing dan vendor mereka dikecualikan daripada sasaran penempatan, terjemahan harfiah ditulis semula mengikut frasa pasaran, dakwaan tanpa sumber ditandakan, dan kami tidak menerbitkan apa-apa bagi pihak anda: anda menerbitkan dan merekodkan tindakan itu, kemudian kami mengesahkannya.</div></details>
+      <details class="faq-item"><summary><h3>Bagaimana harga dikira?</h3></summary><div class="faq-a">Satu projek ialah satu jenama di satu pasaran. Single-brand Plus US$299 setiap projek sebulan. Multi-brand Plus US$1,245 sebulan untuk 5 projek pertama, kemudian US$249 untuk setiap projek seterusnya. Imbasan berjadual dan laporan sudah termasuk; kredit hanya untuk imbasan tambahan yang anda jalankan sendiri. Kumpulan media dan agensi menggunakan terma rakan kongsi. <a href="https://app.memecmo.ai/pricing">Pelan dan kredit →</a></div></details>
+      <details class="faq-item"><summary><h3>Siapa pemilik data dan maklum balasnya?</h3></summary><div class="faq-a">Fakta, tanda dagangan dan dokumen jenama kekal milik anda; platform, kaedah soalan dan peraturan pemarkahan milik kami. Setiap pembetulan pasukan anda — pesaing yang ditag semula, soalan yang diubah ayatnya, tindakan yang direkodkan — disimpan bersama sebabnya dan digunakan semula, jadi maklum balas itu menjadi aset projek anda. Selepas langganan tamat, kami menyimpan data anda sekurang-kurangnya 90 hari supaya anda boleh mengeksportnya atau kembali. Sebarang angka yang kami terbitkan datang daripada sekurang-kurangnya 5 jenama dan tidak mengenal pasti sesiapa.</div></details>
+      <details class="faq-item"><summary><h3>Untuk siapa MemeCMO?</h3></summary><div class="faq-a">Jenama yang memasuki Asia Tenggara — terutamanya syarikat China yang berkembang ke pasaran global — jenama serantau yang mempertahankan pasaran sendiri, jenama AS dalam sektor terkawal yang jawapannya berbeza mengikut negeri, dan agensi serta kumpulan media yang melayani mereka sebagai rakan saluran.</div></details>
       <details class="faq-item more"><summary>Soalan lain tentang cara kami mengukur</summary><div class="faq-list">
-      <details class="faq-item"><summary>Apa yang diukur MemeCMO, dan bagaimana?</summary><div class="faq-a">Lima metrik standard bagi setiap enjin, setiap satu dengan pengangka dan penyebutnya: kehadiran (jawapan yang menyebut anda ÷ semua jawapan), share of voice (sebutan anda ÷ semua sebutan jenama yang dijejaki, berjumlah 100%), keterserlahan, sentimen apabila disebut, dan petikan (jawapan yang memetik domain anda sendiri). Turut disertakan kadar top-of-mind dan senarai jurang berniat tinggi. Semuanya diukur pada set soalan tetap bagi setiap pasaran dan ditakrifkan dalam Standard Pengukuran Keterlihatan AI v1.1 yang tersedia kepada umum.</div></details>
-      <details class="faq-item"><summary>Setiap akaun AI mempunyai memori dan pemperibadian yang berbeza. Mengapa data imbasan boleh dipercayai?</summary><div class="faq-a">Ringkasnya: imbasan bertanya dalam sesi bersih tanpa memori mana-mana akaun, jadi bacaan ialah paras minimum yang tidak pernah dibesar-besarkan. Imbasan tidak menggunakan akaun sesiapa. Setiap soalan dihantar kepada enjin melalui antara muka pengaturcaraannya dalam sesi bersih: tiada sejarah sembang, tiada memori, tiada pemperibadian, suhu 0, ayat soalan dikunci perkataan demi perkataan; setiap imbasan mengajukan set soalan yang sama kepada 5 enjin mengikut jadual tetap, dan jawapan penuh serta sumber yang dipetik disimpan (mengikut reka bentuk). Bacaan mewakili seorang pengguna tanpa sejarah yang bertanya soalan itu buat kali pertama dalam bahasa tempatan, garis asas yang menjadi titik mula bagi setiap jawapan yang diperibadikan (mengikut reka bentuk). Imbasan ulangan pada hari yang sama: enjin yang menjawab daripada memori latihan (ChatGPT, Gemini) berubah 0 hingga 1 daripada 24 soalan, enjin yang membaca web (Claude, Perplexity, Google AI Overview) berubah 0 hingga 4 daripada 24, dan skor keseluruhan bergerak 1 hingga 5 mata dalam sehari, dengan pergerakan itu tertumpu pada enjin berasaskan carian (diukur, 11 ulangan pada dua panel, Julai hingga November 2026). Kami juga mengemukakan 20 soalan yang sama kepada aplikasi web ChatGPT tanpa log masuk: 10 soalan berjenama mendapat 10/10 di kedua-dua pihak; pada 10 soalan tanpa jenama, aplikasi web yang membuat carian di web menyebut jenama 5 kali berbanding 1 dalam bacaan melalui antara muka, dan tidak pernah sebaliknya. Bacaan sesi bersih ialah paras minimum, tidak pernah dibesar-besarkan (diukur, 2 November 2026). Kami turut menjalankan 20 soalan yang sama dalam empat akaun pengasas sendiri yang telah log masuk dengan memori dihidupkan: 10 soalan berjenama 10/10 pada keempat-empatnya; pada 10 soalan tanpa jenama, Gemini, Claude dan Perplexity masing-masing menyebut jenama 4 kali, setara dengan 1 hingga 4 kali melalui antara muka pengaturcaraan, dan hanya pada satu soalan tanpa jenama, jenama disebut oleh antara muka itu tetapi tidak oleh mana-mana daripada tiga akaun tersebut; ChatGPT yang log masuk mendapat 10/10 kerana memori akaun membawa jenama yang ditanya lebih awal ke dalam setiap jawapan berikutnya; akaun yang sama dijalankan semula dengan memori dimatikan turun kepada 3/10 pada soalan tanpa jenama, kembali ke julat antara muka pengaturcaraan (diukur, 2 November 2026). Hanya imbasan berjadual masuk ke dalam trend, imbasan manual hanyalah semakan rawak; pertukaran model enjin dan kegagalan mengambil data direkodkan bagi setiap jawapan dan ditandakan dalam laporan (mengikut reka bentuk).</div></details>
-      <details class="faq-item"><summary>Skor AIGVR atau kadar kehadiran berapa yang dikira baik?</summary><div class="faq-a">Ringkasnya: tiada markah lulus; tiga kayu ukur, dan disebut pada soalan kategori itulah yang dikira. Tiada markah lulus sejagat; laporan memberi tiga kayu ukur sebelah-menyebelah (mengikut reka bentuk). Pertama, berbanding garis asas Hari 0 anda sendiri: sasaran kontrak ditulis sebagai peningkatan berbanding bacaan pertama. Kedua, berbanding pesaing yang diukur dalam imbasan yang sama: share of voice menggunakan setiap jenama yang disebut sebagai penyebut dan berjumlah 100%, jadi siapa yang disyorkan AI jelas kelihatan. Ketiga, soalan berjenama dan tanpa jenama diasingkan: pada setiap panel yang kami ukur, kehadiran apabila pengguna menaip nama anda hampir sentiasa dekat 100% dan tidak banyak membuktikan apa-apa; medan sebenar ialah sama ada anda disebut apabila pengguna hanya bertanya tentang kategori, kadar yang biasanya antara satu dengan dua dalam sepuluh dan di situlah ruang pertumbuhan (diukur). Penanda aras industri diterbitkan hanya apabila lima pelanggan atau lebih berkongsi satu kategori, jadi buat masa ini penanda aras ialah pesaing anda di pasaran anda (mengikut reka bentuk). Setiap kadar menunjukkan pengangka dan penyebutnya (mengikut reka bentuk).</div></details>
-      <details class="faq-item"><summary>Jika angka naik, bagaimana kami tahu ia hasil GEO dan bukan PR, pengiklanan atau turun naik AI sendiri?</summary><div class="faq-a">Ringkasnya: rekod, sahkan, soalan kawalan, perubahan enjin ditanda berasingan; kesan bersih hanya diambil kira jika melepasi siling hingar. Empat kaedah, berlapis (mengikut reka bentuk). Satu, setiap penerbitan direkodkan sebagai tindakan: URL, tarikh, saluran, soalan yang disasarkan; platform mengambil halaman itu dan mengesahkan halaman itu boleh diakses. Dua, selepas imbasan berjadual seterusnya, laporan menunjukkan bacaan sebelum dan selepas bagi setiap soalan yang disasarkan dan setiap enjin; soalan yang tidak disasarkan sesiapa menjadi kawalan, dan di situlah turun naik platform sendiri kelihatan. Tiga, perubahan di pihak enjin (pertukaran model, beralih kepada carian web) dikesan oleh rondaan harian, ditanda dalam laporan sebagai perubahan metodologi dan dianggap sebagai garis asas baharu, tidak pernah dikreditkan kepada mana-mana tindakan. Empat, bukti paling langsung ialah petikan: apabila enjin memetik kandungan yang anda rekodkan, atribusi tidak memerlukan inferens. Kami telah menjalankan kaedah ini sekali pada panel seorang pelanggan: selepas laman webnya menerbitkan artikel yang tajuknya sama dengan 8 soalan terasnya, kehadiran pada 8 soalan itu naik bersih 37 mata pada enjin pembaca web (setelah menolak pergerakan 12 soalan kawalan) dan 0 pada enjin berasaskan latihan; 2,000 cabutan plasebo soalan kawalan rawak meletakkan siling hingar enjin berasaskan carian pada kira-kira 17 mata, yang mesti dilepasi oleh kesan bersih untuk diambil kira (diukur, Ogos hingga September 2026). Pada panel tetap, kehadiran keseluruhan enjin berasaskan latihan tidak bergerak dalam 12 minggu; yang bergerak ialah enjin berasaskan carian (diukur). Tentang PR dan pengiklanan: enjin AI tidak melihat skrin atau penempatan, hanya halaman web, jadi ia hanya boleh masuk ke dalam jawapan melalui halaman liputan, dan merekod mengikut saluran memisahkannya (mengikut reka bentuk). Angka bersih (soalan yang disasarkan tolak soalan kawalan) buat masa ini dikira secara manual; memasukkannya ke dalam laporan secara automatik ada dalam pelan hala tuju (pelan hala tuju).</div></details>
-      <details class="faq-item"><summary>Platform AI mula menjual iklan. Adakah GEO masih perlu?</summary><div class="faq-a">Ringkasnya: slot berbayar membeli ruang di sebelah jawapan, GEO menumpukan pada jawapan itu sendiri; bacaan kami hanya mengandungi keterlihatan organik. Ya, dan lebih perlu lagi apabila slot berbayar muncul. Keadaan semasa: ChatGPT menguji slot tajaan di bawah jawapan untuk pengguna Free dan Go di AS sejak Februari 2026, dan OpenAI berkata ia tidak mempengaruhi jawapan; iklan dalam Google AI Overviews sudah aktif dalam bahasa Inggeris di 12 negara (termasuk Indonesia, Malaysia, Filipina dan Singapura, tidak termasuk Vietnam atau Thailand), tanpa pilihan keluar dan tanpa penyasaran untuk pengiklan; Perplexity menarik diri daripada pengiklanan pada Februari 2026; Claude berikrar untuk kekal bebas iklan; aplikasi Gemini belum mempunyai iklan (dokumen vendor, setakat November 2026). Slot berbayar ialah kandungan berlabel tajaan, dicaj setiap paparan, hilang apabila bajet berhenti, dan ia tidak mengubah siapa yang disyorkan atau dipetik AI dalam isi jawapannya (dokumen vendor dan mengikut reka bentuk). GEO menumpukan pada isi itu: disebut, digambarkan dengan betul dan dipetik, terkumpul merentas beberapa enjin dan tidak bergantung pada perbelanjaan. Hubungannya sama seperti SEO dan SEM dalam carian; slot berbayar dijual di sebelah jawapan organik. Dari segi pengukuran, imbasan kami membaca jawapan melalui antara muka pengaturcaraan enjin yang tiada unit iklan pengguna, jadi bacaan kami sememangnya keterlihatan organik semata-mata (mengikut reka bentuk); jika sesuatu platform membuka penempatan berbayar untuk diukur, kami akan melaporkannya sebagai lajur berasingan dan tidak sekali-kali mencampurkannya dengan bacaan organik (pelan hala tuju). Hari ini laporan hanya mengandungi keterlihatan organik, dan menyatakannya.</div></details>
-      <details class="faq-item"><summary>Apakah Standard Pengukuran?</summary><div class="faq-a">Dokumen awam (v1.1, September 2026) yang mentakrifkan setiap metrik, reka bentuk pensampelan, label keyakinan, liputan petikan (4/5 enjin), perbandingan dengan halaman awam pelanggan sendiri, pengesahan tindakan yang direkodkan dan peraturan penerbitan senarai sumber. Setiap angka yang dipaparkan platform boleh dijejaki kepadanya. <a href="https://app.memecmo.ai/standard/MemeCMO_AI_Visibility_Measurement_Standard_v1.1.pdf">Baca standard →</a></div></details>
-      <details class="faq-item"><summary>Enjin AI dan pasaran mana yang diliputi?</summary><div class="faq-a">ChatGPT, Gemini, Perplexity, Claude dan halaman Google AI Overview sebenar, disasarkan mengikut lokasi. Pasaran: Vietnam, Thailand, Indonesia, Malaysia, Singapura dan Filipina dalam bahasa tempatan, serta Amerika Syarikat mengikut negeri (Peringkat 1: California, Texas, Florida, New York) dengan kerangka peraturan negeri untuk sektor terkawal.</div></details>
-      <details class="faq-item"><summary>Bagaimana MemeCMO berbeza daripada Semrush, Profound atau alat GEO lain?</summary><div class="faq-a">Kebanyakan alat GEO berhenti pada papan pemuka. MemeCMO pergi tiga langkah lebih jauh. Sepuluh ejennya mengeluarkan hasil — jawapan standard, JSON-LD, kandungan untuk mengisi jurang, penempatan, draf ensiklopedia — daripada fakta awam anda sahaja. Analisisnya melangkaui skor: enjin dikelaskan mengikut sama ada ia membaca web, halaman yang dipetik diambil dan diprofilkan, jawapan AI disemak berbanding laman anda sendiri, dan setiap tindakan diukur berbanding soalan yang tidak anda sentuh. Dan setiap angka mengikut standard pengukuran awam, dalam bahasa Asia Tenggara dan di AS, negeri demi negeri. <a href="/compare/">Perbandingan penuh dengan sumber →</a></div></details>
+      <details class="faq-item"><summary><h3>Apa yang diukur MemeCMO, dan bagaimana?</h3></summary><div class="faq-a">Lima metrik standard bagi setiap enjin, setiap satu dengan pengangka dan penyebutnya: kehadiran (jawapan yang menyebut anda ÷ semua jawapan), share of voice (sebutan anda ÷ semua sebutan jenama yang dijejaki, berjumlah 100%), keterserlahan, sentimen apabila disebut, dan petikan (jawapan yang memetik domain anda sendiri). Turut disertakan kadar top-of-mind dan senarai jurang berniat tinggi. Semuanya diukur pada set soalan tetap bagi setiap pasaran dan ditakrifkan dalam Standard Pengukuran Keterlihatan AI v1.1 yang tersedia kepada umum.</div></details>
+      <details class="faq-item"><summary><h3>Setiap akaun AI mempunyai memori dan pemperibadian yang berbeza. Mengapa data imbasan boleh dipercayai?</h3></summary><div class="faq-a">Ringkasnya: imbasan bertanya dalam sesi bersih tanpa memori mana-mana akaun, jadi bacaan ialah paras minimum yang tidak pernah dibesar-besarkan. Imbasan tidak menggunakan akaun sesiapa. Setiap soalan dihantar kepada enjin melalui antara muka pengaturcaraannya dalam sesi bersih: tiada sejarah sembang, tiada memori, tiada pemperibadian, suhu 0, ayat soalan dikunci perkataan demi perkataan; setiap imbasan mengajukan set soalan yang sama kepada 5 enjin mengikut jadual tetap, dan jawapan penuh serta sumber yang dipetik disimpan (mengikut reka bentuk). Bacaan mewakili seorang pengguna tanpa sejarah yang bertanya soalan itu buat kali pertama dalam bahasa tempatan, garis asas yang menjadi titik mula bagi setiap jawapan yang diperibadikan (mengikut reka bentuk). Imbasan ulangan pada hari yang sama: enjin yang menjawab daripada memori latihan (ChatGPT, Gemini) berubah 0 hingga 1 daripada 24 soalan, enjin yang membaca web (Claude, Perplexity, Google AI Overview) berubah 0 hingga 4 daripada 24, dan skor keseluruhan bergerak 1 hingga 5 mata dalam sehari, dengan pergerakan itu tertumpu pada enjin berasaskan carian (diukur, 11 ulangan pada dua panel, Julai hingga November 2026). Kami juga mengemukakan 20 soalan yang sama kepada aplikasi web ChatGPT tanpa log masuk: 10 soalan berjenama mendapat 10/10 di kedua-dua pihak; pada 10 soalan tanpa jenama, aplikasi web yang membuat carian di web menyebut jenama 5 kali berbanding 1 dalam bacaan melalui antara muka, dan tidak pernah sebaliknya. Bacaan sesi bersih ialah paras minimum, tidak pernah dibesar-besarkan (diukur, 2 November 2026). Kami turut menjalankan 20 soalan yang sama dalam empat akaun pengasas sendiri yang telah log masuk dengan memori dihidupkan: 10 soalan berjenama 10/10 pada keempat-empatnya; pada 10 soalan tanpa jenama, Gemini, Claude dan Perplexity masing-masing menyebut jenama 4 kali, setara dengan 1 hingga 4 kali melalui antara muka pengaturcaraan, dan hanya pada satu soalan tanpa jenama, jenama disebut oleh antara muka itu tetapi tidak oleh mana-mana daripada tiga akaun tersebut; ChatGPT yang log masuk mendapat 10/10 kerana memori akaun membawa jenama yang ditanya lebih awal ke dalam setiap jawapan berikutnya; akaun yang sama dijalankan semula dengan memori dimatikan turun kepada 3/10 pada soalan tanpa jenama, kembali ke julat antara muka pengaturcaraan (diukur, 2 November 2026). Hanya imbasan berjadual masuk ke dalam trend, imbasan manual hanyalah semakan rawak; pertukaran model enjin dan kegagalan mengambil data direkodkan bagi setiap jawapan dan ditandakan dalam laporan (mengikut reka bentuk).</div></details>
+      <details class="faq-item"><summary><h3>Skor AIGVR atau kadar kehadiran berapa yang dikira baik?</h3></summary><div class="faq-a">Ringkasnya: tiada markah lulus; tiga kayu ukur, dan disebut pada soalan kategori itulah yang dikira. Tiada markah lulus sejagat; laporan memberi tiga kayu ukur sebelah-menyebelah (mengikut reka bentuk). Pertama, berbanding garis asas Hari 0 anda sendiri: sasaran kontrak ditulis sebagai peningkatan berbanding bacaan pertama. Kedua, berbanding pesaing yang diukur dalam imbasan yang sama: share of voice menggunakan setiap jenama yang disebut sebagai penyebut dan berjumlah 100%, jadi siapa yang disyorkan AI jelas kelihatan. Ketiga, soalan berjenama dan tanpa jenama diasingkan: pada setiap panel yang kami ukur, kehadiran apabila pengguna menaip nama anda hampir sentiasa dekat 100% dan tidak banyak membuktikan apa-apa; medan sebenar ialah sama ada anda disebut apabila pengguna hanya bertanya tentang kategori, kadar yang biasanya antara satu dengan dua dalam sepuluh dan di situlah ruang pertumbuhan (diukur). Penanda aras industri diterbitkan hanya apabila lima pelanggan atau lebih berkongsi satu kategori, jadi buat masa ini penanda aras ialah pesaing anda di pasaran anda (mengikut reka bentuk). Setiap kadar menunjukkan pengangka dan penyebutnya (mengikut reka bentuk).</div></details>
+      <details class="faq-item"><summary><h3>Jika angka naik, bagaimana kami tahu ia hasil GEO dan bukan PR, pengiklanan atau turun naik AI sendiri?</h3></summary><div class="faq-a">Ringkasnya: rekod, sahkan, soalan kawalan, perubahan enjin ditanda berasingan; kesan bersih hanya diambil kira jika melepasi siling hingar. Empat kaedah, berlapis (mengikut reka bentuk). Satu, setiap penerbitan direkodkan sebagai tindakan: URL, tarikh, saluran, soalan yang disasarkan; platform mengambil halaman itu dan mengesahkan halaman itu boleh diakses. Dua, selepas imbasan berjadual seterusnya, laporan menunjukkan bacaan sebelum dan selepas bagi setiap soalan yang disasarkan dan setiap enjin; soalan yang tidak disasarkan sesiapa menjadi kawalan, dan di situlah turun naik platform sendiri kelihatan. Tiga, perubahan di pihak enjin (pertukaran model, beralih kepada carian web) dikesan oleh rondaan harian, ditanda dalam laporan sebagai perubahan metodologi dan dianggap sebagai garis asas baharu, tidak pernah dikreditkan kepada mana-mana tindakan. Empat, bukti paling langsung ialah petikan: apabila enjin memetik kandungan yang anda rekodkan, atribusi tidak memerlukan inferens. Kami telah menjalankan kaedah ini sekali pada panel seorang pelanggan: selepas laman webnya menerbitkan artikel yang tajuknya sama dengan 8 soalan terasnya, kehadiran pada 8 soalan itu naik bersih 37 mata pada enjin pembaca web (setelah menolak pergerakan 12 soalan kawalan) dan 0 pada enjin berasaskan latihan; 2,000 cabutan plasebo soalan kawalan rawak meletakkan siling hingar enjin berasaskan carian pada kira-kira 17 mata, yang mesti dilepasi oleh kesan bersih untuk diambil kira (diukur, Ogos hingga September 2026). Pada panel tetap, kehadiran keseluruhan enjin berasaskan latihan tidak bergerak dalam 12 minggu; yang bergerak ialah enjin berasaskan carian (diukur). Tentang PR dan pengiklanan: enjin AI tidak melihat skrin atau penempatan, hanya halaman web, jadi ia hanya boleh masuk ke dalam jawapan melalui halaman liputan, dan merekod mengikut saluran memisahkannya (mengikut reka bentuk). Angka bersih (soalan yang disasarkan tolak soalan kawalan) buat masa ini dikira secara manual; memasukkannya ke dalam laporan secara automatik ada dalam pelan hala tuju (pelan hala tuju).</div></details>
+      <details class="faq-item"><summary><h3>Platform AI mula menjual iklan. Adakah GEO masih perlu?</h3></summary><div class="faq-a">Ringkasnya: slot berbayar membeli ruang di sebelah jawapan, GEO menumpukan pada jawapan itu sendiri; bacaan kami hanya mengandungi keterlihatan organik. Ya, dan lebih perlu lagi apabila slot berbayar muncul. Keadaan semasa: ChatGPT menguji slot tajaan di bawah jawapan untuk pengguna Free dan Go di AS sejak Februari 2026, dan OpenAI berkata ia tidak mempengaruhi jawapan; iklan dalam Google AI Overviews sudah aktif dalam bahasa Inggeris di 12 negara (termasuk Indonesia, Malaysia, Filipina dan Singapura, tidak termasuk Vietnam atau Thailand), tanpa pilihan keluar dan tanpa penyasaran untuk pengiklan; Perplexity menarik diri daripada pengiklanan pada Februari 2026; Claude berikrar untuk kekal bebas iklan; aplikasi Gemini belum mempunyai iklan (dokumen vendor, setakat November 2026). Slot berbayar ialah kandungan berlabel tajaan, dicaj setiap paparan, hilang apabila bajet berhenti, dan ia tidak mengubah siapa yang disyorkan atau dipetik AI dalam isi jawapannya (dokumen vendor dan mengikut reka bentuk). GEO menumpukan pada isi itu: disebut, digambarkan dengan betul dan dipetik, terkumpul merentas beberapa enjin dan tidak bergantung pada perbelanjaan. Hubungannya sama seperti SEO dan SEM dalam carian; slot berbayar dijual di sebelah jawapan organik. Dari segi pengukuran, imbasan kami membaca jawapan melalui antara muka pengaturcaraan enjin yang tiada unit iklan pengguna, jadi bacaan kami sememangnya keterlihatan organik semata-mata (mengikut reka bentuk); jika sesuatu platform membuka penempatan berbayar untuk diukur, kami akan melaporkannya sebagai lajur berasingan dan tidak sekali-kali mencampurkannya dengan bacaan organik (pelan hala tuju). Hari ini laporan hanya mengandungi keterlihatan organik, dan menyatakannya.</div></details>
+      <details class="faq-item"><summary><h3>Apakah Standard Pengukuran?</h3></summary><div class="faq-a">Dokumen awam (v1.1, September 2026) yang mentakrifkan setiap metrik, reka bentuk pensampelan, label keyakinan, liputan petikan (4/5 enjin), perbandingan dengan halaman awam pelanggan sendiri, pengesahan tindakan yang direkodkan dan peraturan penerbitan senarai sumber. Setiap angka yang dipaparkan platform boleh dijejaki kepadanya. <a href="https://app.memecmo.ai/standard/MemeCMO_AI_Visibility_Measurement_Standard_v1.1.pdf">Baca standard →</a></div></details>
+      <details class="faq-item"><summary><h3>Enjin AI dan pasaran mana yang diliputi?</h3></summary><div class="faq-a">ChatGPT, Gemini, Perplexity, Claude dan halaman Google AI Overview sebenar, disasarkan mengikut lokasi. Pasaran: Vietnam, Thailand, Indonesia, Malaysia, Singapura dan Filipina dalam bahasa tempatan, serta Amerika Syarikat mengikut negeri (Peringkat 1: California, Texas, Florida, New York) dengan kerangka peraturan negeri untuk sektor terkawal.</div></details>
+      <details class="faq-item"><summary><h3>Bagaimana MemeCMO berbeza daripada Semrush, Profound atau alat GEO lain?</h3></summary><div class="faq-a">Kebanyakan alat GEO berhenti pada papan pemuka. MemeCMO pergi tiga langkah lebih jauh. Sepuluh ejennya mengeluarkan hasil — jawapan standard, JSON-LD, kandungan untuk mengisi jurang, penempatan, draf ensiklopedia — daripada fakta awam anda sahaja. Analisisnya melangkaui skor: enjin dikelaskan mengikut sama ada ia membaca web, halaman yang dipetik diambil dan diprofilkan, jawapan AI disemak berbanding laman anda sendiri, dan setiap tindakan diukur berbanding soalan yang tidak anda sentuh. Dan setiap angka mengikut standard pengukuran awam, dalam bahasa Asia Tenggara dan di AS, negeri demi negeri. <a href="/compare/">Perbandingan penuh dengan sumber →</a></div></details>
       </div></details>
     </div>
   </div>
@@ -953,7 +1103,7 @@ footer{margin-top:0}
   <div class="wrap foot">
     <span>© 2027 MemeCMO.ai</span>
     <span><a href="/ms/about/">Tentang kami</a> · <a href="/ms/articles/">Artikel</a> · <a href="https://app.memecmo.ai/pricing?lang=en">Harga</a> · <a href="https://app.memecmo.ai/mcp?lang=en">MCP</a> · <a href="https://app.memecmo.ai/api-reference?lang=en">API</a> · <a href="https://app.memecmo.ai/guide">Panduan</a> · <a href="https://app.memecmo.ai/demo">Demo</a> · <a href="/compare/">Compare</a> · <a href="/geo-vietnam/">GEO in Vietnam</a> · <a href="https://us.memecmo.ai/">Barisan produk AS</a> · <a href="#contact">Hubungi</a> · <a href="https://app.memecmo.ai/privacy">Privacy</a> · <a href="https://app.memecmo.ai/terms">Terms</a> · <a href="/llms.txt">llms.txt</a> · <a href="#hero">Kembali ke atas ↑</a></span>
-    <span class="legal">MemeCMO Tech Limited · Hong Kong CR No. 80218619<br>Gambar orang di halaman ini dijana dengan AI. Skrin produk ialah tangkapan skrin sebenar.</span>
+    <span class="legal">MemeCMO Tech Limited · Hong Kong CR No. 80218619<br><time datetime="2027-01-01">Dikemas kini pada 1 Januari 2027</time><br>Gambar orang di halaman ini dijana dengan AI. Skrin produk ialah tangkapan skrin sebenar.</span>
   </div>
 </footer>
 

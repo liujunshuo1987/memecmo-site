@@ -43,31 +43,32 @@
   "@context": "https://schema.org",
   "@type": "Organization",
   "@id": "https://memecmo.ai/#org",
-  "name": "MemeCMO.ai",
+  "name": "MemeCMO",
+  "legalName": "MemeCMO Tech Limited",
   "alternateName": [
-    "MemeCMO",
+    "MemeCMO.ai",
     "Meme CMO"
   ],
   "url": "https://memecmo.ai/",
   "logo": "https://memecmo.ai/og.png",
   "description": "MemeCMO วัดว่า ChatGPT, Gemini, Perplexity, Claude และ Google AI Overview ตอบผู้ซื้ออย่างไรและอ่านหน้าเว็บใดบ้าง สร้างคลังข้อมูลแบรนด์ที่เชื่อถือได้จากข้อเท็จจริงที่คุณเผยแพร่แล้ว และตรวจว่าคำตอบเปลี่ยนไปหรือไม่",
   "areaServed": [
-    "HK",
     "VN",
     "TH",
     "ID",
     "MY",
-    "PH",
     "SG",
-    "CN",
+    "PH",
     "US"
   ],
   "knowsLanguage": [
     "en",
     "zh",
+    "zh-Hant",
     "vi",
-    "fil",
+    "id",
     "th",
+    "fil",
     "ms"
   ],
   "address": {
@@ -83,9 +84,11 @@
       "availableLanguage": [
         "en",
         "zh",
+        "zh-Hant",
         "vi",
-        "fil",
+        "id",
         "th",
+        "fil",
         "ms"
       ]
     }
@@ -98,7 +101,8 @@
   "@type": "WebSite",
   "@id": "https://memecmo.ai/#website",
   "url": "https://memecmo.ai/",
-  "name": "MemeCMO.ai",
+  "name": "MemeCMO",
+  "alternateName": "MemeCMO.ai",
   "publisher": {
     "@id": "https://memecmo.ai/#org"
   },
@@ -123,6 +127,7 @@
   "name": "MemeCMO: รู้ว่า AI พูดถึงแบรนด์ของคุณอย่างไร แล้วทำคำตอบให้ถูกต้อง",
   "description": "MemeCMO วัดว่า ChatGPT, Gemini, Perplexity, Claude และ Google AI Overview ตอบผู้ซื้ออย่างไรและอ่านหน้าเว็บใดบ้าง สร้างคลังข้อมูลแบรนด์ที่เชื่อถือได้จากข้อเท็จจริงที่คุณเผยแพร่แล้ว และตรวจว่าคำตอบเปลี่ยนไปหรือไม่",
   "inLanguage": "th",
+  "dateModified": "2027-01-01",
   "isPartOf": {
     "@id": "https://memecmo.ai/#website"
   },
@@ -145,18 +150,40 @@
     "TH",
     "ID",
     "MY",
-    "PH",
-    "HK",
     "SG",
-    "CN",
+    "PH",
     "US"
   ],
   "description": "MemeCMO ทำสองเรื่อง คือวัดการมองเห็นแบรนด์ใน AI และสร้างคลังข้อมูลแบรนด์ที่เชื่อถือได้ แพลตฟอร์มถาม ChatGPT, Gemini, Perplexity, Claude และ Google AI Overview ด้วยภาษาของผู้ซื้อ แล้วบันทึกว่าใครถูกกล่าวถึง เนื้อหาถูกต้องหรือไม่ และอ้างอิงหน้าเว็บใด จากนั้นใช้ข้อเท็จจริงที่แบรนด์เผยแพร่แล้วมาเตรียมคำตอบมาตรฐาน การแก้ไขเว็บไซต์ ข้อมูลแบบมีโครงสร้าง และบทความ แล้วเปรียบเทียบคำถามที่ลงมือทำกับคำถามที่ไม่ได้แตะต้อง",
-  "offers": {
-    "@type": "Offer",
-    "name": "แพ็กเกจแพลตฟอร์มและแพ็กเครดิต",
-    "description": "Single-brand Plus US$299 ต่อเดือน สำหรับหนึ่งแบรนด์ในหนึ่งตลาด Multi-brand Plus US$1,245 ต่อเดือนสำหรับ 5 โปรเจกต์แรก จากนั้นโปรเจกต์ละ US$249 รวมการสแกนตามกำหนดและรายงานแล้ว เครดิตใช้เฉพาะการสแกนเพิ่มที่คุณสั่งเอง กลุ่มสื่อและเอเจนซีสอบถามเงื่อนไขพาร์ตเนอร์ได้"
-  }
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "Single-brand Plus",
+      "url": "https://app.memecmo.ai/pricing",
+      "price": "299.00",
+      "priceCurrency": "USD",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "299.00",
+        "priceCurrency": "USD",
+        "unitText": "MONTH"
+      },
+      "description": "Single-brand Plus US$299 ต่อเดือน สำหรับหนึ่งแบรนด์ในหนึ่งตลาด Multi-brand Plus US$1,245 ต่อเดือนสำหรับ 5 โปรเจกต์แรก จากนั้นโปรเจกต์ละ US$249 รวมการสแกนตามกำหนดและรายงานแล้ว เครดิตใช้เฉพาะการสแกนเพิ่มที่คุณสั่งเอง กลุ่มสื่อและเอเจนซีสอบถามเงื่อนไขพาร์ตเนอร์ได้"
+    },
+    {
+      "@type": "Offer",
+      "name": "Multi-brand Plus",
+      "url": "https://app.memecmo.ai/pricing",
+      "price": "1245.00",
+      "priceCurrency": "USD",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "1245.00",
+        "priceCurrency": "USD",
+        "unitText": "MONTH"
+      }
+    }
+  ]
 }
 </script>
 <script type="application/ld+json">
@@ -619,11 +646,22 @@ html[lang^="zh"] .h3-hero h1{letter-spacing:0;line-height:1.26}
 .h3-hero h1{text-wrap:balance}
 html[lang="vi"] .h3-hero h1{font-size:clamp(30px,4.2vw,52px)}
 /* facts */
-.h3-facts{background:var(--surface);border-top:1px solid var(--edge);border-bottom:1px solid var(--edge)}
+.h3-white,.h3-pain{background:var(--surface);border-top:1px solid var(--edge);border-bottom:1px solid var(--edge)}
+.h3-def{font-size:20px;font-weight:600;line-height:1.55;margin-top:var(--s-5);max-width:30em;text-wrap:pretty}
+html[lang^="zh"] :is(.h3-t,.pain-g h3,.draft .dq){word-break:keep-all;overflow-wrap:anywhere}
+/* what clients say */
+.pain-g{display:grid;grid-template-columns:repeat(3,1fr);gap:0 56px;margin-top:48px}
+.pain-g>div{padding:28px 0 32px;border-top:2px solid var(--ink)}
+.pain-g h3{font-size:20px;font-weight:700;line-height:1.5;text-wrap:pretty}
+.pain-g p{font-size:16px;line-height:1.7;color:var(--dim);margin-top:12px}
+.h3-facts{background:#1F1719;color:#fff}
+.h3-facts .fact p,.h3-facts .fact-src{color:#E9DCD5}
+.fact-src{font-size:14px;line-height:1.6;max-width:46em;margin-bottom:var(--s-5)}
+.h3-facts .h3-link{color:#F0A9B5}.h3-facts .h3-link:hover{color:#fff}
 .h3-facts .h3-t{max-width:17em}
 .fact-row{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin:56px 0 40px}
 .fact b{display:block;font-size:clamp(64px,10vw,124px);font-weight:700;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
-.fact:first-child b{color:#9E3F50}
+.fact:last-child b{color:#F0A9B5}
 .fact p{font-size:18px;line-height:1.6;margin-top:var(--s-4);max-width:24em}
 .fact small{display:block;font-size:13px;color:var(--dim);margin-top:var(--s-2)}
 /* moments */
@@ -653,6 +691,40 @@ html[lang="vi"] .h3-hero h1{font-size:clamp(30px,4.2vw,52px)}
 .how-pane .mac-screen,.how-step .mac-screen{aspect-ratio:4/3;position:relative}
 .how-pane .mac-screen img{position:absolute;inset:0;opacity:0;transition:opacity var(--dur-slow) var(--ease-signature)}
 .how-pane .mac-screen img.on{opacity:1}
+.how-step .get{font-size:15px;color:var(--ink);margin-top:14px;padding-left:14px;border-left:3px solid var(--brand)}
+.how-step .get b{display:block;font-size:13px;color:#9E3F50}
+/* gap article */
+.gap{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.draft{background:var(--surface);border:2px solid var(--ink);border-radius:8px;box-shadow:8px 8px 0 var(--ink)}
+.draft .win-bar b{font-size:12px}
+.draft-b{padding:28px 30px 30px}
+.draft .dq{font-size:22px;font-weight:700;line-height:1.45;color:var(--ink);margin-bottom:14px;text-wrap:balance}
+.draft p{font-size:16px;line-height:1.75}
+.draft table{width:100%;border-collapse:collapse;margin-top:20px;font-size:15px;line-height:1.5}
+.draft th,.draft td{text-align:left;padding:12px 0;border-top:1px solid var(--edge);vertical-align:top}
+.draft th{width:34%;font-weight:600;padding-right:14px}
+.draft .blank{color:#9E3F50;font-weight:600}
+/* media reading report */
+.med{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+.tests{margin-top:var(--s-8)}
+.tests>div{display:grid;grid-template-columns:8em 1fr;gap:16px;padding:14px 0;border-top:1px solid var(--edge)}
+.tests dt{font-weight:700;font-size:16px}.tests dd{font-size:16px;line-height:1.55;color:var(--dim)}
+.board figcaption{font-size:17px;font-weight:700;line-height:1.5;padding-bottom:14px;border-bottom:2px solid var(--ink)}
+.board ol{list-style:none}
+.board li{display:grid;grid-template-columns:1fr auto;gap:8px 16px;align-items:baseline;padding:16px 0 14px;font-size:17px}
+.board li b{font-size:22px;font-variant-numeric:tabular-nums}
+.board li i{grid-column:1/3;height:10px;background:var(--brand);border-radius:2px}
+.board .h3-note{margin:12px 0 18px;line-height:1.6}
+.med-own{font-size:17px;font-weight:600;line-height:1.65;margin-top:48px;padding-top:24px;border-top:2px solid var(--ink)}
+/* why, care */
+.why-g{display:grid;grid-template-columns:1fr 1fr;gap:44px 72px;margin-top:48px}
+.why-g h3{font-size:24px;font-weight:700;line-height:1.4}
+.why-g p{font-size:17px;line-height:1.7;color:var(--dim);margin-top:8px}
+.care{display:grid;grid-template-columns:.95fr 1.05fr;gap:72px;align-items:center}
+.care-ph img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:28% 50%;border-radius:8px}
+.care-l{margin-top:var(--s-6)}
+.care-l>div{display:grid;grid-template-columns:9em 1fr;gap:20px;padding:18px 0;border-top:1px solid var(--edge)}
+.care-l dt{font-size:16px;font-weight:700;line-height:1.55}.care-l dd{font-size:16px;line-height:1.65;color:var(--dim)}
 /* corpus */
 .corp{display:grid;grid-template-columns:1.1fr .9fr;gap:72px;align-items:center}
 .corp-ph{position:relative;padding:0 0 88px}
@@ -662,7 +734,7 @@ html[lang="vi"] .h3-hero h1{font-size:clamp(30px,4.2vw,52px)}
 .corp dt{font-size:18px;font-weight:700}
 .corp dd{font-size:16px;line-height:1.65;color:var(--dim);margin:2px 0 var(--s-5)}
 .corp .no{font-size:15px;font-weight:600;padding-top:var(--s-5);border-top:2px solid var(--ink)}
-.corp .h3-t{font-size:clamp(28px,3.2vw,38px)}
+:is(.corp,.gap,.med,.care) .h3-t{font-size:clamp(26px,3vw,36px)}
 /* engines */
 .h3-engs{background:var(--surface);border-top:1px solid var(--edge);border-bottom:1px solid var(--edge)}
 .eng-t{margin-top:var(--s-10);border-top:2px solid var(--ink)}
@@ -695,6 +767,7 @@ html[lang="vi"] .h3-hero h1{font-size:clamp(30px,4.2vw,52px)}
 .fq .faq-list{margin-top:0;max-width:none;gap:0}
 .fq .faq-item{border:0;border-bottom:1px solid var(--edge);border-radius:0;box-shadow:none;padding:0;background:none}
 .fq .faq-item summary{font-size:17px;padding:20px 0}
+.fq .faq-item summary h3{display:inline;font:inherit;letter-spacing:inherit}
 .fq .faq-a{font-size:15.5px;line-height:1.75}
 .fq .faq-a a{color:#9E3F50;text-decoration:underline}
 .fq .more>summary{color:#9E3F50}
@@ -719,7 +792,11 @@ footer{margin-top:0}
 @media(max-width:960px){
   .h3-sec,.h3-contact{padding:72px 0}
   .h3-hero{padding:calc(64px + 32px) 0 56px}
-  .h3-hero .wrap,.fact-row,.how,.corp,.lp,.fq,.h3-contact .wrap{grid-template-columns:minmax(0,1fr);gap:48px}
+  .h3-hero .wrap,.fact-row,.how,.corp,.lp,.fq,.h3-contact .wrap,.gap,.med,.care{grid-template-columns:minmax(0,1fr);gap:48px}
+  .pain-g,.why-g{grid-template-columns:minmax(0,1fr);gap:0}
+  .pain-g{margin-top:32px}.pain-g>div{padding:22px 0 26px}
+  .why-g{gap:32px;margin-top:32px}
+  .care-ph img{aspect-ratio:3/2;object-position:50% 50%}
   .h3-photo>img{aspect-ratio:1/1;object-position:50% 30%}
   .h3-photo .qwin{left:12px;bottom:-22px}
   .fact-row{gap:40px;margin:40px 0}
@@ -740,7 +817,7 @@ footer{margin-top:0}
   .who-g{grid-template-columns:minmax(0,1fr);gap:32px}
 }
 @media(prefers-reduced-motion:reduce){.qwin p::after{animation:none}.how-pane .mac-screen img{transition:none}}
-@media(max-width:480px){.h3-hero h1{font-size:clamp(30px,9vw,36px)}}
+@media(max-width:480px){.tests>div,.care-l>div{grid-template-columns:1fr;gap:2px}.draft-b{padding:22px 20px}.h3-def{font-size:18px}.h3-hero h1{font-size:clamp(30px,9vw,36px)}}
 </style>
 </head>
 <body>
@@ -783,7 +860,8 @@ footer{margin-top:0}
   <div class="wrap">
     <div>
       <h1>ทำให้แบรนด์ของคุณ<br>เป็น<span class="u">คำตอบ</span>ใน AI</h1>
-      <p class="h3-p">เมื่อผู้ซื้อถาม AI ใครถูกกล่าวถึง ข้อมูลถูกต้องไหม และ AI อ่านหน้าเว็บใดบ้าง ดูให้ชัดก่อน แล้วค่อยทำคำตอบให้ถูกต้องด้วยข้อมูลแบรนด์ที่ตรวจสอบได้</p>
+      <p class="h3-def">MemeCMO คือแพลตฟอร์มวัดการมองเห็นบน AI และสร้างคลังข้อมูลแบรนด์ สำหรับแบรนด์ในตลาดเอเชียตะวันออกเฉียงใต้และสหรัฐอเมริกา</p>
+      <p class="h3-p">เมื่อผู้ซื้อถาม AI ใครถูกกล่าวถึง ข้อมูลถูกต้องไหม และ AI อ่านหน้าเว็บใดบ้าง เราวัดให้ชัดก่อน เขียนส่วนที่ยังขาดจากข้อมูลจริงของคุณ แล้วกลับไปดูว่าคำตอบเปลี่ยนหรือไม่</p>
       <form class="hero-scan" action="https://app.memecmo.ai/onboarding" method="get">
       <label class="hero-scan-label" for="heroUrl">เว็บไซต์แบรนด์ของคุณ</label>
       <div class="hero-scan-box">
@@ -801,14 +879,29 @@ footer{margin-top:0}
   </div>
 </header>
 
+<section class="h3-sec h3-pain" id="pains">
+  <div class="wrap">
+    <h2 class="h3-t">คุณเคยพูดประโยคเหล่านี้ไหม</h2>
+    <div class="pain-g">
+      <div><h3>ลูกค้าถาม AI ว่าควรเลือกใคร ในรายชื่อมีคู่แข่ง แต่ไม่มีเรา</h3><p>เราหาให้ว่าคำถามใด AI ตัวใด และหน้าเว็บใดที่พาคู่แข่งเข้าไปอยู่ในคำตอบ</p></div>
+      <div><h3>AI กล่าวถึงเราก็จริง แต่ใช้ตัวเลขเมื่อหลายปีก่อน</h3><p>เราจัดทำรายการข้อเท็จจริงที่ใช้ในวันนี้ ระบุตัวเลขเก่าที่ควรเลิกใช้ แล้วติดตามว่า AI เปลี่ยนคำพูดหรือยัง</p></div>
+      <div><h3>แก้เว็บไซต์ไปหลายรอบแล้ว แต่ AI เหมือนมองไม่เห็น</h3><p>AI บางตัวอ่านเว็บไซต์ของคุณ บางตัวอ่านบุคคลที่สามเป็นหลัก บางตัวอาศัยข้อมูลที่เรียนรู้ตอนฝึก แยกให้ชัดก่อน แล้วค่อยตัดสินใจว่าจะแก้ตรงไหน</p></div>
+      <div><h3>เผยแพร่บทความไปมากแล้ว หัวหน้าถามว่าได้ผลไหม ฉันตอบไม่ได้</h3><p>ทุกบทความถูกบันทึกและเทียบกับคำถามที่คุณไม่ได้แตะ จะเปลี่ยนหรือไม่เปลี่ยนก็เห็นได้</p></div>
+      <div><h3>ผู้ให้บริการส่งคะแนนมาให้ แต่ฉันไม่รู้ว่าคำนวณอย่างไร</h3><p>ทุกอัตราแสดงตัวตั้งและตัวหาร คลิกแล้วเห็นคำตอบจริงของ AI และมาตรฐานการวัดผลเปิดเผยฉบับเต็ม</p></div>
+      <div><h3>เราเข้าตลาดใหม่ แต่ AI แทบไม่กล่าวถึงเราในภาษาท้องถิ่น</h3><p>เราถาม วัดผล และเขียนด้วยภาษานั้น ไม่นำผลภาษาอังกฤษมาใช้แทน</p></div>
+    </div>
+  </div>
+</section>
+
 <section class="h3-sec h3-facts" id="facts">
   <div class="wrap">
-    <h2 class="h3-t">ก่อนที่ผู้ซื้อจะรู้จักคุณ AI แทบไม่อ่านเว็บไซต์ของคุณ</h2>
+    <h2 class="h3-t">ก่อนที่ผู้ซื้อจะรู้จักคุณ AI แทบไม่กล่าวถึงคุณ และแทบไม่อ่านเว็บไซต์ของคุณ</h2>
     <div class="fact-row">
-      <div class="fact"><b>0.7%</b><p>ของแหล่งข้อมูลที่ AI อ่านในช่วงนี้มาจากเว็บไซต์ของแบรนด์เอง</p><small>12 แบรนด์ คำตอบที่มีแหล่งอ้างอิง 3,011 รายการ มิถุนายนถึงตุลาคม 2026 เวียดนาม</small></div>
-      <div class="fact"><b>19.2%</b><p>ของคำตอบที่มีแหล่งอ้างอิง อ้างถึงเว็บข่าวเดียวกันคือ vnexpress.net</p><small>382 จาก 1,992 คำตอบ กันยายน 2026 เวียดนาม</small></div>
+      <div class="fact"><b>3.9%</b><p>ของคำตอบกล่าวถึงแบรนด์ที่เราวัด</p></div>
+      <div class="fact"><b>0.7%</b><p>ของแหล่งข้อมูลเป็นเว็บไซต์ของแบรนด์เอง ที่เหลือเป็นบุคคลที่สาม</p></div>
     </div>
-    <a class="h3-link" href="https://app.memecmo.ai/sources/vietnam">ดูเว็บไซต์ที่ AI อ้างอิงบ่อยในเวียดนาม</a>
+    <p class="fact-src">ช่วงที่ผู้ซื้อเพิ่งเริ่มทำความรู้จักหมวดสินค้า การศึกษาทั้งหมดครอบคลุม 12 แบรนด์และ 3,011 คำตอบที่มีแหล่งอ้างอิง มิถุนายนถึงตุลาคม 2026 เวียดนาม</p>
+    <a class="h3-link" href="/geo-vietnam/">อ่านคำอธิบายฉบับเต็มของตัวเลขสองค่านี้</a>
   </div>
 </section>
 
@@ -816,7 +909,7 @@ footer{margin-top:0}
   <div class="wrap">
     <h2 class="h3-t">ช่วงเวลาที่ผู้ซื้อถาม AI</h2>
     <div class="mom">
-      <figure><div class="ph"><img class="h3-img" src="/scenes/sourcing.webp" width="1200" height="1500" alt="" loading="lazy"></div><div class="qwin"><div class="win-bar"><i></i><b>ผู้ซื้อถาม AI</b></div><p>ในเวียดนามมีซัพพลายเออร์ผ้าแบบนี้เจ้าไหนน่าเชื่อถือบ้าง</p></div><figcaption><b style="color:var(--ink)">เลือกซัพพลายเออร์</b><br>ถ้าไม่ถูกกล่าวถึง คุณก็ไม่อยู่ในรายชื่อที่นำไปเปรียบเทียบ</figcaption></figure>
+      <figure><div class="ph"><img class="h3-img" src="/scenes/sourcing.webp" width="1200" height="1500" alt="" loading="lazy"></div><div class="qwin"><div class="win-bar"><i></i><b>ผู้ซื้อถาม AI</b></div><p>ในเวียดนามมีซัพพลายเออร์ผ้าแบบนี้เจ้าไหนน่าเชื่อถือบ้าง</p></div><figcaption><b style="color:var(--ink)">เลือกซัพพลายเออร์</b><br>ถ้า AI ไม่กล่าวถึงคุณ คุณมีโอกาสสูงที่จะหลุดจากรายชื่อเปรียบเทียบ</figcaption></figure>
       <figure><div class="ph"><img class="h3-img" src="/scenes/store.webp" width="1200" height="800" alt="" loading="lazy"></div><div class="qwin"><div class="win-bar"><i></i><b>ผู้ซื้อถาม AI</b></div><p>ผิวแพ้ง่ายควรใช้ครีมอาบน้ำแบบไหนที่อ่อนโยน</p></div><figcaption><b style="color:var(--ink)">ยืนอยู่หน้าชั้นวางสินค้า</b><br>คำถามไม่มีชื่อแบรนด์ ใครถูกพูดถึงก่อนย่อมได้เปรียบ</figcaption></figure>
       <figure><div class="ph"><img class="h3-img" src="/scenes/team.webp" width="1200" height="800" alt="" loading="lazy"></div><div class="qwin"><div class="win-bar"><i></i><b>ผู้ซื้อถาม AI</b></div><p>บริษัทนี้เคยทำโครงการอะไรในเวียดนามบ้าง</p></div><figcaption><b style="color:var(--ink)">ตัดสินใจว่าจะร่วมงานหรือไม่</b><br>คู่ค้าก็ค้นหาคุณก่อนเช่นกัน ว่าคุณเป็นใคร และแต่ละแหล่งพูดตรงกันหรือไม่</figcaption></figure>
     </div>
@@ -826,14 +919,14 @@ footer{margin-top:0}
 
 <section class="h3-sec h3-how" id="measure">
   <div class="wrap">
-    <h2 class="h3-t">ดูให้ชัด ตัดสินใจ ทำให้ถูก ตรวจผล</h2>
+    <h2 class="h3-t">วิธีของ MemeCMO: ดูให้ชัด ตัดสินใจ ทำให้ถูก ตรวจผล</h2>
     <p class="h3-p">คำถามชุดเดิม เกณฑ์วัดเดิม ทำอะไรไปแล้วและอะไรเปลี่ยนไป ย้อนดูได้ทั้งหมด</p>
     <div class="how">
       <div>
-        <div class="how-step" data-shot="monitor"><span class="k">ดูให้ชัด</span><h3>ตอนนี้ AI พูดถึงคุณอย่างไร</h3><p>เราถาม AI ห้าตัวด้วยภาษาของผู้ซื้อ คำถามหลักถามทุกวัน ชุดที่ครบกว่าถามทุกสัปดาห์ ทุกอัตราแสดงทั้งตัวตั้งและตัวหาร กดเปิดอ่านคำตอบฉบับเต็มของ AI ได้</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-monitor.webp" width="1124" height="843" alt="MemeCMO: ตอนนี้ AI พูดถึงคุณอย่างไร" loading="lazy"></div></div></div>
-        <div class="how-step" data-shot="report"><span class="k">ตัดสินใจ</span><h3>ควรชิงตำแหน่งไหนก่อน</h3><p>ดูว่า AI กล่าวถึงคุณหรือคู่แข่งเพราะอะไร และหน้าเว็บใดเป็นตัวกำหนดคำตอบ ข้อมูลเชิงลึกทางธุรกิจจะเสนอทางเลือก พร้อมระบุว่าแต่ละข้อความมาจากการวัด การอนุมาน หรือสมมติฐาน</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-report.webp" width="1118" height="838" alt="MemeCMO: ควรชิงตำแหน่งไหนก่อน" loading="lazy"></div></div></div>
-        <div class="how-step" data-shot="workspace"><span class="k">ทำให้ถูก</span><h3>เติมหน้าที่ยังขาด</h3><p>คำตอบมาตรฐาน การแก้ไขเว็บไซต์ ข้อมูลแบบมีโครงสร้าง และบทความ ใช้เฉพาะข้อเท็จจริงที่คุณเผยแพร่แล้ว ตัวเลขที่ไม่มีแหล่งที่มาจะเว้นว่างไว้ให้คุณกรอก</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-workspace.webp" width="1118" height="838" alt="MemeCMO: เติมหน้าที่ยังขาด" loading="lazy"></div></div></div>
-        <div class="how-step" data-shot="sources"><span class="k">ตรวจผล</span><h3>หลังจากนั้น AI เปลี่ยนไปไหม</h3><p>บันทึกสิ่งที่คุณเผยแพร่แล้ว เราตรวจว่าหน้าเว็บยังเปิดได้ แล้วเทียบคำถามที่เนื้อหานั้นตั้งใจตอบกับคำถามที่คุณไม่ได้แตะต้อง</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-sources.webp" width="1068" height="801" alt="MemeCMO: หลังจากนั้น AI เปลี่ยนไปไหม" loading="lazy"></div></div></div>
+        <div class="how-step" data-shot="monitor"><span class="k">ดูให้ชัด</span><h3>ตอนนี้ AI พูดถึงคุณอย่างไร</h3><p>เราถาม AI ห้าตัวด้วยภาษาของผู้ซื้อ คำถามหลักถามทุกวัน ชุดที่ครบกว่าถามทุกสัปดาห์ ทุกอัตราแสดงทั้งตัวตั้งและตัวหาร กดเปิดอ่านคำตอบฉบับเต็มของ AI ได้</p><p class="get"><b>สิ่งที่คุณจะได้รับ</b>ค่าฐานครั้งแรก คำตอบฉบับเต็มจาก AI ห้าตัว และหน้าเว็บที่แต่ละคำตอบอ้างอิง</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-monitor.webp" width="1124" height="843" alt="MemeCMO: ตอนนี้ AI พูดถึงคุณอย่างไร" loading="lazy"></div></div></div>
+        <div class="how-step" data-shot="report"><span class="k">ตัดสินใจ</span><h3>ควรชิงตำแหน่งไหนก่อน</h3><p>ดูว่า AI กล่าวถึงคุณหรือคู่แข่งเพราะอะไร และหน้าเว็บใดเป็นตัวกำหนดคำตอบ ข้อมูลเชิงลึกทางธุรกิจจะเสนอทางเลือก พร้อมระบุว่าแต่ละข้อความมาจากการวัด การอนุมาน หรือสมมติฐาน</p><p class="get"><b>สิ่งที่คุณจะได้รับ</b>รายการช่องว่าง บทวิเคราะห์แหล่งที่ถูกอ้างอิง และทางเลือกพร้อมหลักฐาน</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-report.webp" width="1118" height="838" alt="MemeCMO: ควรชิงตำแหน่งไหนก่อน" loading="lazy"></div></div></div>
+        <div class="how-step" data-shot="workspace"><span class="k">ทำให้ถูก</span><h3>เขียนชิ้นที่ยังขาด</h3><p>เริ่มจากช่องว่างที่สำคัญที่สุด เนื้อหาทั้งหมดใช้เฉพาะข้อมูลที่คุณเผยแพร่หรืออัปโหลดไว้แล้ว ตัวเลขที่ไม่มีแหล่งที่มาจะเว้นว่างไว้ให้คุณกรอก</p><p class="get"><b>สิ่งที่คุณจะได้รับ</b>บทความเติมช่องว่าง คำตอบมาตรฐาน ข้อความแก้ไขเว็บไซต์ และข้อมูลแบบมีโครงสร้าง</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-workspace.webp" width="1118" height="838" alt="MemeCMO: เขียนชิ้นที่ยังขาด" loading="lazy"></div></div></div>
+        <div class="how-step" data-shot="sources"><span class="k">ตรวจผล</span><h3>หลังจากนั้น AI เปลี่ยนไปไหม</h3><p>บันทึกสิ่งที่คุณเผยแพร่แล้ว เราตรวจว่าหน้าเว็บยังเปิดได้ แล้วเทียบคำถามที่เนื้อหานั้นตั้งใจตอบกับคำถามที่คุณไม่ได้แตะต้อง</p><p class="get"><b>สิ่งที่คุณจะได้รับ</b>บันทึกการเผยแพร่ การเทียบก่อนและหลัง และสรุปรายสัปดาห์</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-sources.webp" width="1068" height="801" alt="MemeCMO: หลังจากนั้น AI เปลี่ยนไปไหม" loading="lazy"></div></div></div>
         <a class="btn-primary mc-bloom" style="background:var(--brand-press)" href="https://app.memecmo.ai/demo">เปิดเดโม</a>
       </div>
       <div class="how-pane" aria-hidden="true"><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-monitor.webp" width="1124" height="843" alt="" loading="lazy" data-shot="monitor" class="on"><img src="/shots/home-report.webp" width="1118" height="838" alt="" loading="lazy" data-shot="report"><img src="/shots/home-workspace.webp" width="1118" height="838" alt="" loading="lazy" data-shot="workspace"><img src="/shots/home-sources.webp" width="1068" height="801" alt="" loading="lazy" data-shot="sources"></div></div></div>
@@ -841,7 +934,22 @@ footer{margin-top:0}
   </div>
 </section>
 
-<section class="h3-sec" id="corpus">
+<section class="h3-sec" id="gap">
+  <div class="wrap gap">
+    <div>
+      <h2 class="h3-t">บทความเติมช่องว่าง:<br>ผู้ซื้อกำลังถาม แต่ยังไม่มีคำตอบของคุณ</h2>
+      <p class="h3-p">เมื่อ AI กล่าวถึงคู่แข่งแต่ไม่กล่าวถึงคุณ คำถามนั้นคือช่องว่าง เราเขียนบทความเพื่อตอบคำถามนั้น ให้คุณตรวจทานและเผยแพร่</p>
+      <dl class="care-l"><div><dt>ตอบตั้งแต่ต้น</dt><dd>ย่อหน้าแรกตอบคำถามของผู้ซื้อทันที แล้วจึงอธิบายเหตุผล</dd></div><div><dt>ใช้ข้อมูลจริงเท่านั้น</dt><dd>ทุกตัวเลขมีแหล่งที่มา ถ้ายังไม่มี เราเว้นว่างไว้ให้คุณเติม</dd></div><div><dt>เขียนเพื่อผู้ซื้อในท้องถิ่น</dt><dd>ใช้คำพูดและวิธีเปรียบเทียบของพวกเขา ไม่ใช่ข้อความแปล</dd></div><div><dt>มาพร้อมคำถาม-คำตอบและข้อมูลแบบมีโครงสร้าง</dt><dd>มีคำถามที่พบบ่อยและข้อมูลแบบมีโครงสร้างให้พร้อม ทีมเว็บไซต์ของคุณนำไปใช้ได้ทันที</dd></div></dl>
+    </div>
+    <div class="draft"><div class="win-bar"><i></i><b>ตัวอย่าง</b></div><div class="draft-b">
+      <p class="dq">เลือกซัพพลายเออร์บรรจุภัณฑ์ในเวียดนาม ควรดูสามเรื่องใด</p>
+      <p>ดูสามเรื่อง: ทำตามสเปกที่คุณต้องการได้ไหม ระบุกำหนดส่งไว้ในสัญญาได้ไหม และมีลูกค้าลักษณะเดียวกันให้ตรวจสอบหรือไม่</p>
+      <table><tr><th scope="row">กำลังการผลิตต่อปี</th><td class="blank">รอกรอก: ไม่พบแหล่งที่มาในเอกสารของคุณ</td></tr><tr><th scope="row">กำหนดส่ง</th><td>14 วัน ที่มา: คู่มือผลิตภัณฑ์ หน้า 6</td></tr></table>
+    </div></div>
+  </div>
+</section>
+
+<section class="h3-sec h3-white" id="corpus">
   <div class="wrap corp">
     <div class="corp-ph"><img class="" src="/scenes/facts.webp" width="1200" height="800" alt="" loading="lazy"><img class="" src="/scenes/newsroom.webp" width="1200" height="800" alt="" loading="lazy"></div>
     <div>
@@ -850,6 +958,25 @@ footer{margin-top:0}
       <dl><dt>รายการข้อเท็จจริงชุดเดียว</dt><dd>ตอนนี้ควรพูดอย่างไร และตัวเลขเก่าใดไม่ควรใช้อีก</dd><dt>ตรวจก่อนเผยแพร่</dt><dd>ตัวเลขและข้อความทุกจุดในร่างจะถูกเทียบกับรายการนี้</dd><dt>ติดตามหลังเผยแพร่</dt><dd>หน้าเว็บยังอยู่หรือไม่ และ AI ใช้ข้อความใหม่แล้วหรือยัง</dd></dl>
       <p class="no">เราไม่แต่งรีวิว และไม่ปลอมเป็นผู้ซื้อไปโพสต์</p>
     </div>
+  </div>
+</section>
+
+<section class="h3-sec" id="media">
+  <div class="wrap">
+    <div class="med">
+      <div>
+        <h2 class="h3-t">รายงานการอ่านสื่อ T1:<br>AI กำลังอ่านสื่อไหน</h2>
+        <p class="h3-p">AI สร้างคำตอบจากหน้าเว็บที่อ่าน เราบันทึกทุกแหล่งที่ AI อ้างอิง แล้วใช้การทดสอบสามข้อคัดแหล่งที่ควรให้ความสำคัญก่อน</p>
+        <dl class="tests"><div><dt>บ่อยพอ</dt><dd>ถูกอ้างอิงในอย่างน้อย 40 คำตอบ</dd></div><div><dt>กว้างพอ</dt><dd>ถูกอ้างอิงโดย AI อย่างน้อยสองตัว</dd></div><div><dt>สม่ำเสมอพอ</dt><dd>ปรากฏในทั้งสองครึ่งของช่วงเวลา ครึ่งละ 30 วัน</dd></div></dl>
+      </div>
+      <figure class="board">
+        <figcaption>สื่อข่าวและสื่ออุตสาหกรรมที่ AI อ้างอิงมากที่สุดในเวียดนาม</figcaption>
+        <ol><li><span>vnexpress.net</span><b>19.2%</b><i style="width:96.0%"></i></li><li><span>brandsvietnam.com</span><b>12.1%</b><i style="width:60.5%"></i></li><li><span>vietnam.vn</span><b>11.3%</b><i style="width:56.5%"></i></li><li><span>cafef.vn</span><b>10.4%</b><i style="width:52.0%"></i></li></ol>
+        <p class="h3-note">สัดส่วนจาก 1,992 คำตอบที่มีแหล่งอ้างอิง 10 ชุดคำถามแบรนด์ 6 อุตสาหกรรม กันยายน 2026 อันดับคำนวณตามกฎและซื้อไม่ได้</p>
+        <a class="h3-link" href="https://app.memecmo.ai/sources/vietnam">ดูรายชื่อแหล่งข้อมูลเวียดนามฉบับเต็ม</a>
+      </figure>
+    </div>
+    <p class="med-own">ในโปรเจกต์ของคุณ คุณจะเห็นแหล่งข้อมูลของหมวดสินค้าคุณเอง พร้อมโครงสร้างและวันที่อัปเดตของหน้าที่ถูกอ้างอิง</p>
   </div>
 </section>
 
@@ -862,6 +989,29 @@ footer{margin-top:0}
       <div class="eng-r"><div class="eng-chips"><span class="eng-chip"><i style="background:#4F8A8B"><svg width="16" height="12" viewBox="0 0 9 7" shape-rendering="crispEdges" aria-hidden="true"><path fill="#FFFFFF" d="M1 0h7v1h-7zM0 1h9v1h-9zM0 2h2v1h-2zM3 2h1v1h-1zM5 2h1v1h-1zM7 2h2v1h-2zM0 3h9v1h-9zM1 4h7v1h-7zM2 5h2v1h-2zM2 6h1v1h-1z"/></svg></i>ChatGPT</span><span class="eng-chip"><i style="background:#5B7FA6"><svg width="16" height="16" viewBox="0 0 9 9" shape-rendering="crispEdges" aria-hidden="true"><path fill="#FFFFFF" d="M4 0h1v2h-1zM3 2h3v1h-3zM2 3h5v1h-5zM0 4h9v1h-9zM2 5h5v1h-5zM3 6h3v1h-3zM4 7h1v2h-1z"/></svg></i>Gemini</span></div><h3>ตอบจากข้อมูลที่เรียนรู้ตอนฝึกเป็นหลัก</h3><p>เผยแพร่ข้อเท็จจริงชุดเดียวกันในวงกว้างอย่างสม่ำเสมอในระยะยาว</p></div>
     </div>
     <p class="h3-note">การจัดกลุ่มมาจากผลสแกน เมื่อ AI เปลี่ยนวิธีตอบ กลุ่มก็เปลี่ยนตาม</p>
+  </div>
+</section>
+
+<section class="h3-sec" id="why">
+  <div class="wrap">
+    <h2 class="h3-t">ทำไมจึงเชื่อถือ MemeCMO ได้</h2>
+    <div class="why-g">
+      <div><h3>เปิดเผยเกณฑ์การวัด</h3><p>คำถามถูกกำหนดไว้ก่อน และมาตรฐานเปิดเผยฉบับเต็ม คะแนนเป็นไปตามกฎ ไม่มีใครแก้ด้วยมือได้</p></div>
+      <div><h3>บันทึกที่สะสมเพิ่มขึ้น</h3><p>คุณทำอะไร เผยแพร่เมื่อไร และคำตอบเปลี่ยนหรือไม่ ทั้งหมดอยู่ในโปรเจกต์ของคุณ ประวัตินี้สร้างย้อนหลังไม่ได้</p></div>
+      <div><h3>เก็บทุกคำตอบไว้</h3><p>ทุกผลการประเมินย้อนดูคำตอบฉบับเต็มของ AI ได้ ถึงวันที่ 28 ธันวาคม 2026 แพลตฟอร์มเก็บไว้แล้ว 17,051 คำตอบ</p></div>
+      <div><h3>ไม่เปลี่ยนก็รายงาน</h3><p>ถ้าการวัดผิดพลาด เราจะแจ้ง ถ้าสิ่งที่ทำไม่ได้ผล รายงานก็แสดงให้เห็น</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="h3-sec h3-white" id="care">
+  <div class="wrap care">
+    <div class="care-ph"><img class="" src="/scenes/care.webp" width="1200" height="800" alt="" loading="lazy"></div>
+    <div>
+      <h2 class="h3-t">ไม่ใช่แค่แดชบอร์ด<br>แต่ช่วยคุณในก้าวต่อไป</h2>
+      <p class="h3-p">GEO ไม่ใช่งานที่ทำครั้งเดียวจบ ไม่ว่าคุณอยู่ขั้นไหน เราบอกได้ว่าตอนนี้ควรทำอะไร</p>
+      <dl class="care-l"><div><dt>เมื่อเริ่มต้น</dt><dd>จัดทำโปรไฟล์แบรนด์และชุดคำถาม แล้ววัดค่าฐานครั้งแรก คุณเป็นผู้ยืนยันว่าข้อมูลใดถูกต้อง</dd></div><div><dt>ทุกสัปดาห์</dt><dd>สรุปที่อ่านเข้าใจง่าย: อะไรเปลี่ยน สำคัญอย่างไร ควรทำอะไรก่อน</dd></div><div><dt>หลังการแก้ไขทุกครั้ง</dt><dd>คู่แข่ง คำถาม และข้อความที่คุณแก้จะถูกเก็บไว้ใช้ในครั้งต่อไป</dd></div><div><dt>เมื่อต้องการคนช่วย</dt><dd>พาร์ตเนอร์ในพื้นที่ช่วยเรื่องเนื้อหา การลงสื่อ และการทบทวนรายเดือนได้ ขอบเขตและราคาตกลงแยกกัน</dd></div></dl>
+    </div>
   </div>
 </section>
 
@@ -901,21 +1051,21 @@ footer{margin-top:0}
       <p class="mk" id="market"><b>ตลาดที่ครอบคลุม</b>เวียดนาม ไทย อินโดนีเซีย มาเลเซีย สิงคโปร์ และฟิลิปปินส์ วัดด้วยภาษาท้องถิ่น ส่วนสหรัฐอเมริกาวัดแยกตามรัฐ <a class="h3-link" href="https://us.memecmo.ai/">เว็บไซต์สหรัฐฯ</a></p>
     </div>
     <div class="faq-list">
-      <details class="faq-item"><summary>GEO (Generative Engine Optimization) คืออะไร?</summary><div class="faq-a">GEO คือแนวปฏิบัติในการปรับปรุงการนำเสนอแบรนด์ภายในเอนจิน Generative AI เช่น ChatGPT, Gemini, Perplexity, Claude และ Google AI Overview โดย SEO มุ่งที่รายการลิงก์จัดอันดับ ส่วน GEO มุ่งที่ตัวคำตอบเอง — แบรนด์ของคุณถูกกล่าวถึงหรือไม่ โดดเด่นแค่ไหน แม่นยำเพียงใด และเอนจินอ้างอิงแหล่งใด</div></details>
-      <details class="faq-item"><summary>GEO ต่างจาก SEO อย่างไร?</summary><div class="faq-a">SEO มุ่งปรับอันดับในรายการลิงก์สีน้ำเงิน ส่วน GEO มุ่งปรับการปรากฏ ความแม่นยำ และความโดดเด่นภายในคำตอบที่สร้างขึ้น ปัจจัยขับเคลื่อนผลก็ต่างกัน: ข้อมูลที่มีโครงสร้าง การอ้างอิงจากบุคคลที่สามที่น่าเชื่อถือ คำตอบมาตรฐานต่อคำถามผู้ซื้อ และเนื้อหาที่เขียนเพื่อให้ถูกอ้างอิง — ไม่ใช่ backlink และความหนาแน่นคีย์เวิร์ด</div></details>
-      <details class="faq-item"><summary>ป้องกันไม่ให้ AI แต่งข้อเท็จจริงได้อย่างไร</summary><div class="faq-a">เอเจนต์ด้านเนื้อหาใช้ได้เฉพาะตัวเลขจากโปรไฟล์แบรนด์และเอกสารที่คุณอัปโหลด ตัวเลขที่ไม่มีแหล่งที่มาจะถูกเว้นว่างไว้ให้คุณกรอก โดเมนของคู่แข่งและผู้ให้บริการจะถูกตัดออกจากเป้าหมายการเผยแพร่บนสื่อภายนอก สำนวนแปลตรงตัวจะถูกเขียนใหม่เป็นภาษาที่ใช้จริงในตลาด ข้ออ้างที่ไม่มีแหล่งที่มาจะถูกทำเครื่องหมาย และเราไม่เผยแพร่อะไรแทนคุณ คุณเป็นผู้เผยแพร่และบันทึกการดำเนินการ แล้วเราจึงตรวจสอบ</div></details>
-      <details class="faq-item"><summary>คิดราคาอย่างไร?</summary><div class="faq-a">หนึ่งโปรเจกต์คือหนึ่งแบรนด์ในหนึ่งตลาด Single-brand Plus ราคา US$299 ต่อโปรเจกต์ต่อเดือน Multi-brand Plus ราคา US$1,245 ต่อเดือนสำหรับ 5 โปรเจกต์แรก จากนั้นโปรเจกต์ละ US$249 รวมการสแกนตามกำหนดและรายงานแล้ว เครดิตใช้เฉพาะการสแกนเพิ่มที่คุณสั่งเอง กลุ่มสื่อและเอเจนซีใช้เงื่อนไขพาร์ตเนอร์ <a href="https://app.memecmo.ai/pricing">แพ็กเกจและเครดิต →</a></div></details>
-      <details class="faq-item"><summary>ใครเป็นเจ้าของข้อมูลและข้อเสนอแนะ</summary><div class="faq-a">ข้อเท็จจริง เครื่องหมายการค้า และเอกสารของแบรนด์เป็นของคุณ ส่วนแพลตฟอร์ม วิธีสร้างคำถาม และกติกาการให้คะแนนเป็นของเรา ทุกการแก้ไขของทีมคุณ เช่น การติดแท็กคู่แข่งใหม่ การปรับถ้อยคำของคำถาม หรือการบันทึกการดำเนินการ จะถูกบันทึกพร้อมเหตุผลและนำกลับมาใช้ ข้อเสนอแนะจึงกลายเป็นสินทรัพย์ของโปรเจกต์คุณ หลังการสมัครสมาชิกสิ้นสุด เราเก็บข้อมูลไว้อย่างน้อย 90 วันเพื่อให้คุณส่งออกหรือกลับมาใช้ต่อ ตัวเลขใดก็ตามที่เราเผยแพร่มาจากอย่างน้อย 5 แบรนด์และไม่ระบุตัวตน</div></details>
-      <details class="faq-item"><summary>MemeCMO เหมาะกับใคร?</summary><div class="faq-a">แบรนด์ที่เข้าสู่เอเชียตะวันออกเฉียงใต้ — โดยเฉพาะบริษัทจีนที่ออกสู่ตลาดโลก — แบรนด์ภูมิภาคที่ปกป้องตลาดบ้านเกิด แบรนด์สหรัฐฯ ในอุตสาหกรรมที่อยู่ภายใต้การกำกับดูแลซึ่งคำตอบต่างกันตามรัฐ และเอเจนซีกับกลุ่มสื่อที่ให้บริการแบรนด์เหล่านี้ในฐานะพาร์ตเนอร์ช่องทางจัดจำหน่าย</div></details>
+      <details class="faq-item"><summary><h3>GEO (Generative Engine Optimization) คืออะไร?</h3></summary><div class="faq-a">GEO คือแนวปฏิบัติในการปรับปรุงการนำเสนอแบรนด์ภายในเอนจิน Generative AI เช่น ChatGPT, Gemini, Perplexity, Claude และ Google AI Overview โดย SEO มุ่งที่รายการลิงก์จัดอันดับ ส่วน GEO มุ่งที่ตัวคำตอบเอง — แบรนด์ของคุณถูกกล่าวถึงหรือไม่ โดดเด่นแค่ไหน แม่นยำเพียงใด และเอนจินอ้างอิงแหล่งใด</div></details>
+      <details class="faq-item"><summary><h3>GEO ต่างจาก SEO อย่างไร?</h3></summary><div class="faq-a">SEO มุ่งปรับอันดับในรายการลิงก์สีน้ำเงิน ส่วน GEO มุ่งปรับการปรากฏ ความแม่นยำ และความโดดเด่นภายในคำตอบที่สร้างขึ้น ปัจจัยขับเคลื่อนผลก็ต่างกัน: ข้อมูลที่มีโครงสร้าง การอ้างอิงจากบุคคลที่สามที่น่าเชื่อถือ คำตอบมาตรฐานต่อคำถามผู้ซื้อ และเนื้อหาที่เขียนเพื่อให้ถูกอ้างอิง — ไม่ใช่ backlink และความหนาแน่นคีย์เวิร์ด</div></details>
+      <details class="faq-item"><summary><h3>ป้องกันไม่ให้ AI แต่งข้อเท็จจริงได้อย่างไร</h3></summary><div class="faq-a">เอเจนต์ด้านเนื้อหาใช้ได้เฉพาะตัวเลขจากโปรไฟล์แบรนด์และเอกสารที่คุณอัปโหลด ตัวเลขที่ไม่มีแหล่งที่มาจะถูกเว้นว่างไว้ให้คุณกรอก โดเมนของคู่แข่งและผู้ให้บริการจะถูกตัดออกจากเป้าหมายการเผยแพร่บนสื่อภายนอก สำนวนแปลตรงตัวจะถูกเขียนใหม่เป็นภาษาที่ใช้จริงในตลาด ข้ออ้างที่ไม่มีแหล่งที่มาจะถูกทำเครื่องหมาย และเราไม่เผยแพร่อะไรแทนคุณ คุณเป็นผู้เผยแพร่และบันทึกการดำเนินการ แล้วเราจึงตรวจสอบ</div></details>
+      <details class="faq-item"><summary><h3>คิดราคาอย่างไร?</h3></summary><div class="faq-a">หนึ่งโปรเจกต์คือหนึ่งแบรนด์ในหนึ่งตลาด Single-brand Plus ราคา US$299 ต่อโปรเจกต์ต่อเดือน Multi-brand Plus ราคา US$1,245 ต่อเดือนสำหรับ 5 โปรเจกต์แรก จากนั้นโปรเจกต์ละ US$249 รวมการสแกนตามกำหนดและรายงานแล้ว เครดิตใช้เฉพาะการสแกนเพิ่มที่คุณสั่งเอง กลุ่มสื่อและเอเจนซีใช้เงื่อนไขพาร์ตเนอร์ <a href="https://app.memecmo.ai/pricing">แพ็กเกจและเครดิต →</a></div></details>
+      <details class="faq-item"><summary><h3>ใครเป็นเจ้าของข้อมูลและข้อเสนอแนะ</h3></summary><div class="faq-a">ข้อเท็จจริง เครื่องหมายการค้า และเอกสารของแบรนด์เป็นของคุณ ส่วนแพลตฟอร์ม วิธีสร้างคำถาม และกติกาการให้คะแนนเป็นของเรา ทุกการแก้ไขของทีมคุณ เช่น การติดแท็กคู่แข่งใหม่ การปรับถ้อยคำของคำถาม หรือการบันทึกการดำเนินการ จะถูกบันทึกพร้อมเหตุผลและนำกลับมาใช้ ข้อเสนอแนะจึงกลายเป็นสินทรัพย์ของโปรเจกต์คุณ หลังการสมัครสมาชิกสิ้นสุด เราเก็บข้อมูลไว้อย่างน้อย 90 วันเพื่อให้คุณส่งออกหรือกลับมาใช้ต่อ ตัวเลขใดก็ตามที่เราเผยแพร่มาจากอย่างน้อย 5 แบรนด์และไม่ระบุตัวตน</div></details>
+      <details class="faq-item"><summary><h3>MemeCMO เหมาะกับใคร?</h3></summary><div class="faq-a">แบรนด์ที่เข้าสู่เอเชียตะวันออกเฉียงใต้ — โดยเฉพาะบริษัทจีนที่ออกสู่ตลาดโลก — แบรนด์ภูมิภาคที่ปกป้องตลาดบ้านเกิด แบรนด์สหรัฐฯ ในอุตสาหกรรมที่อยู่ภายใต้การกำกับดูแลซึ่งคำตอบต่างกันตามรัฐ และเอเจนซีกับกลุ่มสื่อที่ให้บริการแบรนด์เหล่านี้ในฐานะพาร์ตเนอร์ช่องทางจัดจำหน่าย</div></details>
       <details class="faq-item more"><summary>คำถามเพิ่มเติมเกี่ยวกับวิธีวัดผล</summary><div class="faq-list">
-      <details class="faq-item"><summary>MemeCMO วัดอะไร และวัดอย่างไร</summary><div class="faq-a">ตัวชี้วัดมาตรฐานห้าตัวต่อเอนจิน แต่ละตัวแสดงตัวตั้งและตัวหาร ได้แก่ อัตราการถูกกล่าวถึง (คำตอบที่กล่าวถึงคุณ ÷ คำตอบทั้งหมด) ส่วนแบ่งการถูกกล่าวถึง (จำนวนครั้งที่กล่าวถึงคุณ ÷ จำนวนครั้งที่กล่าวถึงแบรนด์ที่ติดตามทั้งหมด รวมกันเป็น 100%) ความโดดเด่น ความรู้สึกเมื่อถูกกล่าวถึง และการอ้างอิง (คำตอบที่อ้างโดเมนของคุณเอง) พร้อมอัตราการถูกเอ่ยชื่อแรกและรายการช่องว่างของคำถามที่มีเจตนาซื้อสูง ทั้งหมดวัดจากชุดคำถามคงที่ของแต่ละตลาด และนิยามไว้ในมาตรฐานการวัดการมองเห็นใน AI ฉบับสาธารณะ v1.1</div></details>
-      <details class="faq-item"><summary>บัญชี AI แต่ละบัญชีมีความจำและการปรับแต่งส่วนตัวต่างกัน ข้อมูลสแกนเชื่อถือได้อย่างไร</summary><div class="faq-a">สรุปหนึ่งบรรทัด: การสแกนถามในเซสชันสะอาดโดยไม่มีความจำของบัญชีใด ค่าที่วัดได้จึงเป็นค่าต่ำสุดที่ไม่เคยสูงเกินจริง การสแกนไม่ใช้บัญชีของใครทั้งสิ้น ทุกคำถามถูกส่งไปยังเอนจินผ่าน API ในเซสชันที่สะอาด: ไม่มีประวัติการสนทนา ไม่มีความจำ ไม่มีการปรับแต่งส่วนตัว temperature เป็น 0 ข้อความคำถามล็อกทุกคำ แต่ละรอบใช้คำถามชุดเดียวกันถามบน 5 เอนจินตามจังหวะคงที่ และเก็บคำตอบเต็มพร้อมแหล่งอ้างอิง (ตามที่ออกแบบไว้) ค่าที่วัดได้แทนผู้ใช้ที่ไม่มีประวัติถามคำถามนั้นเป็นครั้งแรกในภาษาท้องถิ่น ซึ่งเป็นฐานที่คำตอบแบบปรับแต่งทุกแบบต่อยอดมา (ตามที่ออกแบบไว้) การสแกนซ้ำในวันเดียวกัน: เอนจินที่ตอบจากความจำที่ฝึกมา (ChatGPT, Gemini) พลิกผล 0 ถึง 1 ใน 24 คำถาม เอนจินที่อ่านเว็บ (Claude, Perplexity, Google AI Overview) พลิก 0 ถึง 4 ใน 24 และคะแนนรวมต่างกัน 1 ถึง 5 คะแนนภายในวันเดียว โดยความต่างอยู่ที่เอนจินแบบค้นหา (วัดจริง 11 รอบซ้ำบนชุดคำถามสองชุด กรกฎาคมถึงพฤศจิกายน 2026) เรายังนำ 20 คำถามชุดเดียวกันไปถาม ChatGPT เวอร์ชันเว็บโดยไม่ล็อกอิน: 10 คำถามที่มีชื่อแบรนด์ได้ 10/10 ทั้งสองฝั่ง ส่วน 10 คำถามที่ไม่มีชื่อแบรนด์ เว็บแอปซึ่งค้นเว็บเอ่ยชื่อแบรนด์ 5 ครั้ง เทียบกับ 1 ครั้งจากการอ่านผ่าน API และไม่เคยกลับกัน ค่าจากเซสชันสะอาดจึงเป็นค่าต่ำสุด ไม่เคยสูงเกินจริง (วัดจริง 2 พฤศจิกายน 2026) เรายังรันคำถาม 20 ข้อเดิมในบัญชีของผู้ก่อตั้งเองทั้งสี่บัญชี ซึ่งล็อกอินและเปิดหน่วยความจำไว้: คำถามที่มีชื่อแบรนด์ 10 ข้อได้ 10/10 ทั้งสี่ฝั่ง ส่วนคำถามที่ไม่มีชื่อแบรนด์ 10 ข้อ Gemini, Claude และ Perplexity เอ่ยชื่อแบรนด์ฝั่งละ 4 ครั้ง อยู่ในระดับเดียวกับ 1 ถึง 4 ครั้งของ API และมีเพียง 1 ข้อที่ API เอ่ยชื่อแต่ทั้งสามบัญชีไม่เอ่ย ส่วน ChatGPT ที่ล็อกอินได้ 10/10 เพราะหน่วยความจำของบัญชีนำแบรนด์ที่ถามไปก่อนหน้าเข้ามาในทุกคำตอบถัดไป เมื่อรันบัญชีเดียวกันซ้ำโดยปิดหน่วยความจำ คำถามที่ไม่มีชื่อแบรนด์ลดลงเหลือ 3/10 กลับมาอยู่ในระดับของ API (วัดจริง 2 พฤศจิกายน 2026) เฉพาะการสแกนตามกำหนดเท่านั้นที่เข้าเส้นแนวโน้ม การสแกนด้วยมือเป็นเพียงการสุ่มตรวจ การเปลี่ยนโมเดลและการดึงข้อมูลที่ล้มเหลวถูกบันทึกรายคำตอบและทำเครื่องหมายในรายงาน (ตามที่ออกแบบไว้)</div></details>
-      <details class="faq-item"><summary>คะแนน AIGVR หรืออัตราการปรากฏเท่าใดจึงถือว่าดี</summary><div class="faq-a">สรุปหนึ่งบรรทัด: ไม่มีเกณฑ์ผ่าน ใช้มาตรวัดสามแบบ และการถูกเอ่ยชื่อในคำถามหมวดสินค้าคือสิ่งที่สำคัญจริง ไม่มีเกณฑ์ผ่านสากล รายงานให้มาตรวัดสามแบบเคียงกัน (ตามที่ออกแบบไว้) หนึ่ง เทียบกับฐาน Day-0 ของคุณเอง: เป้าหมายในสัญญาเขียนเป็นระดับการปรับปรุงจากการวัดครั้งแรก สอง เทียบกับคู่แข่งที่วัดในรอบเดียวกัน: ส่วนแบ่งการถูกกล่าวถึงใช้แบรนด์ทุกรายที่ถูกเอ่ยถึงเป็นตัวหารและรวมกันเป็น 100% จึงเห็นชัดว่า AI แนะนำใคร สาม แยกคำถามที่มีชื่อแบรนด์ออกจากคำถามที่ถามเฉพาะหมวดสินค้า: ในทุกชุดคำถามที่เราวัดมา การถูกกล่าวถึงเมื่อผู้ใช้พิมพ์ชื่อคุณมักใกล้ 100% และแทบไม่ได้พิสูจน์อะไร สนามรบจริงคือคุณถูกเอ่ยชื่อหรือไม่เมื่อผู้ใช้ถามถึงเฉพาะหมวดสินค้าโดยไม่เอ่ยชื่อแบรนด์ อัตรานี้มักอยู่ราวหนึ่งถึงสองในสิบ และนั่นคือพื้นที่เติบโต (วัดจริง) เบนช์มาร์กอุตสาหกรรมจะเผยแพร่เมื่อมีลูกค้าในหมวดเดียวกันตั้งแต่ 5 รายขึ้นไปเท่านั้น ตอนนี้เบนช์มาร์กคือคู่แข่งในตลาดของคุณ (ตามที่ออกแบบไว้) ทุกอัตราแสดงทั้งตัวตั้งและตัวหาร (ตามที่ออกแบบไว้)</div></details>
-      <details class="faq-item"><summary>ถ้าตัวเลขสูงขึ้น จะรู้ได้อย่างไรว่าเป็นผลจาก GEO ไม่ใช่จาก PR โฆษณา หรือความผันผวนของ AI เอง</summary><div class="faq-a">สรุปหนึ่งบรรทัด: บันทึก ตรวจสอบ ใช้คำถามควบคุม และทำเครื่องหมายการเปลี่ยนแปลงของเอนจินแยกไว้ ผลสุทธิจะนับก็ต่อเมื่อสูงกว่าเพดานสัญญาณรบกวน ใช้สี่วิธีซ้อนกัน (ตามที่ออกแบบไว้) หนึ่ง ทุกการเผยแพร่ถูกบันทึกเป็นกิจกรรม: URL วันที่ ช่องทาง และคำถามที่มุ่งเป้า แพลตฟอร์มดึงหน้าเว็บมาตรวจว่ายังออนไลน์ สอง หลังการสแกนตามกำหนดรอบถัดไป รายงานแสดงค่าก่อนและหลังตามคำถามที่มุ่งเป้าและตามเอนจิน ส่วนคำถามที่ไม่มีใครมุ่งเป้าทำหน้าที่เป็นกลุ่มควบคุม ซึ่งช่วยให้เห็นความผันผวนของแพลตฟอร์มเอง สาม การเปลี่ยนแปลงฝั่งเอนจิน (เปลี่ยนโมเดล เริ่มค้นเว็บ) ถูกตรวจพบโดยการตรวจตราประจำวัน ทำเครื่องหมายในรายงานว่าเป็นการเปลี่ยนวิธีวัดและถือเป็นฐานใหม่ ไม่เคยนับเป็นผลงานของกิจกรรมใด สี่ หลักฐานตรงที่สุดคือการอ้างอิง: เมื่อเอนจินอ้างอิงชิ้นงานที่คุณบันทึกไว้ การระบุที่มาไม่ต้องอนุมาน เราคำนวณวิธีนี้บนชุดคำถามของลูกค้ารายหนึ่งแล้วครั้งหนึ่ง: หลังเว็บไซต์เผยแพร่บทความที่ตั้งชื่อเหมือนคำถามหลัก 8 ข้อ อัตราการถูกกล่าวถึงใน 8 ข้อนั้นบนเอนจินที่อ่านเว็บเพิ่มขึ้นสุทธิ 37 คะแนน (หักความเคลื่อนไหวของคำถามควบคุม 12 ข้อแล้ว) และเป็น 0 บนเอนจินที่ตอบจากความจำที่ฝึกมา การทดสอบแบบ placebo โดยสุ่มคำถามควบคุม 2,000 ครั้งให้เพดานสัญญาณรบกวนของเอนจินแบบค้นหาประมาณ 17 คะแนน ซึ่งผลสุทธิต้องสูงกว่าจึงจะนับ (วัดจริง สิงหาคมถึงกันยายน 2026) บนชุดคำถามคงที่ การถูกกล่าวถึงโดยรวมของเอนจินที่ตอบจากความจำไม่ขยับเลยใน 12 สัปดาห์ สิ่งที่ขยับคือเอนจินแบบค้นหา (วัดจริง) ส่วน PR และโฆษณา: เอนจิน AI ไม่เห็นหน้าจอหรือตำแหน่งโฆษณา เห็นแต่หน้าเว็บ จึงเข้าสู่คำตอบได้ผ่านหน้าข่าวเท่านั้น และการบันทึกตามช่องทางทำให้แยกจากกันได้ (ตามที่ออกแบบไว้) ตัวเลขสุทธิกลุ่มทดลองลบกลุ่มควบคุมปัจจุบันคำนวณด้วยมือ การใส่ในรายงานอัตโนมัติอยู่ในแผนงาน (แผนงาน)</div></details>
-      <details class="faq-item"><summary>แพลตฟอร์ม AI เริ่มขายโฆษณาแล้ว ยังจำเป็นต้องทำ GEO อีกไหม</summary><div class="faq-a">สรุปหนึ่งบรรทัด: ตำแหน่งที่จ่ายเงินซื้อพื้นที่ข้างคำตอบ ส่วน GEO ทำงานกับตัวคำตอบเอง ค่าที่เราวัดมีเฉพาะการมองเห็นแบบออร์แกนิก จำเป็น และยิ่งจำเป็นขึ้นเมื่อมีตำแหน่งโฆษณา สถานะปัจจุบัน: ChatGPT ทดสอบตำแหน่งโฆษณาแบบผู้สนับสนุนใต้คำตอบสำหรับผู้ใช้ Free และ Go ในสหรัฐฯ ตั้งแต่กุมภาพันธ์ 2026 และ OpenAI ระบุว่าไม่มีผลต่อคำตอบ โฆษณาใน Google AI Overviews เปิดแล้วใน 12 ประเทศภาษาอังกฤษ (รวมอินโดนีเซีย มาเลเซีย ฟิลิปปินส์ สิงคโปร์ ไม่รวมเวียดนามและไทย) ผู้ลงโฆษณาไม่สามารถเลือกไม่เข้าร่วม และกำหนดเป้าหมายไม่ได้ Perplexity ถอนตัวจากโฆษณาในกุมภาพันธ์ 2026 Claude ให้คำมั่นว่าจะไม่มีโฆษณา แอป Gemini ยังไม่มีโฆษณา (เอกสารผู้ให้บริการ ณ พฤศจิกายน 2026) ตำแหน่งที่จ่ายเงินคือเนื้อหาที่ติดป้ายว่าได้รับการสนับสนุน คิดเงินตามการแสดงผล หยุดงบก็หายไป และไม่เปลี่ยนว่า AI แนะนำหรืออ้างอิงใครในเนื้อคำตอบ (เอกสารผู้ให้บริการและโดยการออกแบบ) GEO ทำงานกับเนื้อคำตอบนั้นเอง: ถูกเอ่ยชื่อ ถูกพูดถึงอย่างถูกต้อง ถูกอ้างอิง สะสมข้ามหลายเอนจินและไม่ขึ้นกับงบ ความสัมพันธ์นี้เหมือน SEO กับ SEM ในการค้นหา ตำแหน่งโฆษณาถูกขายข้างคำตอบแบบออร์แกนิก ด้านการวัด การสแกนของเราอ่านคำตอบผ่านอินเทอร์เฟซโปรแกรมซึ่งไม่มีหน่วยโฆษณาสำหรับผู้บริโภค ค่าที่วัดได้จึงเป็นการมองเห็นแบบออร์แกนิกโดยโครงสร้าง (โดยการออกแบบ) หากแพลตฟอร์มใดเปิดให้วัดตำแหน่งที่จ่ายเงิน เราจะรายงานเป็นคอลัมน์แยกและไม่ผสมกับค่าออร์แกนิก (แผนงาน) ปัจจุบันรายงานมีเฉพาะการมองเห็นแบบออร์แกนิก และระบุไว้ชัดเจน</div></details>
-      <details class="faq-item"><summary>มาตรฐานการวัดผลคืออะไร</summary><div class="faq-a">เอกสารสาธารณะ (v1.1 กันยายน 2026) ที่นิยามตัวชี้วัดทุกตัว วิธีเก็บตัวอย่าง ป้ายระดับความเชื่อมั่น ความครอบคลุมของการอ้างอิง (4/5 เอนจิน) การเทียบกับหน้าเว็บสาธารณะของลูกค้าเอง การตรวจสอบการดำเนินการที่บันทึกไว้ และกฎการเผยแพร่รายการแหล่งที่มา ตัวเลขทุกตัวบนแพลตฟอร์มสืบย้อนกลับไปยังเอกสารนี้ได้ <a href="https://app.memecmo.ai/standard/MemeCMO_AI_Visibility_Measurement_Standard_v1.1.pdf">อ่านมาตรฐาน →</a></div></details>
-      <details class="faq-item"><summary>ครอบคลุมเอนจิน AI และตลาดใดบ้าง?</summary><div class="faq-a">ChatGPT, Gemini, Perplexity, Claude และหน้าผลลัพธ์ Google AI Overview จริงตามตำแหน่งพื้นที่ ตลาด: เวียดนาม ไทย อินโดนีเซีย มาเลเซีย สิงคโปร์ และฟิลิปปินส์ในภาษาท้องถิ่น และสหรัฐฯ รายรัฐ (ระดับ 1: แคลิฟอร์เนีย เท็กซัส ฟลอริดา นิวยอร์ก) พร้อมกรอบกฎระเบียบรัฐสำหรับอุตสาหกรรมที่อยู่ภายใต้การกำกับดูแล</div></details>
-      <details class="faq-item"><summary>MemeCMO ต่างจาก Semrush, Profound หรือเครื่องมือ GEO อื่นอย่างไร?</summary><div class="faq-a">เครื่องมือ GEO ส่วนใหญ่หยุดอยู่ที่แดชบอร์ด MemeCMO ไปไกลกว่านั้นอีกสามขั้น เอเจนต์สิบตัวของ MemeCMO ผลิตงานส่งมอบ — คำตอบมาตรฐาน, JSON-LD, เนื้อหาปิดช่องว่าง, การเผยแพร่บนสื่อภายนอก, ร่างสารานุกรม — จากข้อเท็จจริงที่เปิดเผยต่อสาธารณะของคุณเท่านั้น การวิเคราะห์ไปไกลกว่าคะแนน: จัดกลุ่มเอนจินตามว่าอ่านเว็บหรือไม่ ดึงหน้าที่ถูกอ้างอิงมาวิเคราะห์ลักษณะ ตรวจคำตอบของ AI เทียบกับเว็บไซต์ของคุณเอง และวัดทุกการดำเนินการเทียบกับคำถามที่คุณไม่ได้แตะ และทุกตัวเลขเป็นไปตามมาตรฐานการวัดที่เปิดเผยต่อสาธารณะ ทั้งในภาษาต่างๆ ของเอเชียตะวันออกเฉียงใต้ และในสหรัฐฯ แบบรายรัฐ <a href="/compare/">ตารางเปรียบเทียบฉบับเต็มพร้อมแหล่งอ้างอิง →</a></div></details>
+      <details class="faq-item"><summary><h3>MemeCMO วัดอะไร และวัดอย่างไร</h3></summary><div class="faq-a">ตัวชี้วัดมาตรฐานห้าตัวต่อเอนจิน แต่ละตัวแสดงตัวตั้งและตัวหาร ได้แก่ อัตราการถูกกล่าวถึง (คำตอบที่กล่าวถึงคุณ ÷ คำตอบทั้งหมด) ส่วนแบ่งการถูกกล่าวถึง (จำนวนครั้งที่กล่าวถึงคุณ ÷ จำนวนครั้งที่กล่าวถึงแบรนด์ที่ติดตามทั้งหมด รวมกันเป็น 100%) ความโดดเด่น ความรู้สึกเมื่อถูกกล่าวถึง และการอ้างอิง (คำตอบที่อ้างโดเมนของคุณเอง) พร้อมอัตราการถูกเอ่ยชื่อแรกและรายการช่องว่างของคำถามที่มีเจตนาซื้อสูง ทั้งหมดวัดจากชุดคำถามคงที่ของแต่ละตลาด และนิยามไว้ในมาตรฐานการวัดการมองเห็นใน AI ฉบับสาธารณะ v1.1</div></details>
+      <details class="faq-item"><summary><h3>บัญชี AI แต่ละบัญชีมีความจำและการปรับแต่งส่วนตัวต่างกัน ข้อมูลสแกนเชื่อถือได้อย่างไร</h3></summary><div class="faq-a">สรุปหนึ่งบรรทัด: การสแกนถามในเซสชันสะอาดโดยไม่มีความจำของบัญชีใด ค่าที่วัดได้จึงเป็นค่าต่ำสุดที่ไม่เคยสูงเกินจริง การสแกนไม่ใช้บัญชีของใครทั้งสิ้น ทุกคำถามถูกส่งไปยังเอนจินผ่าน API ในเซสชันที่สะอาด: ไม่มีประวัติการสนทนา ไม่มีความจำ ไม่มีการปรับแต่งส่วนตัว temperature เป็น 0 ข้อความคำถามล็อกทุกคำ แต่ละรอบใช้คำถามชุดเดียวกันถามบน 5 เอนจินตามจังหวะคงที่ และเก็บคำตอบเต็มพร้อมแหล่งอ้างอิง (ตามที่ออกแบบไว้) ค่าที่วัดได้แทนผู้ใช้ที่ไม่มีประวัติถามคำถามนั้นเป็นครั้งแรกในภาษาท้องถิ่น ซึ่งเป็นฐานที่คำตอบแบบปรับแต่งทุกแบบต่อยอดมา (ตามที่ออกแบบไว้) การสแกนซ้ำในวันเดียวกัน: เอนจินที่ตอบจากความจำที่ฝึกมา (ChatGPT, Gemini) พลิกผล 0 ถึง 1 ใน 24 คำถาม เอนจินที่อ่านเว็บ (Claude, Perplexity, Google AI Overview) พลิก 0 ถึง 4 ใน 24 และคะแนนรวมต่างกัน 1 ถึง 5 คะแนนภายในวันเดียว โดยความต่างอยู่ที่เอนจินแบบค้นหา (วัดจริง 11 รอบซ้ำบนชุดคำถามสองชุด กรกฎาคมถึงพฤศจิกายน 2026) เรายังนำ 20 คำถามชุดเดียวกันไปถาม ChatGPT เวอร์ชันเว็บโดยไม่ล็อกอิน: 10 คำถามที่มีชื่อแบรนด์ได้ 10/10 ทั้งสองฝั่ง ส่วน 10 คำถามที่ไม่มีชื่อแบรนด์ เว็บแอปซึ่งค้นเว็บเอ่ยชื่อแบรนด์ 5 ครั้ง เทียบกับ 1 ครั้งจากการอ่านผ่าน API และไม่เคยกลับกัน ค่าจากเซสชันสะอาดจึงเป็นค่าต่ำสุด ไม่เคยสูงเกินจริง (วัดจริง 2 พฤศจิกายน 2026) เรายังรันคำถาม 20 ข้อเดิมในบัญชีของผู้ก่อตั้งเองทั้งสี่บัญชี ซึ่งล็อกอินและเปิดหน่วยความจำไว้: คำถามที่มีชื่อแบรนด์ 10 ข้อได้ 10/10 ทั้งสี่ฝั่ง ส่วนคำถามที่ไม่มีชื่อแบรนด์ 10 ข้อ Gemini, Claude และ Perplexity เอ่ยชื่อแบรนด์ฝั่งละ 4 ครั้ง อยู่ในระดับเดียวกับ 1 ถึง 4 ครั้งของ API และมีเพียง 1 ข้อที่ API เอ่ยชื่อแต่ทั้งสามบัญชีไม่เอ่ย ส่วน ChatGPT ที่ล็อกอินได้ 10/10 เพราะหน่วยความจำของบัญชีนำแบรนด์ที่ถามไปก่อนหน้าเข้ามาในทุกคำตอบถัดไป เมื่อรันบัญชีเดียวกันซ้ำโดยปิดหน่วยความจำ คำถามที่ไม่มีชื่อแบรนด์ลดลงเหลือ 3/10 กลับมาอยู่ในระดับของ API (วัดจริง 2 พฤศจิกายน 2026) เฉพาะการสแกนตามกำหนดเท่านั้นที่เข้าเส้นแนวโน้ม การสแกนด้วยมือเป็นเพียงการสุ่มตรวจ การเปลี่ยนโมเดลและการดึงข้อมูลที่ล้มเหลวถูกบันทึกรายคำตอบและทำเครื่องหมายในรายงาน (ตามที่ออกแบบไว้)</div></details>
+      <details class="faq-item"><summary><h3>คะแนน AIGVR หรืออัตราการปรากฏเท่าใดจึงถือว่าดี</h3></summary><div class="faq-a">สรุปหนึ่งบรรทัด: ไม่มีเกณฑ์ผ่าน ใช้มาตรวัดสามแบบ และการถูกเอ่ยชื่อในคำถามหมวดสินค้าคือสิ่งที่สำคัญจริง ไม่มีเกณฑ์ผ่านสากล รายงานให้มาตรวัดสามแบบเคียงกัน (ตามที่ออกแบบไว้) หนึ่ง เทียบกับฐาน Day-0 ของคุณเอง: เป้าหมายในสัญญาเขียนเป็นระดับการปรับปรุงจากการวัดครั้งแรก สอง เทียบกับคู่แข่งที่วัดในรอบเดียวกัน: ส่วนแบ่งการถูกกล่าวถึงใช้แบรนด์ทุกรายที่ถูกเอ่ยถึงเป็นตัวหารและรวมกันเป็น 100% จึงเห็นชัดว่า AI แนะนำใคร สาม แยกคำถามที่มีชื่อแบรนด์ออกจากคำถามที่ถามเฉพาะหมวดสินค้า: ในทุกชุดคำถามที่เราวัดมา การถูกกล่าวถึงเมื่อผู้ใช้พิมพ์ชื่อคุณมักใกล้ 100% และแทบไม่ได้พิสูจน์อะไร สนามรบจริงคือคุณถูกเอ่ยชื่อหรือไม่เมื่อผู้ใช้ถามถึงเฉพาะหมวดสินค้าโดยไม่เอ่ยชื่อแบรนด์ อัตรานี้มักอยู่ราวหนึ่งถึงสองในสิบ และนั่นคือพื้นที่เติบโต (วัดจริง) เบนช์มาร์กอุตสาหกรรมจะเผยแพร่เมื่อมีลูกค้าในหมวดเดียวกันตั้งแต่ 5 รายขึ้นไปเท่านั้น ตอนนี้เบนช์มาร์กคือคู่แข่งในตลาดของคุณ (ตามที่ออกแบบไว้) ทุกอัตราแสดงทั้งตัวตั้งและตัวหาร (ตามที่ออกแบบไว้)</div></details>
+      <details class="faq-item"><summary><h3>ถ้าตัวเลขสูงขึ้น จะรู้ได้อย่างไรว่าเป็นผลจาก GEO ไม่ใช่จาก PR โฆษณา หรือความผันผวนของ AI เอง</h3></summary><div class="faq-a">สรุปหนึ่งบรรทัด: บันทึก ตรวจสอบ ใช้คำถามควบคุม และทำเครื่องหมายการเปลี่ยนแปลงของเอนจินแยกไว้ ผลสุทธิจะนับก็ต่อเมื่อสูงกว่าเพดานสัญญาณรบกวน ใช้สี่วิธีซ้อนกัน (ตามที่ออกแบบไว้) หนึ่ง ทุกการเผยแพร่ถูกบันทึกเป็นกิจกรรม: URL วันที่ ช่องทาง และคำถามที่มุ่งเป้า แพลตฟอร์มดึงหน้าเว็บมาตรวจว่ายังออนไลน์ สอง หลังการสแกนตามกำหนดรอบถัดไป รายงานแสดงค่าก่อนและหลังตามคำถามที่มุ่งเป้าและตามเอนจิน ส่วนคำถามที่ไม่มีใครมุ่งเป้าทำหน้าที่เป็นกลุ่มควบคุม ซึ่งช่วยให้เห็นความผันผวนของแพลตฟอร์มเอง สาม การเปลี่ยนแปลงฝั่งเอนจิน (เปลี่ยนโมเดล เริ่มค้นเว็บ) ถูกตรวจพบโดยการตรวจตราประจำวัน ทำเครื่องหมายในรายงานว่าเป็นการเปลี่ยนวิธีวัดและถือเป็นฐานใหม่ ไม่เคยนับเป็นผลงานของกิจกรรมใด สี่ หลักฐานตรงที่สุดคือการอ้างอิง: เมื่อเอนจินอ้างอิงชิ้นงานที่คุณบันทึกไว้ การระบุที่มาไม่ต้องอนุมาน เราคำนวณวิธีนี้บนชุดคำถามของลูกค้ารายหนึ่งแล้วครั้งหนึ่ง: หลังเว็บไซต์เผยแพร่บทความที่ตั้งชื่อเหมือนคำถามหลัก 8 ข้อ อัตราการถูกกล่าวถึงใน 8 ข้อนั้นบนเอนจินที่อ่านเว็บเพิ่มขึ้นสุทธิ 37 คะแนน (หักความเคลื่อนไหวของคำถามควบคุม 12 ข้อแล้ว) และเป็น 0 บนเอนจินที่ตอบจากความจำที่ฝึกมา การทดสอบแบบ placebo โดยสุ่มคำถามควบคุม 2,000 ครั้งให้เพดานสัญญาณรบกวนของเอนจินแบบค้นหาประมาณ 17 คะแนน ซึ่งผลสุทธิต้องสูงกว่าจึงจะนับ (วัดจริง สิงหาคมถึงกันยายน 2026) บนชุดคำถามคงที่ การถูกกล่าวถึงโดยรวมของเอนจินที่ตอบจากความจำไม่ขยับเลยใน 12 สัปดาห์ สิ่งที่ขยับคือเอนจินแบบค้นหา (วัดจริง) ส่วน PR และโฆษณา: เอนจิน AI ไม่เห็นหน้าจอหรือตำแหน่งโฆษณา เห็นแต่หน้าเว็บ จึงเข้าสู่คำตอบได้ผ่านหน้าข่าวเท่านั้น และการบันทึกตามช่องทางทำให้แยกจากกันได้ (ตามที่ออกแบบไว้) ตัวเลขสุทธิกลุ่มทดลองลบกลุ่มควบคุมปัจจุบันคำนวณด้วยมือ การใส่ในรายงานอัตโนมัติอยู่ในแผนงาน (แผนงาน)</div></details>
+      <details class="faq-item"><summary><h3>แพลตฟอร์ม AI เริ่มขายโฆษณาแล้ว ยังจำเป็นต้องทำ GEO อีกไหม</h3></summary><div class="faq-a">สรุปหนึ่งบรรทัด: ตำแหน่งที่จ่ายเงินซื้อพื้นที่ข้างคำตอบ ส่วน GEO ทำงานกับตัวคำตอบเอง ค่าที่เราวัดมีเฉพาะการมองเห็นแบบออร์แกนิก จำเป็น และยิ่งจำเป็นขึ้นเมื่อมีตำแหน่งโฆษณา สถานะปัจจุบัน: ChatGPT ทดสอบตำแหน่งโฆษณาแบบผู้สนับสนุนใต้คำตอบสำหรับผู้ใช้ Free และ Go ในสหรัฐฯ ตั้งแต่กุมภาพันธ์ 2026 และ OpenAI ระบุว่าไม่มีผลต่อคำตอบ โฆษณาใน Google AI Overviews เปิดแล้วใน 12 ประเทศภาษาอังกฤษ (รวมอินโดนีเซีย มาเลเซีย ฟิลิปปินส์ สิงคโปร์ ไม่รวมเวียดนามและไทย) ผู้ลงโฆษณาไม่สามารถเลือกไม่เข้าร่วม และกำหนดเป้าหมายไม่ได้ Perplexity ถอนตัวจากโฆษณาในกุมภาพันธ์ 2026 Claude ให้คำมั่นว่าจะไม่มีโฆษณา แอป Gemini ยังไม่มีโฆษณา (เอกสารผู้ให้บริการ ณ พฤศจิกายน 2026) ตำแหน่งที่จ่ายเงินคือเนื้อหาที่ติดป้ายว่าได้รับการสนับสนุน คิดเงินตามการแสดงผล หยุดงบก็หายไป และไม่เปลี่ยนว่า AI แนะนำหรืออ้างอิงใครในเนื้อคำตอบ (เอกสารผู้ให้บริการและโดยการออกแบบ) GEO ทำงานกับเนื้อคำตอบนั้นเอง: ถูกเอ่ยชื่อ ถูกพูดถึงอย่างถูกต้อง ถูกอ้างอิง สะสมข้ามหลายเอนจินและไม่ขึ้นกับงบ ความสัมพันธ์นี้เหมือน SEO กับ SEM ในการค้นหา ตำแหน่งโฆษณาถูกขายข้างคำตอบแบบออร์แกนิก ด้านการวัด การสแกนของเราอ่านคำตอบผ่านอินเทอร์เฟซโปรแกรมซึ่งไม่มีหน่วยโฆษณาสำหรับผู้บริโภค ค่าที่วัดได้จึงเป็นการมองเห็นแบบออร์แกนิกโดยโครงสร้าง (โดยการออกแบบ) หากแพลตฟอร์มใดเปิดให้วัดตำแหน่งที่จ่ายเงิน เราจะรายงานเป็นคอลัมน์แยกและไม่ผสมกับค่าออร์แกนิก (แผนงาน) ปัจจุบันรายงานมีเฉพาะการมองเห็นแบบออร์แกนิก และระบุไว้ชัดเจน</div></details>
+      <details class="faq-item"><summary><h3>มาตรฐานการวัดผลคืออะไร</h3></summary><div class="faq-a">เอกสารสาธารณะ (v1.1 กันยายน 2026) ที่นิยามตัวชี้วัดทุกตัว วิธีเก็บตัวอย่าง ป้ายระดับความเชื่อมั่น ความครอบคลุมของการอ้างอิง (4/5 เอนจิน) การเทียบกับหน้าเว็บสาธารณะของลูกค้าเอง การตรวจสอบการดำเนินการที่บันทึกไว้ และกฎการเผยแพร่รายการแหล่งที่มา ตัวเลขทุกตัวบนแพลตฟอร์มสืบย้อนกลับไปยังเอกสารนี้ได้ <a href="https://app.memecmo.ai/standard/MemeCMO_AI_Visibility_Measurement_Standard_v1.1.pdf">อ่านมาตรฐาน →</a></div></details>
+      <details class="faq-item"><summary><h3>ครอบคลุมเอนจิน AI และตลาดใดบ้าง?</h3></summary><div class="faq-a">ChatGPT, Gemini, Perplexity, Claude และหน้าผลลัพธ์ Google AI Overview จริงตามตำแหน่งพื้นที่ ตลาด: เวียดนาม ไทย อินโดนีเซีย มาเลเซีย สิงคโปร์ และฟิลิปปินส์ในภาษาท้องถิ่น และสหรัฐฯ รายรัฐ (ระดับ 1: แคลิฟอร์เนีย เท็กซัส ฟลอริดา นิวยอร์ก) พร้อมกรอบกฎระเบียบรัฐสำหรับอุตสาหกรรมที่อยู่ภายใต้การกำกับดูแล</div></details>
+      <details class="faq-item"><summary><h3>MemeCMO ต่างจาก Semrush, Profound หรือเครื่องมือ GEO อื่นอย่างไร?</h3></summary><div class="faq-a">เครื่องมือ GEO ส่วนใหญ่หยุดอยู่ที่แดชบอร์ด MemeCMO ไปไกลกว่านั้นอีกสามขั้น เอเจนต์สิบตัวของ MemeCMO ผลิตงานส่งมอบ — คำตอบมาตรฐาน, JSON-LD, เนื้อหาปิดช่องว่าง, การเผยแพร่บนสื่อภายนอก, ร่างสารานุกรม — จากข้อเท็จจริงที่เปิดเผยต่อสาธารณะของคุณเท่านั้น การวิเคราะห์ไปไกลกว่าคะแนน: จัดกลุ่มเอนจินตามว่าอ่านเว็บหรือไม่ ดึงหน้าที่ถูกอ้างอิงมาวิเคราะห์ลักษณะ ตรวจคำตอบของ AI เทียบกับเว็บไซต์ของคุณเอง และวัดทุกการดำเนินการเทียบกับคำถามที่คุณไม่ได้แตะ และทุกตัวเลขเป็นไปตามมาตรฐานการวัดที่เปิดเผยต่อสาธารณะ ทั้งในภาษาต่างๆ ของเอเชียตะวันออกเฉียงใต้ และในสหรัฐฯ แบบรายรัฐ <a href="/compare/">ตารางเปรียบเทียบฉบับเต็มพร้อมแหล่งอ้างอิง →</a></div></details>
       </div></details>
     </div>
   </div>
@@ -953,7 +1103,7 @@ footer{margin-top:0}
   <div class="wrap foot">
     <span>© 2027 MemeCMO.ai</span>
     <span><a href="/th/about/">เกี่ยวกับเรา</a> · <a href="/th/articles/">บทความ</a> · <a href="https://app.memecmo.ai/pricing?lang=th">ราคา</a> · <a href="https://app.memecmo.ai/mcp?lang=th">MCP</a> · <a href="https://app.memecmo.ai/api-reference?lang=th">API</a> · <a href="https://app.memecmo.ai/guide">คู่มือ</a> · <a href="https://app.memecmo.ai/demo">Demo</a> · <a href="/compare/">Compare</a> · <a href="/geo-vietnam/">GEO in Vietnam</a> · <a href="https://us.memecmo.ai/">สายผลิตภัณฑ์สหรัฐฯ</a> · <a href="#contact">ติดต่อ</a> · <a href="https://app.memecmo.ai/privacy">Privacy</a> · <a href="https://app.memecmo.ai/terms">Terms</a> · <a href="/llms.txt">llms.txt</a> · <a href="#hero">กลับสู่ด้านบน ↑</a></span>
-    <span class="legal">MemeCMO Tech Limited · Hong Kong CR No. 80218619<br>ภาพที่มีบุคคลในหน้านี้สร้างด้วย AI ส่วนหน้าจอผลิตภัณฑ์เป็นภาพจริง</span>
+    <span class="legal">MemeCMO Tech Limited · Hong Kong CR No. 80218619<br><time datetime="2027-01-01">อัปเดตเมื่อ 1 มกราคม 2027</time><br>ภาพที่มีบุคคลในหน้านี้สร้างด้วย AI ส่วนหน้าจอผลิตภัณฑ์เป็นภาพจริง</span>
   </div>
 </footer>
 

@@ -43,31 +43,32 @@
   "@context": "https://schema.org",
   "@type": "Organization",
   "@id": "https://memecmo.ai/#org",
-  "name": "MemeCMO.ai",
+  "name": "MemeCMO",
+  "legalName": "MemeCMO Tech Limited",
   "alternateName": [
-    "MemeCMO",
+    "MemeCMO.ai",
     "Meme CMO"
   ],
   "url": "https://memecmo.ai/",
   "logo": "https://memecmo.ai/og.png",
   "description": "MemeCMO đo cách ChatGPT, Gemini, Perplexity, Claude và Google AI Overview trả lời người mua và những trang chúng đọc, xây kho dữ liệu thương hiệu đáng tin từ thông tin bạn đã công bố, rồi kiểm tra câu trả lời có thay đổi hay không.",
   "areaServed": [
-    "HK",
     "VN",
     "TH",
     "ID",
     "MY",
-    "PH",
     "SG",
-    "CN",
+    "PH",
     "US"
   ],
   "knowsLanguage": [
     "en",
     "zh",
+    "zh-Hant",
     "vi",
-    "fil",
+    "id",
     "th",
+    "fil",
     "ms"
   ],
   "address": {
@@ -83,9 +84,11 @@
       "availableLanguage": [
         "en",
         "zh",
+        "zh-Hant",
         "vi",
-        "fil",
+        "id",
         "th",
+        "fil",
         "ms"
       ]
     }
@@ -98,7 +101,8 @@
   "@type": "WebSite",
   "@id": "https://memecmo.ai/#website",
   "url": "https://memecmo.ai/",
-  "name": "MemeCMO.ai",
+  "name": "MemeCMO",
+  "alternateName": "MemeCMO.ai",
   "publisher": {
     "@id": "https://memecmo.ai/#org"
   },
@@ -123,6 +127,7 @@
   "name": "MemeCMO: biết AI nói gì về thương hiệu của bạn và sửa cho đúng",
   "description": "MemeCMO đo cách ChatGPT, Gemini, Perplexity, Claude và Google AI Overview trả lời người mua và những trang chúng đọc, xây kho dữ liệu thương hiệu đáng tin từ thông tin bạn đã công bố, rồi kiểm tra câu trả lời có thay đổi hay không.",
   "inLanguage": "vi",
+  "dateModified": "2027-01-01",
   "isPartOf": {
     "@id": "https://memecmo.ai/#website"
   },
@@ -145,18 +150,40 @@
     "TH",
     "ID",
     "MY",
-    "PH",
-    "HK",
     "SG",
-    "CN",
+    "PH",
     "US"
   ],
   "description": "MemeCMO làm hai việc: đo mức độ hiện diện trên AI và xây kho dữ liệu thương hiệu đáng tin. Nền tảng hỏi ChatGPT, Gemini, Perplexity, Claude và Google AI Overview bằng ngôn ngữ của người mua, ghi lại thương hiệu nào được nhắc, nội dung có chính xác không và những trang nào được trích dẫn. Từ thông tin thương hiệu đã công bố, nền tảng chuẩn bị câu trả lời chuẩn, nội dung chỉnh sửa website, dữ liệu có cấu trúc và bài viết, rồi so sánh các câu hỏi đã được xử lý với các câu chưa động đến.",
-  "offers": {
-    "@type": "Offer",
-    "name": "Gói nền tảng và gói credit",
-    "description": "Plus Một thương hiệu: US$299 mỗi tháng cho một thương hiệu tại một thị trường. Plus Đa thương hiệu: US$1.245 mỗi tháng cho 5 dự án đầu, từ dự án thứ 6 là US$249 mỗi dự án. Đã gồm quét định kỳ và báo cáo; credit chỉ dùng cho lần quét thêm do bạn tự chạy. Tập đoàn truyền thông và agency có chính sách đối tác riêng."
-  }
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "Single-brand Plus",
+      "url": "https://app.memecmo.ai/pricing",
+      "price": "299.00",
+      "priceCurrency": "USD",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "299.00",
+        "priceCurrency": "USD",
+        "unitText": "MONTH"
+      },
+      "description": "Plus Một thương hiệu: US$299 mỗi tháng cho một thương hiệu tại một thị trường. Plus Đa thương hiệu: US$1.245 mỗi tháng cho 5 dự án đầu, từ dự án thứ 6 là US$249 mỗi dự án. Đã gồm quét định kỳ và báo cáo; credit chỉ dùng cho lần quét thêm do bạn tự chạy. Tập đoàn truyền thông và agency có chính sách đối tác riêng."
+    },
+    {
+      "@type": "Offer",
+      "name": "Multi-brand Plus",
+      "url": "https://app.memecmo.ai/pricing",
+      "price": "1245.00",
+      "priceCurrency": "USD",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "1245.00",
+        "priceCurrency": "USD",
+        "unitText": "MONTH"
+      }
+    }
+  ]
 }
 </script>
 <script type="application/ld+json">
@@ -619,11 +646,22 @@ html[lang^="zh"] .h3-hero h1{letter-spacing:0;line-height:1.26}
 .h3-hero h1{text-wrap:balance}
 html[lang="vi"] .h3-hero h1{font-size:clamp(30px,4.2vw,52px)}
 /* facts */
-.h3-facts{background:var(--surface);border-top:1px solid var(--edge);border-bottom:1px solid var(--edge)}
+.h3-white,.h3-pain{background:var(--surface);border-top:1px solid var(--edge);border-bottom:1px solid var(--edge)}
+.h3-def{font-size:20px;font-weight:600;line-height:1.55;margin-top:var(--s-5);max-width:30em;text-wrap:pretty}
+html[lang^="zh"] :is(.h3-t,.pain-g h3,.draft .dq){word-break:keep-all;overflow-wrap:anywhere}
+/* what clients say */
+.pain-g{display:grid;grid-template-columns:repeat(3,1fr);gap:0 56px;margin-top:48px}
+.pain-g>div{padding:28px 0 32px;border-top:2px solid var(--ink)}
+.pain-g h3{font-size:20px;font-weight:700;line-height:1.5;text-wrap:pretty}
+.pain-g p{font-size:16px;line-height:1.7;color:var(--dim);margin-top:12px}
+.h3-facts{background:#1F1719;color:#fff}
+.h3-facts .fact p,.h3-facts .fact-src{color:#E9DCD5}
+.fact-src{font-size:14px;line-height:1.6;max-width:46em;margin-bottom:var(--s-5)}
+.h3-facts .h3-link{color:#F0A9B5}.h3-facts .h3-link:hover{color:#fff}
 .h3-facts .h3-t{max-width:17em}
 .fact-row{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin:56px 0 40px}
 .fact b{display:block;font-size:clamp(64px,10vw,124px);font-weight:700;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
-.fact:first-child b{color:#9E3F50}
+.fact:last-child b{color:#F0A9B5}
 .fact p{font-size:18px;line-height:1.6;margin-top:var(--s-4);max-width:24em}
 .fact small{display:block;font-size:13px;color:var(--dim);margin-top:var(--s-2)}
 /* moments */
@@ -653,6 +691,40 @@ html[lang="vi"] .h3-hero h1{font-size:clamp(30px,4.2vw,52px)}
 .how-pane .mac-screen,.how-step .mac-screen{aspect-ratio:4/3;position:relative}
 .how-pane .mac-screen img{position:absolute;inset:0;opacity:0;transition:opacity var(--dur-slow) var(--ease-signature)}
 .how-pane .mac-screen img.on{opacity:1}
+.how-step .get{font-size:15px;color:var(--ink);margin-top:14px;padding-left:14px;border-left:3px solid var(--brand)}
+.how-step .get b{display:block;font-size:13px;color:#9E3F50}
+/* gap article */
+.gap{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.draft{background:var(--surface);border:2px solid var(--ink);border-radius:8px;box-shadow:8px 8px 0 var(--ink)}
+.draft .win-bar b{font-size:12px}
+.draft-b{padding:28px 30px 30px}
+.draft .dq{font-size:22px;font-weight:700;line-height:1.45;color:var(--ink);margin-bottom:14px;text-wrap:balance}
+.draft p{font-size:16px;line-height:1.75}
+.draft table{width:100%;border-collapse:collapse;margin-top:20px;font-size:15px;line-height:1.5}
+.draft th,.draft td{text-align:left;padding:12px 0;border-top:1px solid var(--edge);vertical-align:top}
+.draft th{width:34%;font-weight:600;padding-right:14px}
+.draft .blank{color:#9E3F50;font-weight:600}
+/* media reading report */
+.med{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+.tests{margin-top:var(--s-8)}
+.tests>div{display:grid;grid-template-columns:8em 1fr;gap:16px;padding:14px 0;border-top:1px solid var(--edge)}
+.tests dt{font-weight:700;font-size:16px}.tests dd{font-size:16px;line-height:1.55;color:var(--dim)}
+.board figcaption{font-size:17px;font-weight:700;line-height:1.5;padding-bottom:14px;border-bottom:2px solid var(--ink)}
+.board ol{list-style:none}
+.board li{display:grid;grid-template-columns:1fr auto;gap:8px 16px;align-items:baseline;padding:16px 0 14px;font-size:17px}
+.board li b{font-size:22px;font-variant-numeric:tabular-nums}
+.board li i{grid-column:1/3;height:10px;background:var(--brand);border-radius:2px}
+.board .h3-note{margin:12px 0 18px;line-height:1.6}
+.med-own{font-size:17px;font-weight:600;line-height:1.65;margin-top:48px;padding-top:24px;border-top:2px solid var(--ink)}
+/* why, care */
+.why-g{display:grid;grid-template-columns:1fr 1fr;gap:44px 72px;margin-top:48px}
+.why-g h3{font-size:24px;font-weight:700;line-height:1.4}
+.why-g p{font-size:17px;line-height:1.7;color:var(--dim);margin-top:8px}
+.care{display:grid;grid-template-columns:.95fr 1.05fr;gap:72px;align-items:center}
+.care-ph img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:28% 50%;border-radius:8px}
+.care-l{margin-top:var(--s-6)}
+.care-l>div{display:grid;grid-template-columns:9em 1fr;gap:20px;padding:18px 0;border-top:1px solid var(--edge)}
+.care-l dt{font-size:16px;font-weight:700;line-height:1.55}.care-l dd{font-size:16px;line-height:1.65;color:var(--dim)}
 /* corpus */
 .corp{display:grid;grid-template-columns:1.1fr .9fr;gap:72px;align-items:center}
 .corp-ph{position:relative;padding:0 0 88px}
@@ -662,7 +734,7 @@ html[lang="vi"] .h3-hero h1{font-size:clamp(30px,4.2vw,52px)}
 .corp dt{font-size:18px;font-weight:700}
 .corp dd{font-size:16px;line-height:1.65;color:var(--dim);margin:2px 0 var(--s-5)}
 .corp .no{font-size:15px;font-weight:600;padding-top:var(--s-5);border-top:2px solid var(--ink)}
-.corp .h3-t{font-size:clamp(28px,3.2vw,38px)}
+:is(.corp,.gap,.med,.care) .h3-t{font-size:clamp(26px,3vw,36px)}
 /* engines */
 .h3-engs{background:var(--surface);border-top:1px solid var(--edge);border-bottom:1px solid var(--edge)}
 .eng-t{margin-top:var(--s-10);border-top:2px solid var(--ink)}
@@ -695,6 +767,7 @@ html[lang="vi"] .h3-hero h1{font-size:clamp(30px,4.2vw,52px)}
 .fq .faq-list{margin-top:0;max-width:none;gap:0}
 .fq .faq-item{border:0;border-bottom:1px solid var(--edge);border-radius:0;box-shadow:none;padding:0;background:none}
 .fq .faq-item summary{font-size:17px;padding:20px 0}
+.fq .faq-item summary h3{display:inline;font:inherit;letter-spacing:inherit}
 .fq .faq-a{font-size:15.5px;line-height:1.75}
 .fq .faq-a a{color:#9E3F50;text-decoration:underline}
 .fq .more>summary{color:#9E3F50}
@@ -719,7 +792,11 @@ footer{margin-top:0}
 @media(max-width:960px){
   .h3-sec,.h3-contact{padding:72px 0}
   .h3-hero{padding:calc(64px + 32px) 0 56px}
-  .h3-hero .wrap,.fact-row,.how,.corp,.lp,.fq,.h3-contact .wrap{grid-template-columns:minmax(0,1fr);gap:48px}
+  .h3-hero .wrap,.fact-row,.how,.corp,.lp,.fq,.h3-contact .wrap,.gap,.med,.care{grid-template-columns:minmax(0,1fr);gap:48px}
+  .pain-g,.why-g{grid-template-columns:minmax(0,1fr);gap:0}
+  .pain-g{margin-top:32px}.pain-g>div{padding:22px 0 26px}
+  .why-g{gap:32px;margin-top:32px}
+  .care-ph img{aspect-ratio:3/2;object-position:50% 50%}
   .h3-photo>img{aspect-ratio:1/1;object-position:50% 30%}
   .h3-photo .qwin{left:12px;bottom:-22px}
   .fact-row{gap:40px;margin:40px 0}
@@ -740,7 +817,7 @@ footer{margin-top:0}
   .who-g{grid-template-columns:minmax(0,1fr);gap:32px}
 }
 @media(prefers-reduced-motion:reduce){.qwin p::after{animation:none}.how-pane .mac-screen img{transition:none}}
-@media(max-width:480px){.h3-hero h1{font-size:clamp(30px,9vw,36px)}}
+@media(max-width:480px){.tests>div,.care-l>div{grid-template-columns:1fr;gap:2px}.draft-b{padding:22px 20px}.h3-def{font-size:18px}.h3-hero h1{font-size:clamp(30px,9vw,36px)}}
 </style>
 </head>
 <body>
@@ -783,7 +860,8 @@ footer{margin-top:0}
   <div class="wrap">
     <div>
       <h1>Đưa thương hiệu của bạn trở thành <span class="u">câu trả lời</span> của AI.</h1>
-      <p class="h3-p">Khi người mua hỏi AI, thương hiệu nào được nhắc đến, nói có đúng không, và AI đã đọc những trang nào? Hãy xem rõ trước, rồi sửa cho đúng bằng thông tin thương hiệu có thể kiểm chứng.</p>
+      <p class="h3-def">MemeCMO là nền tảng đo mức hiện diện trên AI và xây dựng dữ liệu thương hiệu, dành cho các thương hiệu tại Đông Nam Á và Hoa Kỳ.</p>
+      <p class="h3-p">Khi người mua hỏi AI, AI nhắc đến ai, nói có đúng không và đã đọc những trang nào? Chúng tôi đo trước, viết phần còn thiếu từ dữ liệu thật của bạn, rồi quay lại xem câu trả lời có thay đổi không.</p>
       <form class="hero-scan" action="https://app.memecmo.ai/onboarding" method="get">
       <label class="hero-scan-label" for="heroUrl">Website thương hiệu của bạn</label>
       <div class="hero-scan-box">
@@ -801,14 +879,29 @@ footer{margin-top:0}
   </div>
 </header>
 
+<section class="h3-sec h3-pain" id="pains">
+  <div class="wrap">
+    <h2 class="h3-t">Bạn đã từng nói những câu này chưa?</h2>
+    <div class="pain-g">
+      <div><h3>Khách hỏi AI nên chọn bên nào. Danh sách có đối thủ, không có chúng tôi.</h3><p>Chúng tôi tìm ra câu hỏi nào, công cụ AI nào và trang nào đã đưa đối thủ vào câu trả lời.</p></div>
+      <div><h3>AI có nhắc đến chúng tôi, nhưng bằng số liệu từ mấy năm trước.</h3><p>Chúng tôi lập danh sách thông tin đúng hiện nay, đánh dấu số cũ cần bỏ, rồi theo dõi AI có đổi cách nói không.</p></div>
+      <div><h3>Website sửa mấy lần rồi mà AI dường như không thấy.</h3><p>Có AI đọc website của bạn, có AI chủ yếu đọc trang bên thứ ba, có AI dựa vào dữ liệu huấn luyện. Phân biệt rõ rồi mới quyết định sửa ở đâu.</p></div>
+      <div><h3>Bài đăng nhiều rồi. Sếp hỏi có hiệu quả không, tôi không trả lời được.</h3><p>Mỗi bài đều được ghi lại và so với những câu hỏi bạn chưa động đến. Có thay đổi hay không đều thấy rõ.</p></div>
+      <div><h3>Nhà cung cấp đưa một điểm số, tôi không biết tính thế nào.</h3><p>Tỷ lệ nào cũng ghi rõ tử số và mẫu số, bấm vào là thấy nguyên văn AI trả lời. Tiêu chuẩn đo lường được công khai toàn văn.</p></div>
+      <div><h3>Vào thị trường mới, AI gần như không nhắc đến chúng tôi bằng tiếng địa phương.</h3><p>Chúng tôi đặt câu hỏi, đo và viết bằng chính ngôn ngữ đó, không lấy kết quả tiếng Anh thay thế.</p></div>
+    </div>
+  </div>
+</section>
+
 <section class="h3-sec h3-facts" id="facts">
   <div class="wrap">
-    <h2 class="h3-t">Khi người mua chưa biết đến bạn, AI gần như không đọc website của bạn.</h2>
+    <h2 class="h3-t">Khi người mua chưa biết đến bạn, AI hiếm khi nhắc tên bạn và gần như không đọc website của bạn.</h2>
     <div class="fact-row">
-      <div class="fact"><b>0.7%</b><p>số nguồn AI đọc ở giai đoạn này đến từ website của chính thương hiệu.</p><small>12 thương hiệu, 3.011 câu trả lời có nguồn, tháng 6 đến tháng 10/2026, Việt Nam</small></div>
-      <div class="fact"><b>19.2%</b><p>câu trả lời có nguồn đã trích dẫn cùng một trang tin: vnexpress.net.</p><small>382 trên 1.992 câu trả lời, tháng 9/2026, Việt Nam</small></div>
+      <div class="fact"><b>3,9%</b><p>câu trả lời có nhắc đến thương hiệu được đo.</p></div>
+      <div class="fact"><b>0,7%</b><p>số nguồn là website của chính thương hiệu. Phần còn lại là bên thứ ba.</p></div>
     </div>
-    <a class="h3-link" href="https://app.memecmo.ai/sources/vietnam/vi">Xem các trang AI hay trích dẫn tại Việt Nam</a>
+    <p class="fact-src">Giai đoạn người mua mới bắt đầu tìm hiểu ngành hàng. Toàn bộ nghiên cứu gồm 12 thương hiệu và 3.011 câu trả lời có nguồn, tháng 6 đến tháng 10/2026, Việt Nam</p>
+    <a class="h3-link" href="/vi/geo-viet-nam/">Xem giải thích đầy đủ về hai con số này</a>
   </div>
 </section>
 
@@ -816,7 +909,7 @@ footer{margin-top:0}
   <div class="wrap">
     <h2 class="h3-t">Những lúc người mua hỏi AI</h2>
     <div class="mom">
-      <figure><div class="ph"><img class="h3-img" src="/scenes/sourcing.webp" width="1200" height="1500" alt="" loading="lazy"></div><div class="qwin"><div class="win-bar"><i></i><b>Người mua hỏi AI</b></div><p>Ở Việt Nam, nhà cung cấp nào làm loại vải này uy tín?</p></div><figcaption><b style="color:var(--ink)">Chọn nhà cung cấp</b><br>Không được nhắc tên, bạn không có trong danh sách so sánh.</figcaption></figure>
+      <figure><div class="ph"><img class="h3-img" src="/scenes/sourcing.webp" width="1200" height="1500" alt="" loading="lazy"></div><div class="qwin"><div class="win-bar"><i></i><b>Người mua hỏi AI</b></div><p>Ở Việt Nam, nhà cung cấp nào làm loại vải này uy tín?</p></div><figcaption><b style="color:var(--ink)">Chọn nhà cung cấp</b><br>Không được nhắc tên, bạn rất có thể bị bỏ khỏi danh sách so sánh.</figcaption></figure>
       <figure><div class="ph"><img class="h3-img" src="/scenes/store.webp" width="1200" height="800" alt="" loading="lazy"></div><div class="qwin"><div class="win-bar"><i></i><b>Người mua hỏi AI</b></div><p>Da nhạy cảm nên dùng sữa tắm nào cho dịu nhẹ?</p></div><figcaption><b style="color:var(--ink)">Đứng trước kệ hàng</b><br>Câu hỏi không có tên thương hiệu. Tên được nhắc trước có lợi thế.</figcaption></figure>
       <figure><div class="ph"><img class="h3-img" src="/scenes/team.webp" width="1200" height="800" alt="" loading="lazy"></div><div class="qwin"><div class="win-bar"><i></i><b>Người mua hỏi AI</b></div><p>Công ty này đã làm những dự án nào ở Việt Nam?</p></div><figcaption><b style="color:var(--ink)">Quyết định có hợp tác không</b><br>Đối tác cũng tìm hiểu bạn trước: bạn là ai, và các nguồn có nói giống nhau không.</figcaption></figure>
     </div>
@@ -826,14 +919,14 @@ footer{margin-top:0}
 
 <section class="h3-sec h3-how" id="measure">
   <div class="wrap">
-    <h2 class="h3-t">Xem rõ, chọn hướng, làm đúng, kiểm tra</h2>
+    <h2 class="h3-t">Phương pháp 4 bước của MemeCMO: xem rõ, chọn hướng, làm đúng, kiểm tra</h2>
     <p class="h3-p">Cùng một bộ câu hỏi, cùng một thước đo. Bạn đã làm gì và điều gì đã thay đổi đều được lưu lại.</p>
     <div class="how">
       <div>
-        <div class="how-step" data-shot="monitor"><span class="k">Xem rõ</span><h3>AI đang nói gì về bạn</h3><p>Chúng tôi hỏi năm công cụ AI bằng ngôn ngữ của người mua: câu hỏi cốt lõi hỏi mỗi ngày, bộ đầy đủ hơn hỏi mỗi tuần. Tỷ lệ nào cũng ghi rõ tử số và mẫu số, bấm vào là thấy toàn văn câu trả lời.</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-monitor.webp" width="1124" height="843" alt="MemeCMO: AI đang nói gì về bạn" loading="lazy"></div></div></div>
-        <div class="how-step" data-shot="report"><span class="k">Chọn hướng</span><h3>Nên giành vị trí nào trước</h3><p>Xem vì sao AI nhắc đến bạn hoặc đối thủ, và trang nào đã quyết định câu trả lời. Phần nhận định kinh doanh nêu các hướng có thể chọn và ghi rõ từng ý là đo được, suy ra hay giả định.</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-report.webp" width="1118" height="838" alt="MemeCMO: Nên giành vị trí nào trước" loading="lazy"></div></div></div>
-        <div class="how-step" data-shot="workspace"><span class="k">Làm đúng</span><h3>Bổ sung trang còn thiếu</h3><p>Câu trả lời chuẩn, nội dung chỉnh sửa website, dữ liệu có cấu trúc và bài viết chỉ dùng thông tin bạn đã công bố. Con số không có nguồn sẽ để trống cho bạn điền.</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-workspace.webp" width="1118" height="838" alt="MemeCMO: Bổ sung trang còn thiếu" loading="lazy"></div></div></div>
-        <div class="how-step" data-shot="sources"><span class="k">Kiểm tra</span><h3>Sau đó AI có thay đổi không</h3><p>Ghi lại nội dung bạn đã đăng. Chúng tôi xác nhận trang còn hoạt động, rồi so các câu hỏi mà nội dung đó nhắm tới với các câu bạn chưa động đến.</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-sources.webp" width="1068" height="801" alt="MemeCMO: Sau đó AI có thay đổi không" loading="lazy"></div></div></div>
+        <div class="how-step" data-shot="monitor"><span class="k">Xem rõ</span><h3>AI đang nói gì về bạn</h3><p>Chúng tôi hỏi năm công cụ AI bằng ngôn ngữ của người mua: câu hỏi cốt lõi hỏi mỗi ngày, bộ đầy đủ hơn hỏi mỗi tuần. Tỷ lệ nào cũng ghi rõ tử số và mẫu số, bấm vào là thấy toàn văn câu trả lời.</p><p class="get"><b>Bạn nhận được</b>Mốc ban đầu, câu trả lời đầy đủ của năm công cụ AI, các trang mà mỗi câu trả lời trích dẫn</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-monitor.webp" width="1124" height="843" alt="MemeCMO: AI đang nói gì về bạn" loading="lazy"></div></div></div>
+        <div class="how-step" data-shot="report"><span class="k">Chọn hướng</span><h3>Nên giành vị trí nào trước</h3><p>Xem vì sao AI nhắc đến bạn hoặc đối thủ, và trang nào đã quyết định câu trả lời. Phần nhận định kinh doanh nêu các hướng có thể chọn và ghi rõ từng ý là đo được, suy ra hay giả định.</p><p class="get"><b>Bạn nhận được</b>Danh sách khoảng trống, phân tích nguồn được trích dẫn, các hướng đi kèm căn cứ</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-report.webp" width="1118" height="838" alt="MemeCMO: Nên giành vị trí nào trước" loading="lazy"></div></div></div>
+        <div class="how-step" data-shot="workspace"><span class="k">Làm đúng</span><h3>Viết bài còn thiếu</h3><p>Bắt đầu từ khoảng trống quan trọng nhất. Mọi nội dung chỉ dùng thông tin bạn đã công khai hoặc đã tải lên. Con số không có nguồn sẽ để trống cho bạn điền.</p><p class="get"><b>Bạn nhận được</b>Bài viết lấp khoảng trống, câu trả lời chuẩn, nội dung chỉnh sửa website, dữ liệu có cấu trúc</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-workspace.webp" width="1118" height="838" alt="MemeCMO: Viết bài còn thiếu" loading="lazy"></div></div></div>
+        <div class="how-step" data-shot="sources"><span class="k">Kiểm tra</span><h3>Sau đó AI có thay đổi không</h3><p>Ghi lại nội dung bạn đã đăng. Chúng tôi xác nhận trang còn hoạt động, rồi so các câu hỏi mà nội dung đó nhắm tới với các câu bạn chưa động đến.</p><p class="get"><b>Bạn nhận được</b>Nhật ký đăng bài, so sánh trước và sau, bản tóm tắt hằng tuần</p><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-sources.webp" width="1068" height="801" alt="MemeCMO: Sau đó AI có thay đổi không" loading="lazy"></div></div></div>
         <a class="btn-primary mc-bloom" style="background:var(--brand-press)" href="https://app.memecmo.ai/demo">Mở bản demo</a>
       </div>
       <div class="how-pane" aria-hidden="true"><div class="mac"><div class="mac-bar"><span class="dots"><i></i></span><span class="mac-title">memecmo.ai</span></div><div class="mac-screen"><img src="/shots/home-monitor.webp" width="1124" height="843" alt="" loading="lazy" data-shot="monitor" class="on"><img src="/shots/home-report.webp" width="1118" height="838" alt="" loading="lazy" data-shot="report"><img src="/shots/home-workspace.webp" width="1118" height="838" alt="" loading="lazy" data-shot="workspace"><img src="/shots/home-sources.webp" width="1068" height="801" alt="" loading="lazy" data-shot="sources"></div></div></div>
@@ -841,7 +934,22 @@ footer{margin-top:0}
   </div>
 </section>
 
-<section class="h3-sec" id="corpus">
+<section class="h3-sec" id="gap">
+  <div class="wrap gap">
+    <div>
+      <h2 class="h3-t">Bài viết lấp khoảng trống:<br>người mua đang hỏi, mà chưa có câu trả lời của bạn.</h2>
+      <p class="h3-p">Khi AI nhắc đến đối thủ mà không nhắc đến bạn, câu hỏi đó là một khoảng trống. Chúng tôi viết một bài cho câu hỏi ấy để bạn duyệt và đăng.</p>
+      <dl class="care-l"><div><dt>Trả lời ngay từ đầu</dt><dd>Đoạn đầu trả lời thẳng câu hỏi của người mua, sau đó mới nêu lý do.</dd></div><div><dt>Chỉ dùng dữ liệu thật</dt><dd>Con số nào cũng có nguồn. Chưa có nguồn thì để trống chờ bạn bổ sung.</dd></div><div><dt>Viết cho người mua địa phương</dt><dd>Theo cách họ nói và cách họ so sánh, không phải bản dịch.</dd></div><div><dt>Kèm hỏi đáp và dữ liệu có cấu trúc</dt><dd>Kèm câu hỏi thường gặp và dữ liệu có cấu trúc, đội phụ trách website có thể dùng ngay.</dd></div></dl>
+    </div>
+    <div class="draft"><div class="win-bar"><i></i><b>Ví dụ</b></div><div class="draft-b">
+      <p class="dq">Chọn nhà cung cấp bao bì tại Việt Nam: nên xem ba điểm nào?</p>
+      <p>Xem ba điểm: có làm được đúng quy cách bạn cần không, thời gian giao hàng có ghi vào hợp đồng không, và có khách hàng tương tự để kiểm chứng không.</p>
+      <table><tr><th scope="row">Công suất mỗi năm</th><td class="blank">Cần điền: tài liệu chưa có nguồn</td></tr><tr><th scope="row">Thời gian giao hàng</th><td>14 ngày, nguồn: cẩm nang sản phẩm, trang 6</td></tr></table>
+    </div></div>
+  </div>
+</section>
+
+<section class="h3-sec h3-white" id="corpus">
   <div class="wrap corp">
     <div class="corp-ph"><img class="" src="/scenes/facts.webp" width="1200" height="800" alt="" loading="lazy"><img class="" src="/scenes/newsroom.webp" width="1200" height="800" alt="" loading="lazy"></div>
     <div>
@@ -850,6 +958,25 @@ footer{margin-top:0}
       <dl><dt>Một danh sách thông tin chuẩn</dt><dd>Hiện nay nên nói thế nào, và con số cũ nào không dùng nữa.</dd><dt>Kiểm tra trước khi đăng</dt><dd>Từng con số, từng ý trong bài được đối chiếu với danh sách.</dd><dt>Theo dõi sau khi đăng</dt><dd>Trang còn đó không, và AI đã dùng cách nói mới chưa.</dd></dl>
       <p class="no">Chúng tôi không bịa đánh giá và không đóng giả người mua để đăng bài.</p>
     </div>
+  </div>
+</section>
+
+<section class="h3-sec" id="media">
+  <div class="wrap">
+    <div class="med">
+      <div>
+        <h2 class="h3-t">Báo cáo nguồn báo chí T1:<br>AI đang đọc nguồn nào?</h2>
+        <p class="h3-p">AI trả lời dựa trên những trang nó đọc được. Chúng tôi ghi lại từng nguồn được trích dẫn, rồi dùng ba phép thử để chọn ra những nguồn nên ưu tiên trước.</p>
+        <dl class="tests"><div><dt>Đủ nhiều</dt><dd>được trích dẫn trong ít nhất 40 câu trả lời</dd></div><div><dt>Đủ rộng</dt><dd>được ít nhất hai công cụ AI trích dẫn</dd></div><div><dt>Đủ ổn định</dt><dd>có mặt trong cả hai nửa kỳ, mỗi nửa 30 ngày</dd></div></dl>
+      </div>
+      <figure class="board">
+        <figcaption>Báo chí và báo ngành được AI trích dẫn nhiều nhất tại Việt Nam</figcaption>
+        <ol><li><span>vnexpress.net</span><b>19,2%</b><i style="width:96.0%"></i></li><li><span>brandsvietnam.com</span><b>12,1%</b><i style="width:60.5%"></i></li><li><span>vietnam.vn</span><b>11,3%</b><i style="width:56.5%"></i></li><li><span>cafef.vn</span><b>10,4%</b><i style="width:52.0%"></i></li></ol>
+        <p class="h3-note">Tỷ lệ trên 1.992 câu trả lời có nguồn, 10 bộ câu hỏi thương hiệu, 6 ngành, tháng 9/2026. Thứ hạng được tính theo quy tắc, không thể mua.</p>
+        <a class="h3-link" href="https://app.memecmo.ai/sources/vietnam/vi">Xem danh sách nguồn đầy đủ tại Việt Nam</a>
+      </figure>
+    </div>
+    <p class="med-own">Trong dự án của bạn, bạn thấy các nguồn thuộc đúng ngành hàng của mình, cùng cấu trúc và ngày cập nhật của những trang được trích dẫn.</p>
   </div>
 </section>
 
@@ -862,6 +989,29 @@ footer{margin-top:0}
       <div class="eng-r"><div class="eng-chips"><span class="eng-chip"><i style="background:#4F8A8B"><svg width="16" height="12" viewBox="0 0 9 7" shape-rendering="crispEdges" aria-hidden="true"><path fill="#FFFFFF" d="M1 0h7v1h-7zM0 1h9v1h-9zM0 2h2v1h-2zM3 2h1v1h-1zM5 2h1v1h-1zM7 2h2v1h-2zM0 3h9v1h-9zM1 4h7v1h-7zM2 5h2v1h-2zM2 6h1v1h-1z"/></svg></i>ChatGPT</span><span class="eng-chip"><i style="background:#5B7FA6"><svg width="16" height="16" viewBox="0 0 9 9" shape-rendering="crispEdges" aria-hidden="true"><path fill="#FFFFFF" d="M4 0h1v2h-1zM3 2h3v1h-3zM2 3h5v1h-5zM0 4h9v1h-9zM2 5h5v1h-5zM3 6h3v1h-3zM4 7h1v2h-1z"/></svg></i>Gemini</span></div><h3>Trả lời chủ yếu từ dữ liệu huấn luyện</h3><p>Công bố cùng một bộ thông tin, rộng rãi và nhất quán trong thời gian dài.</p></div>
     </div>
     <p class="h3-note">Cách phân nhóm dựa trên kết quả quét. Khi công cụ AI đổi cách trả lời, nhóm của nó cũng đổi theo.</p>
+  </div>
+</section>
+
+<section class="h3-sec" id="why">
+  <div class="wrap">
+    <h2 class="h3-t">Vì sao có thể tin MemeCMO</h2>
+    <div class="why-g">
+      <div><h3>Thước đo công khai</h3><p>Câu hỏi được cố định trước, tiêu chuẩn công khai toàn văn. Điểm tính theo quy tắc, không ai được sửa tay.</p></div>
+      <div><h3>Nhật ký ngày càng dày</h3><p>Bạn đã làm gì, đăng ngày nào, câu trả lời có đổi không, tất cả đều nằm trong dự án của bạn. Phần lịch sử này sau không thể dựng lại.</p></div>
+      <div><h3>Giữ lại từng câu trả lời</h3><p>Kết luận nào cũng tra được về câu trả lời đầy đủ của AI. Đến ngày 28/12/2026, nền tảng đã lưu 17.051 câu trả lời.</p></div>
+      <div><h3>Không thay đổi cũng báo</h3><p>Nếu phép đo bị sai, chúng tôi nói rõ. Nếu việc đã làm không có tác dụng, báo cáo cũng cho thấy.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="h3-sec h3-white" id="care">
+  <div class="wrap care">
+    <div class="care-ph"><img class="" src="/scenes/care.webp" width="1200" height="800" alt="" loading="lazy"></div>
+    <div>
+      <h2 class="h3-t">Không chỉ là bảng điều khiển,<br>mà còn đồng hành ở bước tiếp theo.</h2>
+      <p class="h3-p">GEO không phải việc làm một lần là xong. Bạn đang ở bước nào, chúng tôi cho bạn biết lúc này nên làm gì.</p>
+      <dl class="care-l"><div><dt>Khi bắt đầu</dt><dd>Lập hồ sơ thương hiệu và bộ câu hỏi, đo mốc ban đầu. Bạn xác nhận những thông tin nào là đúng.</dd></div><div><dt>Mỗi tuần</dt><dd>Một bản tóm tắt dễ hiểu: điều gì đã đổi, vì sao quan trọng, nên làm việc gì trước.</dd></div><div><dt>Sau mỗi lần bạn chỉnh sửa</dt><dd>Đối thủ, câu hỏi và câu chữ bạn đã sửa đều được giữ lại để dùng cho lần sau.</dd></div><div><dt>Khi cần thêm người</dt><dd>Đối tác tại địa phương có thể hỗ trợ nội dung, đăng báo và đánh giá hằng tháng. Phạm vi và chi phí được thỏa thuận riêng.</dd></div></dl>
+    </div>
   </div>
 </section>
 
@@ -901,21 +1051,21 @@ footer{margin-top:0}
       <p class="mk" id="market"><b>Thị trường</b>Việt Nam, Thái Lan, Indonesia, Malaysia, Singapore và Philippines, đo bằng ngôn ngữ bản địa. Hoa Kỳ đo theo từng bang. <a class="h3-link" href="https://us.memecmo.ai/">Trang Hoa Kỳ</a></p>
     </div>
     <div class="faq-list">
-      <details class="faq-item"><summary>GEO (Tối ưu hóa Công cụ Tạo sinh) là gì?</summary><div class="faq-a">GEO là phương pháp tối ưu hóa cách thương hiệu được thể hiện trong các công cụ AI tạo sinh như ChatGPT, Gemini, Perplexity, Claude và Google AI Overview. SEO nhắm vào danh sách liên kết xếp hạng; GEO nhắm vào chính câu trả lời — thương hiệu có được nhắc đến không, nổi bật ra sao, chính xác đến đâu và công cụ AI trích dẫn nguồn nào.</div></details>
-      <details class="faq-item"><summary>GEO khác SEO thế nào?</summary><div class="faq-a">SEO tối ưu thứ hạng trong danh sách liên kết xanh; GEO tối ưu sự có mặt, độ chính xác và độ nổi bật bên trong câu trả lời được sinh ra. Yếu tố tác động cũng khác nhau: dữ liệu có cấu trúc, trích dẫn từ bên thứ ba uy tín, câu trả lời chuẩn cho câu hỏi người mua, nội dung viết để được trích dẫn — không phải backlink và mật độ từ khóa.</div></details>
-      <details class="faq-item"><summary>Làm sao ngăn AI bịa dữ kiện?</summary><div class="faq-a">Agent nội dung chỉ được dùng số liệu từ hồ sơ thương hiệu và tài liệu bạn tải lên; con số nào không có nguồn sẽ thành chỗ trống để bạn điền. Tên miền đối thủ và nhà cung cấp bị loại khỏi mục tiêu đăng tải, cụm từ dịch sượng được viết lại theo cách nói của thị trường, tuyên bố không nguồn bị gắn cờ, và chúng tôi không đăng gì thay bạn — bạn đăng, rồi ghi hành động, chúng tôi xác minh.</div></details>
-      <details class="faq-item"><summary>Tính phí thế nào?</summary><div class="faq-a">Một dự án là một thương hiệu tại một thị trường. Plus Một thương hiệu: US$299 mỗi dự án mỗi tháng. Plus Đa thương hiệu: US$1,245 mỗi tháng cho 5 dự án đầu, từ dự án thứ 6 là US$249 mỗi dự án. Đã gồm quét định kỳ và báo cáo; credit chỉ dùng cho lần quét thêm do bạn tự chạy. Tập đoàn truyền thông và agency có chính sách đối tác riêng. <a href="https://app.memecmo.ai/pricing">Bảng giá và credit →</a></div></details>
-      <details class="faq-item"><summary>Dữ liệu thuộc về ai — và phản hồi thuộc về ai?</summary><div class="faq-a">Dữ kiện thương hiệu, nhãn hiệu và tài liệu của bạn thuộc về bạn; nền tảng, phương pháp bộ câu hỏi và quy tắc chấm điểm thuộc về chúng tôi. Mỗi lần đội bạn sửa — gắn lại nhãn đối thủ, viết lại câu hỏi, ghi hành động — đều được lưu kèm lý do và dùng lại, nên phản hồi trở thành tài sản của dự án. Sau khi gói kết thúc, dữ liệu được giữ ít nhất 90 ngày để bạn xuất hoặc đăng ký lại, và mọi con số chúng tôi công bố đến từ ít nhất 5 thương hiệu, đã ẩn danh.</div></details>
-      <details class="faq-item"><summary>MemeCMO dành cho ai?</summary><div class="faq-a">Thương hiệu vào Đông Nam Á — đặc biệt là doanh nghiệp Trung Quốc vươn ra toàn cầu — thương hiệu khu vực bảo vệ thị trường nội địa, thương hiệu Mỹ trong ngành chịu quản lý chặt nơi câu trả lời khác nhau theo bang, và các agency, tập đoàn truyền thông phục vụ họ với tư cách đối tác kênh.</div></details>
+      <details class="faq-item"><summary><h3>GEO (Tối ưu hóa Công cụ Tạo sinh) là gì?</h3></summary><div class="faq-a">GEO là phương pháp tối ưu hóa cách thương hiệu được thể hiện trong các công cụ AI tạo sinh như ChatGPT, Gemini, Perplexity, Claude và Google AI Overview. SEO nhắm vào danh sách liên kết xếp hạng; GEO nhắm vào chính câu trả lời — thương hiệu có được nhắc đến không, nổi bật ra sao, chính xác đến đâu và công cụ AI trích dẫn nguồn nào.</div></details>
+      <details class="faq-item"><summary><h3>GEO khác SEO thế nào?</h3></summary><div class="faq-a">SEO tối ưu thứ hạng trong danh sách liên kết xanh; GEO tối ưu sự có mặt, độ chính xác và độ nổi bật bên trong câu trả lời được sinh ra. Yếu tố tác động cũng khác nhau: dữ liệu có cấu trúc, trích dẫn từ bên thứ ba uy tín, câu trả lời chuẩn cho câu hỏi người mua, nội dung viết để được trích dẫn — không phải backlink và mật độ từ khóa.</div></details>
+      <details class="faq-item"><summary><h3>Làm sao ngăn AI bịa dữ kiện?</h3></summary><div class="faq-a">Agent nội dung chỉ được dùng số liệu từ hồ sơ thương hiệu và tài liệu bạn tải lên; con số nào không có nguồn sẽ thành chỗ trống để bạn điền. Tên miền đối thủ và nhà cung cấp bị loại khỏi mục tiêu đăng tải, cụm từ dịch sượng được viết lại theo cách nói của thị trường, tuyên bố không nguồn bị gắn cờ, và chúng tôi không đăng gì thay bạn — bạn đăng, rồi ghi hành động, chúng tôi xác minh.</div></details>
+      <details class="faq-item"><summary><h3>Tính phí thế nào?</h3></summary><div class="faq-a">Một dự án là một thương hiệu tại một thị trường. Plus Một thương hiệu: US$299 mỗi dự án mỗi tháng. Plus Đa thương hiệu: US$1,245 mỗi tháng cho 5 dự án đầu, từ dự án thứ 6 là US$249 mỗi dự án. Đã gồm quét định kỳ và báo cáo; credit chỉ dùng cho lần quét thêm do bạn tự chạy. Tập đoàn truyền thông và agency có chính sách đối tác riêng. <a href="https://app.memecmo.ai/pricing">Bảng giá và credit →</a></div></details>
+      <details class="faq-item"><summary><h3>Dữ liệu thuộc về ai — và phản hồi thuộc về ai?</h3></summary><div class="faq-a">Dữ kiện thương hiệu, nhãn hiệu và tài liệu của bạn thuộc về bạn; nền tảng, phương pháp bộ câu hỏi và quy tắc chấm điểm thuộc về chúng tôi. Mỗi lần đội bạn sửa — gắn lại nhãn đối thủ, viết lại câu hỏi, ghi hành động — đều được lưu kèm lý do và dùng lại, nên phản hồi trở thành tài sản của dự án. Sau khi gói kết thúc, dữ liệu được giữ ít nhất 90 ngày để bạn xuất hoặc đăng ký lại, và mọi con số chúng tôi công bố đến từ ít nhất 5 thương hiệu, đã ẩn danh.</div></details>
+      <details class="faq-item"><summary><h3>MemeCMO dành cho ai?</h3></summary><div class="faq-a">Thương hiệu vào Đông Nam Á — đặc biệt là doanh nghiệp Trung Quốc vươn ra toàn cầu — thương hiệu khu vực bảo vệ thị trường nội địa, thương hiệu Mỹ trong ngành chịu quản lý chặt nơi câu trả lời khác nhau theo bang, và các agency, tập đoàn truyền thông phục vụ họ với tư cách đối tác kênh.</div></details>
       <details class="faq-item more"><summary>Thêm câu hỏi về cách đo</summary><div class="faq-list">
-      <details class="faq-item"><summary>MemeCMO đo gì, và đo thế nào?</summary><div class="faq-a">Năm chỉ số chuẩn theo từng công cụ AI, mỗi chỉ số kèm tử số và mẫu số: tỷ lệ xuất hiện (câu trả lời nhắc bạn ÷ tổng câu trả lời), thị phần nhắc tên (lượt nhắc bạn ÷ tổng lượt nhắc mọi thương hiệu theo dõi, tổng 100%), độ nổi bật, cảm xúc khi xuất hiện, và trích dẫn (câu trả lời trích tên miền của bạn). Thêm tỷ lệ đề xuất đầu tiên và danh sách khoảng trống ở các câu hỏi có ý định mua cao. Tất cả đo trên bộ câu hỏi cố định của mỗi thị trường, định nghĩa trong Tiêu chuẩn đo lường khả năng hiển thị AI v1.1 công khai.</div></details>
-      <details class="faq-item"><summary>Mỗi tài khoản AI có bộ nhớ và cá nhân hóa khác nhau, vì sao dữ liệu quét đáng tin?</summary><div class="faq-a">Tóm gọn trong một câu: mỗi lượt quét hỏi trong phiên sạch, không có bộ nhớ của tài khoản nào, nên số đo là mức sàn không bao giờ nói quá. Việc quét không dùng tài khoản của bất kỳ ai. Mỗi câu hỏi được gửi tới công cụ AI qua API trong một phiên sạch: không lịch sử hội thoại, không bộ nhớ, không cá nhân hóa, nhiệt độ (temperature) bằng 0, câu chữ khóa từng từ; mỗi lần quét hỏi cùng một bộ câu trên 5 công cụ AI theo nhịp cố định, toàn bộ câu trả lời và nguồn trích dẫn được lưu lại (theo thiết kế). Mỗi số đo đại diện cho tình huống một người dùng chưa có lịch sử hỏi câu đó lần đầu bằng ngôn ngữ bản địa, tức là mốc ban đầu mà mọi câu trả lời cá nhân hóa đều phát triển từ đó (theo thiết kế). Quét lặp trong cùng ngày: công cụ AI trả lời từ bộ nhớ huấn luyện (ChatGPT, Gemini) đổi kết quả ở 0–1 trên 24 câu, công cụ AI đọc web (Claude, Perplexity, Google AI Overview) đổi kết quả ở 0–4 trên 24, tổng điểm chênh 1–5 điểm trong ngày, phần chênh nằm ở các công cụ AI có tìm kiếm web (đo được, 11 lần lặp trên hai bộ câu hỏi, 7–11/2026). Chúng tôi cũng đưa cùng 20 câu lên ChatGPT web không đăng nhập để đối chiếu: 10 câu có tên thương hiệu đạt 10/10 ở cả hai phía; 10 câu không có tên, bản web có tìm kiếm nêu tên thương hiệu 5 lần so với 1 lần ở số đo qua API, và không bao giờ ngược lại. Số đo phiên sạch là mức sàn, không bao giờ nói quá (đo được, 02-11-2026). Chúng tôi cũng chạy 20 câu đó trên bốn tài khoản đã đăng nhập, bật bộ nhớ, của chính nhà sáng lập: 10 câu có tên thương hiệu đều 10/10; ở 10 câu không có tên, Gemini, Claude và Perplexity mỗi bên nêu thương hiệu 4 lần, tương đương mức 1–4 lần của API, và chỉ có 1 câu API nêu mà cả ba tài khoản đó không nêu; ChatGPT đăng nhập đạt 10/10 vì bộ nhớ tài khoản mang thương hiệu đã hỏi trước đó vào mọi câu trả lời sau; cùng tài khoản đó tắt bộ nhớ chạy lại thì câu không tên giảm còn 3/10, trở về mức của API (đo được, 02-11-2026). Chỉ các lượt quét theo lịch mới vào chuỗi xu hướng, lượt quét thủ công chỉ để kiểm tra nhanh; việc công cụ AI đổi mô hình hay lấy dữ liệu thất bại đều được ghi theo từng câu và đánh dấu trong báo cáo (theo thiết kế).</div></details>
-      <details class="faq-item"><summary>Điểm AIGVR hay tỷ lệ xuất hiện bao nhiêu thì được xem là tốt?</summary><div class="faq-a">Tóm gọn trong một câu: không có điểm đạt; ba thước đo, và được nêu tên ở câu hỏi về ngành hàng mới là thực lực. Không có điểm đạt chung cho mọi ngành; báo cáo đưa ba thước đo cạnh nhau (theo thiết kế). Một, so với đường cơ sở Day-0 của chính bạn: mục tiêu hợp đồng được viết dưới dạng mức cải thiện so với lần đo đầu. Hai, so với các đối thủ được đo trong cùng lần quét: thị phần tiếng nói lấy mọi thương hiệu được nêu tên làm mẫu số và cộng đúng 100%, nên AI đang gợi ý ai là thấy ngay. Ba, tách câu hỏi có tên thương hiệu khỏi câu hỏi chỉ nói về ngành hàng: trên mọi bộ câu hỏi chúng tôi đã đo, tỷ lệ xuất hiện khi người dùng gõ tên bạn gần như luôn sát 100% và không nói lên được nhiều; chiến trường thật là bạn có được nêu tên khi người dùng chỉ hỏi về ngành hàng hay không, tỷ lệ này thường chỉ một đến hai phần mười và đó chính là dư địa tăng trưởng (đo được). Benchmark ngành chỉ được công bố khi có từ 5 khách hàng trở lên trong cùng ngành, nên hiện tại benchmark chính là đối thủ của bạn trên thị trường (theo thiết kế). Mọi tỷ lệ đều kèm tử số và mẫu số (theo thiết kế).</div></details>
-      <details class="faq-item"><summary>Nếu chỉ số tăng, làm sao biết đó là nhờ GEO chứ không phải PR, quảng cáo hay dao động tự nhiên của AI?</summary><div class="faq-a">Tóm gọn trong một câu: ghi nhận, xác minh, câu đối chứng, thay đổi công cụ AI gắn nhãn riêng; hiệu ứng ròng chỉ tính khi vượt ngưỡng nhiễu. Bốn cách, chồng lên nhau (theo thiết kế). Một, mỗi lần xuất bản được ghi thành một hành động: URL, ngày, kênh, các câu hỏi nhắm tới; nền tảng tải trang về và xác minh trang đang hoạt động. Hai, sau lần quét theo lịch kế tiếp, báo cáo cho thấy số đo trước và sau theo từng câu hỏi được nhắm tới và từng công cụ AI; những câu hỏi không ai nhắm tới đóng vai trò đối chứng, và dao động của chính nền tảng AI hiện ra ở đó. Ba, thay đổi từ phía công cụ AI (đổi model, chuyển sang tìm kiếm web) được đợt kiểm tra tự động hằng ngày phát hiện, đánh dấu trong báo cáo là thay đổi phương pháp và coi là đường cơ sở mới, không bao giờ tính công cho một hành động nào. Bốn, bằng chứng trực tiếp nhất là trích dẫn: khi công cụ AI trích dẫn chính bài bạn đã ghi, việc quy kết không cần suy luận. Cách làm này đã được tính một lần trên bộ câu hỏi của một khách hàng: sau khi website đăng các bài trùng tên 8 câu hỏi cốt lõi, tỷ lệ xuất hiện của 8 câu đó trên công cụ AI đọc web tăng ròng 37 điểm (đã trừ biến động của 12 câu đối chứng), còn các công cụ AI trả lời từ bộ nhớ huấn luyện là 0; 2.000 lần kiểm định giả dược với câu đối chứng rút ngẫu nhiên cho thấy ngưỡng nhiễu của các công cụ AI có tìm kiếm web khoảng 17 điểm, hiệu ứng ròng phải vượt ngưỡng đó mới được tính (đo được, 8–9/2026). Trên bộ câu hỏi cố định, tỷ lệ xuất hiện tổng thể của các công cụ AI trả lời từ bộ nhớ huấn luyện không đổi suốt 12 tuần; thứ dao động là các công cụ AI có tìm kiếm web (đo được). Về PR và quảng cáo: công cụ AI không thấy màn hình hay vị trí quảng cáo, chỉ thấy trang web, nên chúng chỉ có thể đi vào câu trả lời qua các trang đưa tin, và việc ghi theo kênh giúp tách bạch (theo thiết kế). Con số ròng (nhóm tác động trừ nhóm đối chứng) hiện được tính thủ công; đưa tự động vào báo cáo đang nằm trong lộ trình (lộ trình).</div></details>
-      <details class="faq-item"><summary>Các nền tảng AI bắt đầu bán quảng cáo, có còn cần GEO không?</summary><div class="faq-a">Một câu: vị trí trả phí mua chỗ bên cạnh câu trả lời, GEO làm việc với chính câu trả lời; số đo của chúng tôi chỉ gồm hiện diện tự nhiên. Vẫn cần, và càng cần hơn khi vị trí trả phí xuất hiện. Hiện trạng: ChatGPT thử nghiệm vị trí tài trợ dưới câu trả lời cho người dùng Free và Go tại Mỹ từ tháng 2/2026, OpenAI nói chúng không ảnh hưởng câu trả lời; quảng cáo trong Google AI Overview đã chạy ở 12 nước tiếng Anh (có Indonesia, Malaysia, Philippines, Singapore; chưa có Việt Nam và Thái Lan), nhà quảng cáo không thể từ chối hay nhắm chọn vị trí; Perplexity rút khỏi quảng cáo tháng 2/2026; Claude cam kết không quảng cáo; ứng dụng Gemini chưa có quảng cáo (tài liệu nhà cung cấp, đến tháng 11/2026). Vị trí trả phí là nội dung được gắn nhãn tài trợ, tính tiền theo lượt hiển thị, ngừng ngân sách là biến mất, và nó không thay đổi việc AI gợi ý ai hay trích dẫn ai trong phần thân câu trả lời (tài liệu nhà cung cấp và theo thiết kế). GEO làm việc với chính phần thân đó: được nêu tên, được nói đúng, được trích dẫn, tích lũy trên nhiều công cụ AI và không lên xuống theo ngân sách. Quan hệ giữa hai bên giống SEO và SEM trong tìm kiếm; vị trí trả phí được bán ngay cạnh câu trả lời tự nhiên. Về đo lường, các lần quét của chúng tôi đọc câu trả lời qua giao diện lập trình của công cụ AI, nơi không có các ô quảng cáo dành cho người tiêu dùng, nên số đo mặc nhiên là hiện diện tự nhiên (theo thiết kế); nếu một ngày nền tảng nào mở hiển thị trả phí cho việc đo, chúng tôi sẽ báo cáo thành một cột riêng và không bao giờ trộn vào số đo tự nhiên (lộ trình). Hiện báo cáo chỉ có hiện diện tự nhiên, và ghi rõ như vậy.</div></details>
-      <details class="faq-item"><summary>Tiêu chuẩn đo lường là gì?</summary><div class="faq-a">Một tài liệu công khai (v1.1, tháng 9/2026) định nghĩa mọi chỉ số, thiết kế lấy mẫu, nhãn độ tin cậy, độ phủ trích dẫn (4/5 công cụ AI), đối chiếu với trang công khai của khách hàng, xác minh hành động đã ghi và quy tắc công bố danh sách nguồn. Mọi con số nền tảng hiển thị đều truy được về đó. <a href="https://app.memecmo.ai/standard/MemeCMO_AI_Visibility_Measurement_Standard_v1.1.pdf">Đọc tiêu chuẩn →</a></div></details>
-      <details class="faq-item"><summary>MemeCMO hỗ trợ những công cụ AI và thị trường nào?</summary><div class="faq-a">ChatGPT, Gemini, Perplexity, Claude và trang Google AI Overview thật, định vị theo khu vực. Thị trường: Việt Nam, Thái Lan, Indonesia, Malaysia, Singapore và Philippines bằng ngôn ngữ địa phương, cùng Hoa Kỳ theo từng bang (nhóm 1: California, Texas, Florida, New York), kèm khung luật bang cho ngành chịu quản lý chặt.</div></details>
-      <details class="faq-item"><summary>MemeCMO khác Semrush, Profound hay các công cụ GEO khác thế nào?</summary><div class="faq-a">Hầu hết công cụ GEO dừng ở một bảng điều khiển. MemeCMO đi thêm ba bước. Thứ nhất, mười agent tạo ra sản phẩm bàn giao — câu trả lời chuẩn, JSON-LD, nội dung lấp khoảng trống, đăng tải, bản thảo bách khoa — chỉ từ dữ kiện công khai của bạn. Thứ hai, phần phân tích đi xa hơn điểm số: phân loại công cụ AI theo việc chúng có đọc web hay không, tải và lập hồ sơ các trang được trích dẫn, đối chiếu câu trả lời của AI với chính website của bạn, và đo mọi hành động so với những câu hỏi bạn không tác động. Thứ ba, mọi con số đều theo một tiêu chuẩn đo lường công khai, bằng các ngôn ngữ Đông Nam Á và theo từng bang tại Hoa Kỳ. <a href="/compare/">Bảng so sánh đầy đủ kèm nguồn →</a></div></details>
+      <details class="faq-item"><summary><h3>MemeCMO đo gì, và đo thế nào?</h3></summary><div class="faq-a">Năm chỉ số chuẩn theo từng công cụ AI, mỗi chỉ số kèm tử số và mẫu số: tỷ lệ xuất hiện (câu trả lời nhắc bạn ÷ tổng câu trả lời), thị phần nhắc tên (lượt nhắc bạn ÷ tổng lượt nhắc mọi thương hiệu theo dõi, tổng 100%), độ nổi bật, cảm xúc khi xuất hiện, và trích dẫn (câu trả lời trích tên miền của bạn). Thêm tỷ lệ đề xuất đầu tiên và danh sách khoảng trống ở các câu hỏi có ý định mua cao. Tất cả đo trên bộ câu hỏi cố định của mỗi thị trường, định nghĩa trong Tiêu chuẩn đo lường khả năng hiển thị AI v1.1 công khai.</div></details>
+      <details class="faq-item"><summary><h3>Mỗi tài khoản AI có bộ nhớ và cá nhân hóa khác nhau, vì sao dữ liệu quét đáng tin?</h3></summary><div class="faq-a">Tóm gọn trong một câu: mỗi lượt quét hỏi trong phiên sạch, không có bộ nhớ của tài khoản nào, nên số đo là mức sàn không bao giờ nói quá. Việc quét không dùng tài khoản của bất kỳ ai. Mỗi câu hỏi được gửi tới công cụ AI qua API trong một phiên sạch: không lịch sử hội thoại, không bộ nhớ, không cá nhân hóa, nhiệt độ (temperature) bằng 0, câu chữ khóa từng từ; mỗi lần quét hỏi cùng một bộ câu trên 5 công cụ AI theo nhịp cố định, toàn bộ câu trả lời và nguồn trích dẫn được lưu lại (theo thiết kế). Mỗi số đo đại diện cho tình huống một người dùng chưa có lịch sử hỏi câu đó lần đầu bằng ngôn ngữ bản địa, tức là mốc ban đầu mà mọi câu trả lời cá nhân hóa đều phát triển từ đó (theo thiết kế). Quét lặp trong cùng ngày: công cụ AI trả lời từ bộ nhớ huấn luyện (ChatGPT, Gemini) đổi kết quả ở 0–1 trên 24 câu, công cụ AI đọc web (Claude, Perplexity, Google AI Overview) đổi kết quả ở 0–4 trên 24, tổng điểm chênh 1–5 điểm trong ngày, phần chênh nằm ở các công cụ AI có tìm kiếm web (đo được, 11 lần lặp trên hai bộ câu hỏi, 7–11/2026). Chúng tôi cũng đưa cùng 20 câu lên ChatGPT web không đăng nhập để đối chiếu: 10 câu có tên thương hiệu đạt 10/10 ở cả hai phía; 10 câu không có tên, bản web có tìm kiếm nêu tên thương hiệu 5 lần so với 1 lần ở số đo qua API, và không bao giờ ngược lại. Số đo phiên sạch là mức sàn, không bao giờ nói quá (đo được, 02-11-2026). Chúng tôi cũng chạy 20 câu đó trên bốn tài khoản đã đăng nhập, bật bộ nhớ, của chính nhà sáng lập: 10 câu có tên thương hiệu đều 10/10; ở 10 câu không có tên, Gemini, Claude và Perplexity mỗi bên nêu thương hiệu 4 lần, tương đương mức 1–4 lần của API, và chỉ có 1 câu API nêu mà cả ba tài khoản đó không nêu; ChatGPT đăng nhập đạt 10/10 vì bộ nhớ tài khoản mang thương hiệu đã hỏi trước đó vào mọi câu trả lời sau; cùng tài khoản đó tắt bộ nhớ chạy lại thì câu không tên giảm còn 3/10, trở về mức của API (đo được, 02-11-2026). Chỉ các lượt quét theo lịch mới vào chuỗi xu hướng, lượt quét thủ công chỉ để kiểm tra nhanh; việc công cụ AI đổi mô hình hay lấy dữ liệu thất bại đều được ghi theo từng câu và đánh dấu trong báo cáo (theo thiết kế).</div></details>
+      <details class="faq-item"><summary><h3>Điểm AIGVR hay tỷ lệ xuất hiện bao nhiêu thì được xem là tốt?</h3></summary><div class="faq-a">Tóm gọn trong một câu: không có điểm đạt; ba thước đo, và được nêu tên ở câu hỏi về ngành hàng mới là thực lực. Không có điểm đạt chung cho mọi ngành; báo cáo đưa ba thước đo cạnh nhau (theo thiết kế). Một, so với đường cơ sở Day-0 của chính bạn: mục tiêu hợp đồng được viết dưới dạng mức cải thiện so với lần đo đầu. Hai, so với các đối thủ được đo trong cùng lần quét: thị phần tiếng nói lấy mọi thương hiệu được nêu tên làm mẫu số và cộng đúng 100%, nên AI đang gợi ý ai là thấy ngay. Ba, tách câu hỏi có tên thương hiệu khỏi câu hỏi chỉ nói về ngành hàng: trên mọi bộ câu hỏi chúng tôi đã đo, tỷ lệ xuất hiện khi người dùng gõ tên bạn gần như luôn sát 100% và không nói lên được nhiều; chiến trường thật là bạn có được nêu tên khi người dùng chỉ hỏi về ngành hàng hay không, tỷ lệ này thường chỉ một đến hai phần mười và đó chính là dư địa tăng trưởng (đo được). Benchmark ngành chỉ được công bố khi có từ 5 khách hàng trở lên trong cùng ngành, nên hiện tại benchmark chính là đối thủ của bạn trên thị trường (theo thiết kế). Mọi tỷ lệ đều kèm tử số và mẫu số (theo thiết kế).</div></details>
+      <details class="faq-item"><summary><h3>Nếu chỉ số tăng, làm sao biết đó là nhờ GEO chứ không phải PR, quảng cáo hay dao động tự nhiên của AI?</h3></summary><div class="faq-a">Tóm gọn trong một câu: ghi nhận, xác minh, câu đối chứng, thay đổi công cụ AI gắn nhãn riêng; hiệu ứng ròng chỉ tính khi vượt ngưỡng nhiễu. Bốn cách, chồng lên nhau (theo thiết kế). Một, mỗi lần xuất bản được ghi thành một hành động: URL, ngày, kênh, các câu hỏi nhắm tới; nền tảng tải trang về và xác minh trang đang hoạt động. Hai, sau lần quét theo lịch kế tiếp, báo cáo cho thấy số đo trước và sau theo từng câu hỏi được nhắm tới và từng công cụ AI; những câu hỏi không ai nhắm tới đóng vai trò đối chứng, và dao động của chính nền tảng AI hiện ra ở đó. Ba, thay đổi từ phía công cụ AI (đổi model, chuyển sang tìm kiếm web) được đợt kiểm tra tự động hằng ngày phát hiện, đánh dấu trong báo cáo là thay đổi phương pháp và coi là đường cơ sở mới, không bao giờ tính công cho một hành động nào. Bốn, bằng chứng trực tiếp nhất là trích dẫn: khi công cụ AI trích dẫn chính bài bạn đã ghi, việc quy kết không cần suy luận. Cách làm này đã được tính một lần trên bộ câu hỏi của một khách hàng: sau khi website đăng các bài trùng tên 8 câu hỏi cốt lõi, tỷ lệ xuất hiện của 8 câu đó trên công cụ AI đọc web tăng ròng 37 điểm (đã trừ biến động của 12 câu đối chứng), còn các công cụ AI trả lời từ bộ nhớ huấn luyện là 0; 2.000 lần kiểm định giả dược với câu đối chứng rút ngẫu nhiên cho thấy ngưỡng nhiễu của các công cụ AI có tìm kiếm web khoảng 17 điểm, hiệu ứng ròng phải vượt ngưỡng đó mới được tính (đo được, 8–9/2026). Trên bộ câu hỏi cố định, tỷ lệ xuất hiện tổng thể của các công cụ AI trả lời từ bộ nhớ huấn luyện không đổi suốt 12 tuần; thứ dao động là các công cụ AI có tìm kiếm web (đo được). Về PR và quảng cáo: công cụ AI không thấy màn hình hay vị trí quảng cáo, chỉ thấy trang web, nên chúng chỉ có thể đi vào câu trả lời qua các trang đưa tin, và việc ghi theo kênh giúp tách bạch (theo thiết kế). Con số ròng (nhóm tác động trừ nhóm đối chứng) hiện được tính thủ công; đưa tự động vào báo cáo đang nằm trong lộ trình (lộ trình).</div></details>
+      <details class="faq-item"><summary><h3>Các nền tảng AI bắt đầu bán quảng cáo, có còn cần GEO không?</h3></summary><div class="faq-a">Một câu: vị trí trả phí mua chỗ bên cạnh câu trả lời, GEO làm việc với chính câu trả lời; số đo của chúng tôi chỉ gồm hiện diện tự nhiên. Vẫn cần, và càng cần hơn khi vị trí trả phí xuất hiện. Hiện trạng: ChatGPT thử nghiệm vị trí tài trợ dưới câu trả lời cho người dùng Free và Go tại Mỹ từ tháng 2/2026, OpenAI nói chúng không ảnh hưởng câu trả lời; quảng cáo trong Google AI Overview đã chạy ở 12 nước tiếng Anh (có Indonesia, Malaysia, Philippines, Singapore; chưa có Việt Nam và Thái Lan), nhà quảng cáo không thể từ chối hay nhắm chọn vị trí; Perplexity rút khỏi quảng cáo tháng 2/2026; Claude cam kết không quảng cáo; ứng dụng Gemini chưa có quảng cáo (tài liệu nhà cung cấp, đến tháng 11/2026). Vị trí trả phí là nội dung được gắn nhãn tài trợ, tính tiền theo lượt hiển thị, ngừng ngân sách là biến mất, và nó không thay đổi việc AI gợi ý ai hay trích dẫn ai trong phần thân câu trả lời (tài liệu nhà cung cấp và theo thiết kế). GEO làm việc với chính phần thân đó: được nêu tên, được nói đúng, được trích dẫn, tích lũy trên nhiều công cụ AI và không lên xuống theo ngân sách. Quan hệ giữa hai bên giống SEO và SEM trong tìm kiếm; vị trí trả phí được bán ngay cạnh câu trả lời tự nhiên. Về đo lường, các lần quét của chúng tôi đọc câu trả lời qua giao diện lập trình của công cụ AI, nơi không có các ô quảng cáo dành cho người tiêu dùng, nên số đo mặc nhiên là hiện diện tự nhiên (theo thiết kế); nếu một ngày nền tảng nào mở hiển thị trả phí cho việc đo, chúng tôi sẽ báo cáo thành một cột riêng và không bao giờ trộn vào số đo tự nhiên (lộ trình). Hiện báo cáo chỉ có hiện diện tự nhiên, và ghi rõ như vậy.</div></details>
+      <details class="faq-item"><summary><h3>Tiêu chuẩn đo lường là gì?</h3></summary><div class="faq-a">Một tài liệu công khai (v1.1, tháng 9/2026) định nghĩa mọi chỉ số, thiết kế lấy mẫu, nhãn độ tin cậy, độ phủ trích dẫn (4/5 công cụ AI), đối chiếu với trang công khai của khách hàng, xác minh hành động đã ghi và quy tắc công bố danh sách nguồn. Mọi con số nền tảng hiển thị đều truy được về đó. <a href="https://app.memecmo.ai/standard/MemeCMO_AI_Visibility_Measurement_Standard_v1.1.pdf">Đọc tiêu chuẩn →</a></div></details>
+      <details class="faq-item"><summary><h3>MemeCMO hỗ trợ những công cụ AI và thị trường nào?</h3></summary><div class="faq-a">ChatGPT, Gemini, Perplexity, Claude và trang Google AI Overview thật, định vị theo khu vực. Thị trường: Việt Nam, Thái Lan, Indonesia, Malaysia, Singapore và Philippines bằng ngôn ngữ địa phương, cùng Hoa Kỳ theo từng bang (nhóm 1: California, Texas, Florida, New York), kèm khung luật bang cho ngành chịu quản lý chặt.</div></details>
+      <details class="faq-item"><summary><h3>MemeCMO khác Semrush, Profound hay các công cụ GEO khác thế nào?</h3></summary><div class="faq-a">Hầu hết công cụ GEO dừng ở một bảng điều khiển. MemeCMO đi thêm ba bước. Thứ nhất, mười agent tạo ra sản phẩm bàn giao — câu trả lời chuẩn, JSON-LD, nội dung lấp khoảng trống, đăng tải, bản thảo bách khoa — chỉ từ dữ kiện công khai của bạn. Thứ hai, phần phân tích đi xa hơn điểm số: phân loại công cụ AI theo việc chúng có đọc web hay không, tải và lập hồ sơ các trang được trích dẫn, đối chiếu câu trả lời của AI với chính website của bạn, và đo mọi hành động so với những câu hỏi bạn không tác động. Thứ ba, mọi con số đều theo một tiêu chuẩn đo lường công khai, bằng các ngôn ngữ Đông Nam Á và theo từng bang tại Hoa Kỳ. <a href="/compare/">Bảng so sánh đầy đủ kèm nguồn →</a></div></details>
       </div></details>
     </div>
   </div>
@@ -953,7 +1103,7 @@ footer{margin-top:0}
   <div class="wrap foot">
     <span>© 2027 MemeCMO.ai</span>
     <span><a href="/vi/about/">Về chúng tôi</a> · <a href="/vi/articles/">Bài viết</a> · <a href="https://app.memecmo.ai/pricing?lang=vi">Bảng giá</a> · <a href="https://app.memecmo.ai/mcp?lang=vi">MCP</a> · <a href="https://app.memecmo.ai/api-reference?lang=vi">API</a> · <a href="https://app.memecmo.ai/guide">Hướng dẫn</a> · <a href="https://app.memecmo.ai/demo">Demo</a> · <a href="/compare/">Compare</a> · <a href="/vi/geo-viet-nam/">GEO tại Việt Nam</a> · <a href="https://us.memecmo.ai/">Dòng Hoa Kỳ</a> · <a href="#contact">Liên hệ</a> · <a href="https://app.memecmo.ai/privacy">Privacy</a> · <a href="https://app.memecmo.ai/terms">Terms</a> · <a href="/llms.txt">llms.txt</a> · <a href="#hero">Lên đầu trang ↑</a></span>
-    <span class="legal">MemeCMO Tech Limited · Hong Kong CR No. 80218619<br>Hình ảnh có người trên trang này được tạo bằng AI. Màn hình sản phẩm là ảnh chụp thật.</span>
+    <span class="legal">MemeCMO Tech Limited · Hong Kong CR No. 80218619<br><time datetime="2027-01-01">Cập nhật ngày 1 tháng 1 năm 2027</time><br>Hình ảnh có người trên trang này được tạo bằng AI. Màn hình sản phẩm là ảnh chụp thật.</span>
   </div>
 </footer>
 
