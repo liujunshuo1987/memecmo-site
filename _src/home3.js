@@ -117,7 +117,7 @@ ${c.steps.map(([s, t, p, g], i) => `        <div class="how-step" data-shot="${S
       </div>
       <figure class="board">
         <figcaption>${c.media_t}</figcaption>
-        <ol>${MEDIA.map(([n, v]) => `<li><span>${n}</span><b>${pct(v)}</b><i style="width:${(v / 28 * 100).toFixed(1)}%"></i></li>`).join('')}</ol>
+        <ol>${MEDIA.map(([n, v]) => `<li><span>${n}</span><b>${pct(v.toFixed(1))}</b><i style="width:${(v / 28 * 100).toFixed(1)}%"></i></li>`).join('')}</ol>
         <p class="h3-note">${c.media_src}</p>
         <a class="h3-link" href="${d.hero2.src_href}">${c.media_link}</a>
       </figure>
