@@ -9,8 +9,8 @@
   "ask": "A buyer asks AI",
   "hero_q": "Which packaging suppliers in Vietnam are reliable?",
   "fact_h": "Before buyers know you, AI seldom names you and hardly reads your website.",
-  "fact_a": "of answers named the brand we were measuring.",
-  "fact_b": "of the sources were the brand's own website. The rest were third parties.",
+  "fact_a": "of answers named the brand we were measuring. Seven of the 12 brands were never named.",
+  "fact_b": "of the sources were the brand's own website. For nine of the 12 brands, it was never cited.",
   "fact_link": "Read how we got these two figures",
   "scene_h": "The moments when buyers ask AI",
   "scene_note": "These are sample questions. For a real scan we write them for your market and category.",
@@ -171,7 +171,7 @@
     "We ask, measure and write in that language. English results never stand in for it."
    ]
   ],
-  "fact_src": "Stage: buyers just starting to learn about a category. The whole study covers 12 brands and 3,011 answers with sources, June to October 2026, Vietnam",
+  "fact_src": "Stage: buyers just starting to learn about a category. 12 brands, 404 answers with sources, November and December 2026, Vietnam. Every brand weighs the same.",
   "get": "What you get",
   "gap_h": "Gap articles:<br>buyers ask, and your answer is not there yet.",
   "gap_p": "When AI names a competitor and not you, that question is a gap. We write an article for it, ready for you to review and publish.",
@@ -219,8 +219,8 @@
    ]
   ],
   "media_own": "In your project you see the sources for your own category, with the structure and update date of the pages AI cited.",
-  "media_t": "News and industry media AI cites most in Vietnam",
-  "media_src": "Share of 1,992 answers with sources, 10 brand question sets, 6 industries, September 2026. Ranks are worked out by rule. A place cannot be bought.",
+  "media_t": "Sources AI cites most in Vietnam",
+  "media_src": "Share of answers that cite the source, averaged over 13 brands. 2,746 answers with sources, November and December 2026. Ranks are worked out by rule. A place cannot be bought.",
   "media_link": "See the full Vietnam source list",
   "why_h": "Why you can trust MemeCMO",
   "why": [
@@ -261,7 +261,8 @@
     "A local partner can help with content, media placement and a monthly review. Scope and price are agreed separately."
    ]
   ],
-  "updated": "Updated 1 January 2027"
+  "updated": "Updated 1 January 2027",
+  "media_read": "Facebook is cited more than any newspaper, and almost always by Google AI Overview. Know which AI your buyers use before you choose where to publish."
  },
  "zh": {
   "meta_title": "MemeCMO：看清 AI 怎么说你的品牌，把答案做对",
@@ -273,8 +274,8 @@
   "ask": "买家在问 AI",
   "hero_q": "在越南找包装供应商，哪几家靠得住？",
   "fact_h": "买家还不认识你时，AI 很少提到你，也几乎不读你的官网。",
-  "fact_a": "的回答提到了被测的品牌。",
-  "fact_b": "的来源是品牌自己的官网，其余都来自第三方。",
+  "fact_a": "的回答提到了被测的品牌。12 个品牌里，有 7 个一次都没被提到。",
+  "fact_b": "的来源是品牌自己的官网。12 个品牌里，有 9 个的官网一次都没被引用。",
   "fact_link": "看这两个数字的完整说明",
   "scene_h": "买家在这些时候问 AI",
   "scene_note": "图中为示例问题。正式扫描时，我们按你的市场和品类写题。",
@@ -435,7 +436,7 @@
     "我们用当地语言出题、测量和写内容，不拿英文结果代替。"
    ]
   ],
-  "fact_src": "买家刚开始了解品类的阶段。整项研究覆盖 12 个品牌、3,011 条带引用的回答，2026 年 6 至 10 月，越南",
+  "fact_src": "买家刚开始了解品类的阶段。12 个品牌、404 条带引用的回答，2026 年 11 至 12 月，越南。每个品牌权重相同。",
   "get": "你会拿到",
   "gap_h": "缺口文章：<br>买家在问，网上还没有你的答案。",
   "gap_p": "AI 提到了对手，却没提到你，这道题就是一个缺口。我们为它写一篇可以审阅发布的文章。",
@@ -483,8 +484,8 @@
    ]
   ],
   "media_own": "在你的项目里，看到的是你这个品类的来源，以及被引用网页的结构和更新日期。",
-  "media_t": "AI 在越南最常引用的新闻与行业媒体",
-  "media_src": "占 1,992 条带引用回答的比例，10 个品牌题组，6 个行业，2026 年 9 月。名次由规则算出，不能花钱上榜。",
+  "media_t": "AI 在越南最常引用的来源",
+  "media_src": "引用该来源的回答占比，取 13 个品牌的平均值。2,746 条带引用的回答，2026 年 11 至 12 月。名次由规则算出，不能花钱上榜。",
   "media_link": "看完整的越南来源榜",
   "why_h": "凭什么相信 MemeCMO",
   "why": [
@@ -525,7 +526,8 @@
     "当地伙伴可以协助内容、媒体投放和月度复盘。范围和报价单独商定。"
    ]
   ],
-  "updated": "更新于 2027 年 1 月 1 日"
+  "updated": "更新于 2027 年 1 月 1 日",
+  "media_read": "Facebook 被引用得比任何一家报纸都多，而且几乎都来自 Google AI 概览。先弄清你的买家用哪个 AI，再决定在哪里发布。"
  },
  "zh-hant": {
   "meta_title": "MemeCMO：看清 AI 怎麼說你的品牌，把答案做對",
@@ -537,8 +539,8 @@
   "ask": "買家在問 AI",
   "hero_q": "在越南找包裝供應商，哪幾家靠得住？",
   "fact_h": "買家還不認識你時，AI 很少提到你，也幾乎不讀你的官網。",
-  "fact_a": "的回答提到了被測的品牌。",
-  "fact_b": "的來源是品牌自己的官網，其餘都來自第三方。",
+  "fact_a": "的回答提到了被測的品牌。12 個品牌裡，有 7 個一次都沒被提到。",
+  "fact_b": "的來源是品牌自己的官網。12 個品牌裡，有 9 個的官網一次都沒被引用。",
   "fact_link": "看這兩個數字的完整說明",
   "scene_h": "買家在這些時候問 AI",
   "scene_note": "圖中為示例問題。正式掃描時，我們依你的市場和品類出題。",
@@ -699,7 +701,7 @@
     "我們用當地語言出題、測量和寫內容，不拿英文結果代替。"
    ]
   ],
-  "fact_src": "買家剛開始了解品類的階段。整項研究涵蓋 12 個品牌、3,011 則帶引用的回答，2026 年 6 至 10 月，越南",
+  "fact_src": "買家剛開始了解品類的階段。12 個品牌、404 則附引用的回答，2026 年 11 至 12 月，越南。每個品牌權重相同。",
   "get": "你會拿到",
   "gap_h": "缺口文章：<br>買家在問，網上還沒有你的答案。",
   "gap_p": "AI 提到了對手，卻沒提到你，這道題就是一個缺口。我們為它寫一篇可以審閱發布的文章。",
@@ -747,8 +749,8 @@
    ]
   ],
   "media_own": "在你的專案裡，看到的是你這個品類的來源，以及被引用網頁的結構和更新日期。",
-  "media_t": "AI 在越南最常引用的新聞與產業媒體",
-  "media_src": "占 1,992 則附引用回答的比例，10 個品牌題組，6 個產業，2026 年 9 月。名次由規則算出，不能花錢上榜。",
+  "media_t": "AI 在越南最常引用的來源",
+  "media_src": "引用該來源的回答占比，取 13 個品牌的平均值。2,746 則附引用的回答，2026 年 11 至 12 月。名次由規則算出，不能花錢上榜。",
   "media_link": "看完整的越南來源榜",
   "why_h": "憑什麼相信 MemeCMO",
   "why": [
@@ -789,7 +791,8 @@
     "當地夥伴可以協助內容、媒體投放和月度檢討。範圍和報價另行商定。"
    ]
   ],
-  "updated": "更新於 2027 年 1 月 1 日"
+  "updated": "更新於 2027 年 1 月 1 日",
+  "media_read": "Facebook 被引用得比任何一家報紙都多，而且幾乎都來自 Google AI 概覽。先弄清你的買家用哪個 AI，再決定在哪裡發布。"
  },
  "vi": {
   "meta_title": "MemeCMO: biết AI nói gì về thương hiệu của bạn và sửa cho đúng",
@@ -801,8 +804,8 @@
   "ask": "Người mua hỏi AI",
   "hero_q": "Nhà cung cấp bao bì nào ở Việt Nam đáng tin cậy?",
   "fact_h": "Khi người mua chưa biết đến bạn, AI hiếm khi nhắc tên bạn và gần như không đọc website của bạn.",
-  "fact_a": "câu trả lời có nhắc đến thương hiệu được đo.",
-  "fact_b": "số nguồn là website của chính thương hiệu. Phần còn lại là bên thứ ba.",
+  "fact_a": "câu trả lời có nhắc đến thương hiệu được đo. 7 trong 12 thương hiệu chưa từng được nhắc.",
+  "fact_b": "số nguồn là website của chính thương hiệu. 9 trong 12 thương hiệu có website chưa từng được trích dẫn.",
   "fact_link": "Xem giải thích đầy đủ về hai con số này",
   "scene_h": "Những lúc người mua hỏi AI",
   "scene_note": "Đây là câu hỏi minh họa. Khi quét thật, chúng tôi soạn câu hỏi theo thị trường và ngành hàng của bạn.",
@@ -963,7 +966,7 @@
     "Chúng tôi đặt câu hỏi, đo và viết bằng chính ngôn ngữ đó, không lấy kết quả tiếng Anh thay thế."
    ]
   ],
-  "fact_src": "Giai đoạn người mua mới bắt đầu tìm hiểu ngành hàng. Toàn bộ nghiên cứu gồm 12 thương hiệu và 3.011 câu trả lời có nguồn, tháng 6 đến tháng 10/2026, Việt Nam",
+  "fact_src": "Giai đoạn người mua mới bắt đầu tìm hiểu ngành hàng. 12 thương hiệu, 404 câu trả lời có nguồn, tháng 11 và 12/2026, Việt Nam. Mỗi thương hiệu có trọng số như nhau.",
   "get": "Bạn nhận được",
   "gap_h": "Bài viết lấp khoảng trống:<br>người mua đang hỏi, mà chưa có câu trả lời của bạn.",
   "gap_p": "Khi AI nhắc đến đối thủ mà không nhắc đến bạn, câu hỏi đó là một khoảng trống. Chúng tôi viết một bài cho câu hỏi ấy để bạn duyệt và đăng.",
@@ -994,7 +997,7 @@
    "Thời gian giao hàng",
    "14 ngày, nguồn: cẩm nang sản phẩm, trang 6"
   ],
-  "media_h": "Báo cáo nguồn báo chí T1:<br>AI đang đọc nguồn nào?",
+  "media_h": "Báo cáo nguồn T1:<br>AI đang đọc nguồn nào?",
   "media_p": "AI trả lời dựa trên những trang nó đọc được. Chúng tôi ghi lại từng nguồn được trích dẫn, rồi dùng ba phép thử để chọn ra những nguồn nên ưu tiên trước.",
   "tests": [
    [
@@ -1011,8 +1014,8 @@
    ]
   ],
   "media_own": "Trong dự án của bạn, bạn thấy các nguồn thuộc đúng ngành hàng của mình, cùng cấu trúc và ngày cập nhật của những trang được trích dẫn.",
-  "media_t": "Báo chí và báo ngành được AI trích dẫn nhiều nhất tại Việt Nam",
-  "media_src": "Tỷ lệ trên 1.992 câu trả lời có nguồn, 10 bộ câu hỏi thương hiệu, 6 ngành, tháng 9/2026. Thứ hạng được tính theo quy tắc, không thể mua.",
+  "media_t": "Nguồn được AI trích dẫn nhiều nhất tại Việt Nam",
+  "media_src": "Tỷ lệ câu trả lời trích dẫn nguồn, tính trung bình trên 13 thương hiệu. 2.746 câu trả lời có nguồn, tháng 11 và 12/2026. Thứ hạng được tính theo quy tắc, không thể mua.",
   "media_link": "Xem danh sách nguồn đầy đủ tại Việt Nam",
   "why_h": "Vì sao có thể tin MemeCMO",
   "why": [
@@ -1053,7 +1056,8 @@
     "Đối tác tại địa phương có thể hỗ trợ nội dung, đăng báo và đánh giá hằng tháng. Phạm vi và chi phí được thỏa thuận riêng."
    ]
   ],
-  "updated": "Cập nhật ngày 1 tháng 1 năm 2027"
+  "updated": "Cập nhật ngày 1 tháng 1 năm 2027",
+  "media_read": "Facebook được trích dẫn nhiều hơn bất kỳ tờ báo nào, và gần như luôn bởi Google AI Overview. Hãy biết người mua của bạn dùng AI nào trước khi chọn nơi đăng bài."
  },
  "id": {
   "meta_title": "MemeCMO: ketahui apa kata AI tentang merek Anda, lalu perbaiki jawabannya",
@@ -1065,8 +1069,8 @@
   "ask": "Pembeli bertanya kepada AI",
   "hero_q": "Pemasok kemasan mana di Vietnam yang bisa diandalkan?",
   "fact_h": "Sebelum pembeli mengenal Anda, AI jarang menyebut Anda dan hampir tidak membaca situs web Anda.",
-  "fact_a": "jawaban menyebut merek yang diukur.",
-  "fact_b": "sumber adalah situs web milik merek itu sendiri. Sisanya pihak ketiga.",
+  "fact_a": "jawaban menyebut merek yang diukur. 7 dari 12 merek tidak pernah disebut.",
+  "fact_b": "sumber adalah situs web milik merek itu sendiri. Situs web 9 dari 12 merek tidak pernah dikutip.",
   "fact_link": "Baca penjelasan lengkap kedua angka ini",
   "scene_h": "Saat-saat pembeli bertanya kepada AI",
   "scene_note": "Ini contoh pertanyaan. Untuk pemindaian sebenarnya, kami menyusunnya sesuai pasar dan kategori Anda.",
@@ -1227,7 +1231,7 @@
     "Kami bertanya, mengukur, dan menulis dalam bahasa itu. Hasil bahasa Inggris tidak dipakai sebagai pengganti."
    ]
   ],
-  "fact_src": "Tahap ketika pembeli baru mulai mengenal kategori produk. Seluruh penelitian mencakup 12 merek dan 3.011 jawaban dengan sumber, Juni hingga Oktober 2026, Vietnam",
+  "fact_src": "Tahap ketika pembeli baru mulai mengenal kategori produk. 12 merek, 404 jawaban dengan sumber, November dan Desember 2026, Vietnam. Setiap merek berbobot sama.",
   "get": "Yang Anda terima",
   "gap_h": "Artikel pengisi celah:<br>pembeli bertanya, jawaban Anda belum ada.",
   "gap_p": "Saat AI menyebut pesaing tetapi tidak menyebut Anda, pertanyaan itu adalah celah. Kami menulis artikel untuk menjawabnya, siap Anda tinjau dan terbitkan.",
@@ -1275,8 +1279,8 @@
    ]
   ],
   "media_own": "Di proyek Anda, yang terlihat adalah sumber untuk kategori Anda sendiri, beserta struktur dan tanggal pembaruan halaman yang dikutip.",
-  "media_t": "Media berita dan industri yang paling sering dikutip AI di Vietnam",
-  "media_src": "Persentase dari 1.992 jawaban dengan sumber, 10 set pertanyaan merek, 6 industri, September 2026. Peringkat dihitung dengan aturan dan tidak bisa dibeli.",
+  "media_t": "Sumber yang paling sering dikutip AI di Vietnam",
+  "media_src": "Persentase jawaban yang mengutip sumber tersebut, dirata-ratakan dari 13 merek. 2.746 jawaban dengan sumber, November dan Desember 2026. Peringkat dihitung dengan aturan dan tidak bisa dibeli.",
   "media_link": "Lihat daftar lengkap sumber di Vietnam",
   "why_h": "Mengapa MemeCMO bisa dipercaya",
   "why": [
@@ -1317,7 +1321,8 @@
     "Mitra setempat dapat membantu konten, penempatan media, dan tinjauan bulanan. Cakupan dan biaya disepakati terpisah."
    ]
   ],
-  "updated": "Diperbarui 1 Januari 2027"
+  "updated": "Diperbarui 1 Januari 2027",
+  "media_read": "Facebook lebih sering dikutip daripada surat kabar mana pun, dan hampir selalu oleh Google AI Overview. Ketahui AI mana yang dipakai pembeli Anda sebelum memilih tempat publikasi."
  },
  "th": {
   "meta_title": "MemeCMO: รู้ว่า AI พูดถึงแบรนด์ของคุณอย่างไร แล้วทำคำตอบให้ถูกต้อง",
@@ -1329,8 +1334,8 @@
   "ask": "ผู้ซื้อถาม AI",
   "hero_q": "ซัพพลายเออร์บรรจุภัณฑ์ในเวียดนามเจ้าไหนไว้ใจได้",
   "fact_h": "ก่อนที่ผู้ซื้อจะรู้จักคุณ AI แทบไม่กล่าวถึงคุณ และแทบไม่อ่านเว็บไซต์ของคุณ",
-  "fact_a": "ของคำตอบกล่าวถึงแบรนด์ที่เราวัด",
-  "fact_b": "ของแหล่งข้อมูลเป็นเว็บไซต์ของแบรนด์เอง ที่เหลือเป็นบุคคลที่สาม",
+  "fact_a": "ของคำตอบกล่าวถึงแบรนด์ที่เราวัด 7 จาก 12 แบรนด์ไม่เคยถูกกล่าวถึงเลย",
+  "fact_b": "ของแหล่งข้อมูลเป็นเว็บไซต์ของแบรนด์เอง 9 จาก 12 แบรนด์ไม่เคยถูกอ้างอิงเว็บไซต์ของตนเลย",
   "fact_link": "อ่านคำอธิบายฉบับเต็มของตัวเลขสองค่านี้",
   "scene_h": "ช่วงเวลาที่ผู้ซื้อถาม AI",
   "scene_note": "นี่คือคำถามตัวอย่าง ในการสแกนจริง เราเขียนคำถามตามตลาดและหมวดสินค้าของคุณ",
@@ -1491,7 +1496,7 @@
     "เราถาม วัดผล และเขียนด้วยภาษานั้น ไม่นำผลภาษาอังกฤษมาใช้แทน"
    ]
   ],
-  "fact_src": "ช่วงที่ผู้ซื้อเพิ่งเริ่มทำความรู้จักหมวดสินค้า การศึกษาทั้งหมดครอบคลุม 12 แบรนด์และ 3,011 คำตอบที่มีแหล่งอ้างอิง มิถุนายนถึงตุลาคม 2026 เวียดนาม",
+  "fact_src": "ช่วงที่ผู้ซื้อเพิ่งเริ่มทำความรู้จักหมวดสินค้า 12 แบรนด์ 404 คำตอบที่มีแหล่งอ้างอิง พฤศจิกายนและธันวาคม 2026 เวียดนาม ทุกแบรนด์มีน้ำหนักเท่ากัน",
   "get": "สิ่งที่คุณจะได้รับ",
   "gap_h": "บทความเติมช่องว่าง:<br>ผู้ซื้อกำลังถาม แต่ยังไม่มีคำตอบของคุณ",
   "gap_p": "เมื่อ AI กล่าวถึงคู่แข่งแต่ไม่กล่าวถึงคุณ คำถามนั้นคือช่องว่าง เราเขียนบทความเพื่อตอบคำถามนั้น ให้คุณตรวจทานและเผยแพร่",
@@ -1539,8 +1544,8 @@
    ]
   ],
   "media_own": "ในโปรเจกต์ของคุณ คุณจะเห็นแหล่งข้อมูลของหมวดสินค้าคุณเอง พร้อมโครงสร้างและวันที่อัปเดตของหน้าที่ถูกอ้างอิง",
-  "media_t": "สื่อข่าวและสื่ออุตสาหกรรมที่ AI อ้างอิงมากที่สุดในเวียดนาม",
-  "media_src": "สัดส่วนจาก 1,992 คำตอบที่มีแหล่งอ้างอิง 10 ชุดคำถามแบรนด์ 6 อุตสาหกรรม กันยายน 2026 อันดับคำนวณตามกฎและซื้อไม่ได้",
+  "media_t": "แหล่งที่ AI อ้างอิงมากที่สุดในเวียดนาม",
+  "media_src": "สัดส่วนคำตอบที่อ้างอิงแหล่งนั้น เฉลี่ยจาก 13 แบรนด์ 2,746 คำตอบที่มีแหล่งอ้างอิง พฤศจิกายนและธันวาคม 2026 อันดับคำนวณตามกฎและซื้อไม่ได้",
   "media_link": "ดูรายชื่อแหล่งข้อมูลเวียดนามฉบับเต็ม",
   "why_h": "ทำไมจึงเชื่อถือ MemeCMO ได้",
   "why": [
@@ -1581,7 +1586,8 @@
     "พาร์ตเนอร์ในพื้นที่ช่วยเรื่องเนื้อหา การลงสื่อ และการทบทวนรายเดือนได้ ขอบเขตและราคาตกลงแยกกัน"
    ]
   ],
-  "updated": "อัปเดตเมื่อ 1 มกราคม 2027"
+  "updated": "อัปเดตเมื่อ 1 มกราคม 2027",
+  "media_read": "Facebook ถูกอ้างอิงมากกว่าหนังสือพิมพ์ทุกฉบับ และเกือบทั้งหมดมาจาก Google AI Overview ควรรู้ก่อนว่าผู้ซื้อของคุณใช้ AI ตัวไหน แล้วค่อยเลือกว่าจะเผยแพร่ที่ใด"
  },
  "fil": {
   "meta_title": "MemeCMO: alamin ang sinasabi ng AI tungkol sa brand mo, at itama ang sagot",
@@ -1593,8 +1599,8 @@
   "ask": "Nagtatanong ang mamimili sa AI",
   "hero_q": "Aling mga supplier ng packaging sa Vietnam ang maaasahan?",
   "fact_h": "Bago ka makilala ng mamimili, bihira kang banggitin ng AI at halos hindi nito binabasa ang website mo.",
-  "fact_a": "ng mga sagot ang bumanggit sa brand na sinusukat.",
-  "fact_b": "ng mga source ang sariling website ng brand. Third party ang lahat ng iba pa.",
+  "fact_a": "ng mga sagot ang bumanggit sa brand na sinusukat. 7 sa 12 brand ang hindi nabanggit kahit minsan.",
+  "fact_b": "ng mga source ang sariling website ng brand. Sa 9 sa 12 brand, hindi ito na-cite kahit minsan.",
   "fact_link": "Basahin ang buong paliwanag sa dalawang numerong ito",
   "scene_h": "Mga sandaling nagtatanong ang mamimili sa AI",
   "scene_note": "Mga halimbawang tanong ito. Sa totoong scan, isinusulat namin ang mga tanong ayon sa iyong market at kategorya.",
@@ -1755,7 +1761,7 @@
     "Nagtatanong, sumusukat, at nagsusulat kami sa wikang iyon. Hindi namin ginagamit na pamalit dito ang mga resulta sa Ingles."
    ]
   ],
-  "fact_src": "Yugto kung kailan nagsisimula pa lang kilalanin ng mamimili ang kategorya. Saklaw ng buong pag-aaral ang 12 brand at 3,011 sagot na may source, Hunyo hanggang Oktubre 2026, Vietnam",
+  "fact_src": "Yugto kung kailan nagsisimula pa lang kilalanin ng mamimili ang kategorya. 12 brand, 404 sagot na may source, Nobyembre at Disyembre 2026, Vietnam. Pantay ang bigat ng bawat brand.",
   "get": "Ang matatanggap mo",
   "gap_h": "Mga artikulong pampuno sa puwang:<br>nagtatanong ang mamimili, wala pa ang sagot mo.",
   "gap_p": "Kapag binanggit ng AI ang kakumpitensya pero hindi ikaw, puwang ang tanong na iyon. Sumusulat kami ng artikulo para dito na puwede mong suriin at ilathala.",
@@ -1803,8 +1809,8 @@
    ]
   ],
   "media_own": "Sa proyekto mo, makikita ang mga source para sa sarili mong kategorya, kasama ang estruktura at petsa ng update ng mga pahinang na-cite.",
-  "media_t": "Mga news at industry media na pinakamadalas i-cite ng AI sa Vietnam",
-  "media_src": "Porsiyento ng 1,992 sagot na may source, 10 set ng tanong ng brand, 6 na industriya, Setyembre 2026. Kinukuwenta ang ranggo ayon sa tuntunin at hindi ito nabibili.",
+  "media_t": "Mga source na pinakamadalas i-cite ng AI sa Vietnam",
+  "media_src": "Porsiyento ng mga sagot na nag-cite sa source, average ng 13 brand. 2,746 sagot na may source, Nobyembre at Disyembre 2026. Kinukuwenta ang ranggo ayon sa tuntunin at hindi ito nabibili.",
   "media_link": "Tingnan ang buong listahan ng source sa Vietnam",
   "why_h": "Bakit mapagkakatiwalaan ang MemeCMO",
   "why": [
@@ -1845,7 +1851,8 @@
     "Puwedeng tumulong ang lokal na partner sa content, media placement, at buwanang pagsusuri. Hiwalay na pinagkakasunduan ang saklaw at presyo."
    ]
   ],
-  "updated": "In-update noong Enero 1, 2027"
+  "updated": "In-update noong Enero 1, 2027",
+  "media_read": "Mas madalas i-cite ang Facebook kaysa alinmang pahayagan, at halos palaging ng Google AI Overview. Alamin muna kung aling AI ang ginagamit ng mga mamimili mo bago pumili kung saan maglalathala."
  },
  "ms": {
   "meta_title": "MemeCMO: ketahui apa kata AI tentang jenama anda, dan betulkan jawapannya",
@@ -1857,8 +1864,8 @@
   "ask": "Pembeli bertanya kepada AI",
   "hero_q": "Pembekal pembungkusan mana di Vietnam yang boleh dipercayai?",
   "fact_h": "Sebelum pembeli mengenali anda, AI jarang menyebut anda dan hampir tidak membaca laman web anda.",
-  "fact_a": "jawapan menyebut jenama yang diukur.",
-  "fact_b": "sumber ialah laman web jenama itu sendiri. Selebihnya pihak ketiga.",
+  "fact_a": "jawapan menyebut jenama yang diukur. 7 daripada 12 jenama tidak pernah disebut.",
+  "fact_b": "sumber ialah laman web jenama itu sendiri. Laman web 9 daripada 12 jenama tidak pernah dipetik.",
   "fact_link": "Baca penjelasan penuh tentang dua angka ini",
   "scene_h": "Saat pembeli bertanya kepada AI",
   "scene_note": "Ini contoh soalan. Untuk imbasan sebenar, kami menulis soalan mengikut pasaran dan kategori anda.",
@@ -2019,7 +2026,7 @@
     "Kami bertanya, mengukur dan menulis dalam bahasa itu. Hasil bahasa Inggeris tidak dijadikan pengganti."
    ]
   ],
-  "fact_src": "Peringkat pembeli baru mula mengenali kategori produk. Keseluruhan kajian meliputi 12 jenama dan 3,011 jawapan bersumber, Jun hingga Oktober 2026, Vietnam",
+  "fact_src": "Peringkat pembeli baru mula mengenali kategori produk. 12 jenama, 404 jawapan bersumber, November dan Disember 2026, Vietnam. Setiap jenama mempunyai pemberat yang sama.",
   "get": "Apa yang anda terima",
   "gap_h": "Artikel pengisi jurang:<br>pembeli bertanya, jawapan anda belum ada.",
   "gap_p": "Apabila AI menyebut pesaing tetapi tidak menyebut anda, soalan itu ialah satu jurang. Kami menulis artikel untuk menjawabnya, sedia untuk anda semak dan terbitkan.",
@@ -2067,8 +2074,8 @@
    ]
   ],
   "media_own": "Dalam projek anda, yang dipaparkan ialah sumber bagi kategori anda sendiri, berserta struktur dan tarikh kemas kini halaman yang dipetik.",
-  "media_t": "Media berita dan industri yang paling kerap dipetik AI di Vietnam",
-  "media_src": "Peratusan daripada 1,992 jawapan bersumber, 10 set soalan jenama, 6 industri, September 2026. Kedudukan dikira mengikut peraturan dan tidak boleh dibeli.",
+  "media_t": "Sumber yang paling kerap dipetik AI di Vietnam",
+  "media_src": "Peratusan jawapan yang memetik sumber itu, purata bagi 13 jenama. 2,746 jawapan bersumber, November dan Disember 2026. Kedudukan dikira mengikut peraturan dan tidak boleh dibeli.",
   "media_link": "Lihat senarai penuh sumber di Vietnam",
   "why_h": "Mengapa MemeCMO boleh dipercayai",
   "why": [
@@ -2109,6 +2116,7 @@
     "Rakan kongsi tempatan boleh membantu dari segi kandungan, penempatan media dan semakan bulanan. Skop dan harga dipersetujui secara berasingan."
    ]
   ],
-  "updated": "Dikemas kini pada 1 Januari 2027"
+  "updated": "Dikemas kini pada 1 Januari 2027",
+  "media_read": "Facebook lebih kerap dipetik berbanding mana-mana akhbar, dan hampir selalu oleh Google AI Overview. Ketahui AI yang digunakan pembeli anda sebelum memilih tempat untuk menerbitkan."
  }
 }

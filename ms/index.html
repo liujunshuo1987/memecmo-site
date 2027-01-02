@@ -127,7 +127,7 @@
   "name": "MemeCMO: ketahui apa kata AI tentang jenama anda, dan betulkan jawapannya",
   "description": "MemeCMO mengukur cara ChatGPT, Gemini, Perplexity, Claude dan Google AI Overview menjawab pembeli serta halaman yang dibacanya, membina korpus jenama yang dipercayai daripada fakta yang telah anda terbitkan, dan menyemak sama ada jawapan itu berubah.",
   "inLanguage": "ms",
-  "dateModified": "2027-01-01",
+  "dateModified": "2027-01-02",
   "isPartOf": {
     "@id": "https://memecmo.ai/#website"
   },
@@ -715,6 +715,7 @@ html[lang^="zh"] :is(.h3-t,.pain-g h3,.draft .dq){word-break:keep-all;overflow-w
 .board li b{font-size:22px;font-variant-numeric:tabular-nums}
 .board li i{grid-column:1/3;height:10px;background:var(--brand);border-radius:2px}
 .board .h3-note{margin:12px 0 18px;line-height:1.6}
+.med-read{margin:18px 0 0;font-weight:600;line-height:1.6}
 .med-own{font-size:17px;font-weight:600;line-height:1.65;margin-top:48px;padding-top:24px;border-top:2px solid var(--ink)}
 /* why, care */
 .why-g{display:grid;grid-template-columns:1fr 1fr;gap:44px 72px;margin-top:48px}
@@ -897,10 +898,10 @@ footer{margin-top:0}
   <div class="wrap">
     <h2 class="h3-t">Sebelum pembeli mengenali anda, AI jarang menyebut anda dan hampir tidak membaca laman web anda.</h2>
     <div class="fact-row">
-      <div class="fact"><b>3.9%</b><p>jawapan menyebut jenama yang diukur.</p></div>
-      <div class="fact"><b>0.7%</b><p>sumber ialah laman web jenama itu sendiri. Selebihnya pihak ketiga.</p></div>
+      <div class="fact"><b>12%</b><p>jawapan menyebut jenama yang diukur. 7 daripada 12 jenama tidak pernah disebut.</p></div>
+      <div class="fact"><b>1.5%</b><p>sumber ialah laman web jenama itu sendiri. Laman web 9 daripada 12 jenama tidak pernah dipetik.</p></div>
     </div>
-    <p class="fact-src">Peringkat pembeli baru mula mengenali kategori produk. Keseluruhan kajian meliputi 12 jenama dan 3,011 jawapan bersumber, Jun hingga Oktober 2026, Vietnam</p>
+    <p class="fact-src">Peringkat pembeli baru mula mengenali kategori produk. 12 jenama, 404 jawapan bersumber, November dan Disember 2026, Vietnam. Setiap jenama mempunyai pemberat yang sama.</p>
     <a class="h3-link" href="/geo-vietnam/">Baca penjelasan penuh tentang dua angka ini</a>
   </div>
 </section>
@@ -967,12 +968,13 @@ footer{margin-top:0}
       <div>
         <h2 class="h3-t">Laporan media T1:<br>siapa yang dibaca AI?</h2>
         <p class="h3-p">AI membina jawapan daripada halaman yang dibacanya. Kami merekodkan setiap sumber yang dipetik, kemudian menggunakan tiga ujian untuk memilih sumber yang wajar didahulukan.</p>
+        <p class="med-read">Facebook lebih kerap dipetik berbanding mana-mana akhbar, dan hampir selalu oleh Google AI Overview. Ketahui AI yang digunakan pembeli anda sebelum memilih tempat untuk menerbitkan.</p>
         <dl class="tests"><div><dt>Cukup kerap</dt><dd>dipetik dalam sekurang-kurangnya 40 jawapan</dd></div><div><dt>Cukup luas</dt><dd>dipetik oleh sekurang-kurangnya dua enjin AI</dd></div><div><dt>Cukup stabil</dt><dd>muncul dalam kedua-dua separuh tempoh, 30 hari setiap satu</dd></div></dl>
       </div>
       <figure class="board">
-        <figcaption>Media berita dan industri yang paling kerap dipetik AI di Vietnam</figcaption>
-        <ol><li><span>vnexpress.net</span><b>19.2%</b><i style="width:96.0%"></i></li><li><span>brandsvietnam.com</span><b>12.1%</b><i style="width:60.5%"></i></li><li><span>vietnam.vn</span><b>11.3%</b><i style="width:56.5%"></i></li><li><span>cafef.vn</span><b>10.4%</b><i style="width:52.0%"></i></li></ol>
-        <p class="h3-note">Peratusan daripada 1,992 jawapan bersumber, 10 set soalan jenama, 6 industri, September 2026. Kedudukan dikira mengikut peraturan dan tidak boleh dibeli.</p>
+        <figcaption>Sumber yang paling kerap dipetik AI di Vietnam</figcaption>
+        <ol><li><span>facebook.com</span><b>26.6%</b><i style="width:95.0%"></i></li><li><span>youtube.com</span><b>6.3%</b><i style="width:22.5%"></i></li><li><span>dantri.com.vn</span><b>5%</b><i style="width:17.9%"></i></li><li><span>vnexpress.net</span><b>3.1%</b><i style="width:11.1%"></i></li></ol>
+        <p class="h3-note">Peratusan jawapan yang memetik sumber itu, purata bagi 13 jenama. 2,746 jawapan bersumber, November dan Disember 2026. Kedudukan dikira mengikut peraturan dan tidak boleh dibeli.</p>
         <a class="h3-link" href="https://app.memecmo.ai/sources/vietnam">Lihat senarai penuh sumber di Vietnam</a>
       </figure>
     </div>
@@ -1103,7 +1105,7 @@ footer{margin-top:0}
   <div class="wrap foot">
     <span>© 2027 MemeCMO.ai</span>
     <span><a href="/ms/about/">Tentang kami</a> · <a href="/ms/articles/">Artikel</a> · <a href="https://app.memecmo.ai/pricing?lang=en">Harga</a> · <a href="https://app.memecmo.ai/mcp?lang=en">MCP</a> · <a href="https://app.memecmo.ai/api-reference?lang=en">API</a> · <a href="https://app.memecmo.ai/guide">Panduan</a> · <a href="https://app.memecmo.ai/demo">Demo</a> · <a href="/compare/">Compare</a> · <a href="/geo-vietnam/">GEO in Vietnam</a> · <a href="https://us.memecmo.ai/">Barisan produk AS</a> · <a href="#contact">Hubungi</a> · <a href="https://app.memecmo.ai/privacy">Privacy</a> · <a href="https://app.memecmo.ai/terms">Terms</a> · <a href="/llms.txt">llms.txt</a> · <a href="#hero">Kembali ke atas ↑</a></span>
-    <span class="legal">MemeCMO Tech Limited · Hong Kong CR No. 80218619<br><time datetime="2027-01-01">Dikemas kini pada 1 Januari 2027</time><br>Gambar orang di halaman ini dijana dengan AI. Skrin produk ialah tangkapan skrin sebenar.</span>
+    <span class="legal">MemeCMO Tech Limited · Hong Kong CR No. 80218619<br><time datetime="2027-01-02">Dikemas kini pada 1 Januari 2027</time><br>Gambar orang di halaman ini dijana dengan AI. Skrin produk ialah tangkapan skrin sebenar.</span>
   </div>
 </footer>
 

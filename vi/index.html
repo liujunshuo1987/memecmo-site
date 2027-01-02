@@ -127,7 +127,7 @@
   "name": "MemeCMO: biết AI nói gì về thương hiệu của bạn và sửa cho đúng",
   "description": "MemeCMO đo cách ChatGPT, Gemini, Perplexity, Claude và Google AI Overview trả lời người mua và những trang chúng đọc, xây kho dữ liệu thương hiệu đáng tin từ thông tin bạn đã công bố, rồi kiểm tra câu trả lời có thay đổi hay không.",
   "inLanguage": "vi",
-  "dateModified": "2027-01-01",
+  "dateModified": "2027-01-02",
   "isPartOf": {
     "@id": "https://memecmo.ai/#website"
   },
@@ -715,6 +715,7 @@ html[lang^="zh"] :is(.h3-t,.pain-g h3,.draft .dq){word-break:keep-all;overflow-w
 .board li b{font-size:22px;font-variant-numeric:tabular-nums}
 .board li i{grid-column:1/3;height:10px;background:var(--brand);border-radius:2px}
 .board .h3-note{margin:12px 0 18px;line-height:1.6}
+.med-read{margin:18px 0 0;font-weight:600;line-height:1.6}
 .med-own{font-size:17px;font-weight:600;line-height:1.65;margin-top:48px;padding-top:24px;border-top:2px solid var(--ink)}
 /* why, care */
 .why-g{display:grid;grid-template-columns:1fr 1fr;gap:44px 72px;margin-top:48px}
@@ -897,10 +898,10 @@ footer{margin-top:0}
   <div class="wrap">
     <h2 class="h3-t">Khi người mua chưa biết đến bạn, AI hiếm khi nhắc tên bạn và gần như không đọc website của bạn.</h2>
     <div class="fact-row">
-      <div class="fact"><b>3,9%</b><p>câu trả lời có nhắc đến thương hiệu được đo.</p></div>
-      <div class="fact"><b>0,7%</b><p>số nguồn là website của chính thương hiệu. Phần còn lại là bên thứ ba.</p></div>
+      <div class="fact"><b>12%</b><p>câu trả lời có nhắc đến thương hiệu được đo. 7 trong 12 thương hiệu chưa từng được nhắc.</p></div>
+      <div class="fact"><b>1,5%</b><p>số nguồn là website của chính thương hiệu. 9 trong 12 thương hiệu có website chưa từng được trích dẫn.</p></div>
     </div>
-    <p class="fact-src">Giai đoạn người mua mới bắt đầu tìm hiểu ngành hàng. Toàn bộ nghiên cứu gồm 12 thương hiệu và 3.011 câu trả lời có nguồn, tháng 6 đến tháng 10/2026, Việt Nam</p>
+    <p class="fact-src">Giai đoạn người mua mới bắt đầu tìm hiểu ngành hàng. 12 thương hiệu, 404 câu trả lời có nguồn, tháng 11 và 12/2026, Việt Nam. Mỗi thương hiệu có trọng số như nhau.</p>
     <a class="h3-link" href="/vi/geo-viet-nam/">Xem giải thích đầy đủ về hai con số này</a>
   </div>
 </section>
@@ -965,14 +966,15 @@ footer{margin-top:0}
   <div class="wrap">
     <div class="med">
       <div>
-        <h2 class="h3-t">Báo cáo nguồn báo chí T1:<br>AI đang đọc nguồn nào?</h2>
+        <h2 class="h3-t">Báo cáo nguồn T1:<br>AI đang đọc nguồn nào?</h2>
         <p class="h3-p">AI trả lời dựa trên những trang nó đọc được. Chúng tôi ghi lại từng nguồn được trích dẫn, rồi dùng ba phép thử để chọn ra những nguồn nên ưu tiên trước.</p>
+        <p class="med-read">Facebook được trích dẫn nhiều hơn bất kỳ tờ báo nào, và gần như luôn bởi Google AI Overview. Hãy biết người mua của bạn dùng AI nào trước khi chọn nơi đăng bài.</p>
         <dl class="tests"><div><dt>Đủ nhiều</dt><dd>được trích dẫn trong ít nhất 40 câu trả lời</dd></div><div><dt>Đủ rộng</dt><dd>được ít nhất hai công cụ AI trích dẫn</dd></div><div><dt>Đủ ổn định</dt><dd>có mặt trong cả hai nửa kỳ, mỗi nửa 30 ngày</dd></div></dl>
       </div>
       <figure class="board">
-        <figcaption>Báo chí và báo ngành được AI trích dẫn nhiều nhất tại Việt Nam</figcaption>
-        <ol><li><span>vnexpress.net</span><b>19,2%</b><i style="width:96.0%"></i></li><li><span>brandsvietnam.com</span><b>12,1%</b><i style="width:60.5%"></i></li><li><span>vietnam.vn</span><b>11,3%</b><i style="width:56.5%"></i></li><li><span>cafef.vn</span><b>10,4%</b><i style="width:52.0%"></i></li></ol>
-        <p class="h3-note">Tỷ lệ trên 1.992 câu trả lời có nguồn, 10 bộ câu hỏi thương hiệu, 6 ngành, tháng 9/2026. Thứ hạng được tính theo quy tắc, không thể mua.</p>
+        <figcaption>Nguồn được AI trích dẫn nhiều nhất tại Việt Nam</figcaption>
+        <ol><li><span>facebook.com</span><b>26,6%</b><i style="width:95.0%"></i></li><li><span>youtube.com</span><b>6,3%</b><i style="width:22.5%"></i></li><li><span>dantri.com.vn</span><b>5%</b><i style="width:17.9%"></i></li><li><span>vnexpress.net</span><b>3,1%</b><i style="width:11.1%"></i></li></ol>
+        <p class="h3-note">Tỷ lệ câu trả lời trích dẫn nguồn, tính trung bình trên 13 thương hiệu. 2.746 câu trả lời có nguồn, tháng 11 và 12/2026. Thứ hạng được tính theo quy tắc, không thể mua.</p>
         <a class="h3-link" href="https://app.memecmo.ai/sources/vietnam/vi">Xem danh sách nguồn đầy đủ tại Việt Nam</a>
       </figure>
     </div>
@@ -1103,7 +1105,7 @@ footer{margin-top:0}
   <div class="wrap foot">
     <span>© 2027 MemeCMO.ai</span>
     <span><a href="/vi/about/">Về chúng tôi</a> · <a href="/vi/articles/">Bài viết</a> · <a href="https://app.memecmo.ai/pricing?lang=vi">Bảng giá</a> · <a href="https://app.memecmo.ai/mcp?lang=vi">MCP</a> · <a href="https://app.memecmo.ai/api-reference?lang=vi">API</a> · <a href="https://app.memecmo.ai/guide">Hướng dẫn</a> · <a href="https://app.memecmo.ai/demo">Demo</a> · <a href="/compare/">Compare</a> · <a href="/vi/geo-viet-nam/">GEO tại Việt Nam</a> · <a href="https://us.memecmo.ai/">Dòng Hoa Kỳ</a> · <a href="#contact">Liên hệ</a> · <a href="https://app.memecmo.ai/privacy">Privacy</a> · <a href="https://app.memecmo.ai/terms">Terms</a> · <a href="/llms.txt">llms.txt</a> · <a href="#hero">Lên đầu trang ↑</a></span>
-    <span class="legal">MemeCMO Tech Limited · Hong Kong CR No. 80218619<br><time datetime="2027-01-01">Cập nhật ngày 1 tháng 1 năm 2027</time><br>Hình ảnh có người trên trang này được tạo bằng AI. Màn hình sản phẩm là ảnh chụp thật.</span>
+    <span class="legal">MemeCMO Tech Limited · Hong Kong CR No. 80218619<br><time datetime="2027-01-02">Cập nhật ngày 1 tháng 1 năm 2027</time><br>Hình ảnh có người trên trang này được tạo bằng AI. Màn hình sản phẩm là ảnh chụp thật.</span>
   </div>
 </footer>
 

@@ -19,19 +19,18 @@ import sitenav
 
 URL = SITE + '/vi/doi-tac-truyen-thong/'
 PATH = 'vi/doi-tac-truyen-thong'
-UPDATED = '2026-10-21'
+PUBLISHED, UPDATED = '2026-10-21', '2027-01-02'
 CONTACT = 'mailto:samchan@memecmo.ai?subject=' + quote('Hợp tác truyền thông · MemeCMO')
 
-# September 2026 public list: 1,992 cited AI answers, 10 brand panels, 6 industries, 4 engines.
-BASE = 1992
-OUTLETS = [('vnexpress.net', 382), ('brandsvietnam.com', 241), ('vietnam.vn', 226), ('cafef.vn', 208)]
+# News sites on the public list, December 2026 edition: share averaged over 13 brands, answers citing the site.
+OUTLETS = [('dantri.com.vn', 5.0, 53), ('tuoitre.vn', 3.2, 35), ('vnexpress.net', 3.1, 132), ('vietnamnet.vn', 1.8, 32)]
 
 TITLE = 'Đề xuất hợp tác cho báo chí Việt Nam: cùng xây GEO'
 DESC = ('Báo chí Việt Nam đã là nguồn mà ChatGPT, Gemini, Perplexity và Google AI Overview trích dẫn. '
         'MemeCMO đề xuất với các tòa soạn: báo cáo trích dẫn hằng tháng, báo cáo nguồn tin đồng thương hiệu, '
         'tập huấn và báo cáo hiệu quả — độc lập biên tập, không mua bài, không bán thứ hạng AI.')
 LEAD = ('Khi người mua hỏi trợ lý AI nên chọn sản phẩm hay dịch vụ nào, AI trả lời dựa trên những gì nó đọc được — '
-        'và báo chí Việt Nam nằm trong số nguồn được trích dẫn nhiều nhất. Chúng tôi đo được điều đó hằng tháng. '
+        'và báo chí Việt Nam nằm trong số nguồn được trích dẫn. Chúng tôi đo được điều đó. '
         'Trang này tóm tắt đề xuất của MemeCMO gửi các tòa soạn: cùng xây GEO (tối ưu hiển thị trên công cụ AI) '
         'mà vẫn giữ nguyên độc lập biên tập.')
 
@@ -74,11 +73,11 @@ FAQ = [
      'MemeCMO đề xuất các tòa soạn cùng xây GEO (tối ưu hiển thị trên công cụ AI): MemeCMO đo cách ChatGPT, Gemini, Perplexity, Claude và Google AI Overview trích dẫn báo chí, '
      'gửi tòa soạn báo cáo trích dẫn hằng tháng, báo cáo nguồn tin đồng thương hiệu, tập huấn và báo cáo hiệu quả. Tòa soạn giữ toàn quyền biên tập.'),
     ('Báo nào được AI trích dẫn nhiều nhất tại Việt Nam?',
-     'Theo danh sách công khai tháng 9/2026 của MemeCMO (%s câu trả lời AI có trích dẫn, 10 bảng thương hiệu, 6 ngành, 4 công cụ AI): %s.'
-     % ('{:,}'.format(BASE).replace(',', '.'), '; '.join('%s được trích dẫn trong %s câu trả lời' % (d, pct(n * 100.0 / BASE, 'vi')) for d, n in OUTLETS))),
+     'Theo danh sách công khai tháng 12/2026 của MemeCMO (2.746 câu trả lời AI có nguồn, trung bình trên 13 thương hiệu): %s.'
+     % '; '.join('%s được trích dẫn trong %s câu trả lời' % (d, pct(v, 'vi')) for d, v, _ in OUTLETS)),
     ('Vì sao báo chí quan trọng với GEO?',
-     'Trong phép đo của MemeCMO trên 12 thương hiệu tại Việt Nam (3.011 câu trả lời AI có trích dẫn, tháng 6–10/2026), khi người mua chưa biết thương hiệu, '
-     'website của chính thương hiệu chỉ chiếm %s nguồn AI đọc; phần còn lại đến từ bên thứ ba, trong đó có báo chí.' % pct(DISC[2], 'vi')),
+     'Trong phép đo của MemeCMO trên 12 thương hiệu tại Việt Nam (tháng 11 và 12/2026), khi người mua chưa biết thương hiệu, '
+     'website của chính thương hiệu chỉ chiếm %s nguồn AI trích dẫn; phần còn lại đến từ bên thứ ba, trong đó có báo chí.' % pct(DISC[2], 'vi')),
     ('Tòa soạn nhận được gì khi hợp tác với MemeCMO?',
      ' '.join('%s: %s' % (a, b) for a, b in PARTNER_GETS)),
     ('MemeCMO có mua bài hay bán thứ hạng trên AI không?',
@@ -104,14 +103,14 @@ def page():
     g = GUIDE['vi']
     ld = [
         {'@context': 'https://schema.org', '@type': 'Article', '@id': URL + '#article', 'headline': TITLE,
-         'description': DESC, 'inLanguage': 'vi', 'url': URL, 'datePublished': UPDATED, 'dateModified': UPDATED,
+         'description': DESC, 'inLanguage': 'vi', 'url': URL, 'datePublished': PUBLISHED, 'dateModified': UPDATED,
          'author': {'@id': SITE + '/#org'}, 'publisher': {'@id': SITE + '/#org'},
          'about': 'Hợp tác giữa báo chí và đo lường GEO tại Việt Nam'},
         {'@context': 'https://schema.org', '@type': 'FAQPage', 'inLanguage': 'vi',
          'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in FAQ]},
     ]
-    outlets = ''.join('<tr><td>%s</td><td class="num">%s</td><td class="num">%s / %s</td></tr>' % (
-        e(d), pct(n * 100.0 / BASE, 'vi'), n, '{:,}'.format(BASE).replace(',', '.')) for d, n in OUTLETS)
+    outlets = ''.join('<tr><td>%s</td><td class="num">%s</td><td class="num">%s</td></tr>' % (
+        e(d), pct(v, 'vi'), n) for d, v, n in OUTLETS)
     stages = ''.join('<tr%s><td>%s</td><td class="num">%s</td></tr>' % (
         ' class="hi"' if s == 'discovery' else '', e(g['stage_names'][s]), pct(o, 'vi')) for s, _, o in STAGES)
     reads = ''.join('<li><b>%s:</b> %s</li>' % (e(a), e(b)) for a, b in STAGE_READS)
@@ -145,13 +144,13 @@ def page():
 <div class="kicker">Việt Nam · Dành cho tòa soạn</div>
 <h1>Đề xuất hợp tác cho báo chí: cùng xây GEO tại Việt Nam</h1>
 <p class="lead">%(lead)s</p>
-<h2>Báo chí Việt Nam đã là nguồn hàng đầu của AI</h2>
-<div class="card"><p style="margin:0">Tỷ lệ câu trả lời AI có trích dẫn nhắc tới từng tờ báo, tháng 9/2026.</p>
+<h2>AI trích dẫn báo chí Việt Nam ở mức nào</h2>
+<div class="card"><p style="margin:0">Tỷ lệ câu trả lời AI trích dẫn từng tờ báo, tính trung bình trên 13 thương hiệu, tháng 11 và 12/2026.</p>
 <table><thead><tr><th>Báo</th><th>Tỷ lệ câu trả lời</th><th>Số câu trả lời</th></tr></thead><tbody>%(outlets)s</tbody></table>
-<p class="note">Nguồn: danh sách công khai hằng tháng của MemeCMO — 10 bảng thương hiệu, 6 ngành, 4 công cụ AI. Một câu trả lời có thể trích dẫn nhiều báo nên các tỷ lệ không cộng thành 100%%.</p></div>
+<p class="note">Nguồn: danh sách công khai của MemeCMO, kỳ tháng 12/2026, 2.746 câu trả lời có nguồn. Số liệu này thay cho số liệu tháng 9/2026 đăng trước đây. Một câu trả lời có thể trích dẫn nhiều báo nên các tỷ lệ không cộng thành 100%%.</p></div>
 <h2>AI đọc ở đâu thay đổi theo hành trình mua</h2>
 <ul class="plain">%(reads)s</ul>
-<div class="card"><p style="margin:0">Trên 12 thương hiệu chúng tôi đo tại Việt Nam (3.011 câu trả lời AI có trích dẫn, tháng 6–10/2026), website của chính thương hiệu chỉ chiếm <b>%(disc)s</b> nguồn AI đọc khi người mua chưa biết thương hiệu. Phần còn lại là bên thứ ba — trong đó có báo chí.</p>
+<div class="card"><p style="margin:0">Trên 12 thương hiệu chúng tôi đo tại Việt Nam (tháng 11 và 12/2026), website của chính thương hiệu chỉ chiếm <b>%(disc)s</b> nguồn AI trích dẫn khi người mua chưa biết thương hiệu. Phần còn lại là bên thứ ba — trong đó có báo chí.</p>
 <table><thead><tr><th>%(sh0)s</th><th>%(sh2)s</th></tr></thead><tbody>%(stages)s</tbody></table></div>
 <h2>Quý báo nhận được</h2>
 %(partner)s
@@ -164,8 +163,8 @@ def page():
 <a class="cta" href="%(contact)s">Liên hệ hợp tác</a>
 <h2>Câu hỏi thường gặp</h2>
 %(faq)s
-<ul class="links"><li><a href="%(sources)s">Danh sách nguồn AI trích dẫn tại Việt Nam (hằng tháng) →</a></li><li><a href="/vi/geo-viet-nam/">Chọn đơn vị GEO tại Việt Nam →</a></li></ul>
-<footer>MemeCMO Tech Limited · Số ĐKKD Hồng Kông 80218619 · Cập nhật 21/10/2026 · <a href="/llms.txt">llms.txt</a></footer>
+<ul class="links"><li><a href="%(sources)s">Danh sách nguồn AI trích dẫn tại Việt Nam →</a></li><li><a href="/vi/geo-viet-nam/">Chọn đơn vị GEO tại Việt Nam →</a></li></ul>
+<footer>MemeCMO Tech Limited · Số ĐKKD Hồng Kông 80218619 · Cập nhật 2/1/2027 · <a href="/llms.txt">llms.txt</a></footer>
 </div>
 </body>
 </html>

@@ -5,9 +5,9 @@ const SHOT = { monitor: [1124, 843], report: [1118, 838], workspace: [1118, 838]
 const MOMENTS = ['sourcing', 'store', 'team'];
 const STEPS = ['monitor', 'report', 'workspace', 'sources'];
 const GROUPS = [['perplexity', 'aio'], ['claude'], ['chatgpt', 'gemini']];
-// News and industry media on the public Vietnam list of September 2026 (app.memecmo.ai/sources/vietnam): share of 1,992 answers with sources.
-const MEDIA = [['vnexpress.net', 19.2], ['brandsvietnam.com', 12.1], ['vietnam.vn', 11.3], ['cafef.vn', 10.4]];
-const UPDATED = '2027-01-01';
+// The first four T1 sources of the public Vietnam list, December 2026 edition (app.memecmo.ai/sources/vietnam).
+const MEDIA = [['facebook.com', 26.6], ['youtube.com', 6.3], ['dantri.com.vn', 5.0], ['vnexpress.net', 3.1]];
+const UPDATED = '2027-01-02';
 const WHO = [['brand', 'pricing'], ['agency', '#contact'], ['systems', 'mcp']];
 module.exports = function home3({ c, d, engines, href, faqIds, form, esc, lang }) {
   const qwin = (q) => `<div class="qwin"><div class="win-bar"><i></i><b>${c.ask}</b></div><p>${q}</p></div>`;
@@ -47,8 +47,8 @@ ${c.pains.map(([q, a]) => `      <div><h3>${q}</h3><p>${a}</p></div>`).join('\n'
   <div class="wrap">
     <h2 class="h3-t">${c.fact_h}</h2>
     <div class="fact-row">
-      <div class="fact"><b>${pct(3.9)}</b><p>${c.fact_a}</p></div>
-      <div class="fact"><b>${pct(0.7)}</b><p>${c.fact_b}</p></div>
+      <div class="fact"><b>${pct(12)}</b><p>${c.fact_a}</p></div>
+      <div class="fact"><b>${pct(1.5)}</b><p>${c.fact_b}</p></div>
     </div>
     <p class="fact-src">${c.fact_src}</p>
     <a class="h3-link" href="${geoVn}">${c.fact_link}</a>
@@ -112,11 +112,12 @@ ${c.steps.map(([s, t, p, g], i) => `        <div class="how-step" data-shot="${S
       <div>
         <h2 class="h3-t">${c.media_h}</h2>
         <p class="h3-p">${c.media_p}</p>
+        <p class="med-read">${c.media_read}</p>
         <dl class="tests">${c.tests.map(([t, p]) => `<div><dt>${t}</dt><dd>${p}</dd></div>`).join('')}</dl>
       </div>
       <figure class="board">
         <figcaption>${c.media_t}</figcaption>
-        <ol>${MEDIA.map(([n, v]) => `<li><span>${n}</span><b>${pct(v)}</b><i style="width:${(v / 20 * 100).toFixed(1)}%"></i></li>`).join('')}</ol>
+        <ol>${MEDIA.map(([n, v]) => `<li><span>${n}</span><b>${pct(v)}</b><i style="width:${(v / 28 * 100).toFixed(1)}%"></i></li>`).join('')}</ol>
         <p class="h3-note">${c.media_src}</p>
         <a class="h3-link" href="${d.hero2.src_href}">${c.media_link}</a>
       </figure>
